@@ -1,0 +1,8 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "4reel") (type "KiCad") (uri "${KIPRJMOD}/4reel.kicad_sym") (options "") (descr ""))
+	(lib (name "kilib") (type "KiCad") (uri "${KIPRJMOD}/kilib/rtl8723ds.kicad_sym") (options "") (descr ""))
+	(lib (name "AICSemi_AIC8800") (type "KiCad") (uri "${KIPRJMOD}/../../../../../General-Lib/KiCAD/symbols/AICSemi_AIC8800.kicad_sym") (options "") (descr "AICSEMI AIC8800 Wi-Fi/BT symbols"))
+	(lib (name "Local_Audio") (type "KiCad") (uri "${KIPRJMOD}/../../../../../General-Lib/KiCAD/symbols/Local_Audio.kicad_sym") (options "") (descr "Onboard audio: MEMS mic, NS4150B, speaker connector"))
+	(lib (name "Local_Connector") (type "KiCad") (uri "${KIPRJMOD}/../../../../../General-Lib/KiCAD/symbols/Local_Connector.kicad_sym") (options "") (descr "Local connectors including RF-BTB-M-30P-0.5P"))
+)

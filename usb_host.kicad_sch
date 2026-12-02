@@ -1,0 +1,141 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "3e9a12c4-6f80-4d5b-b217-8a1c0e64d5b9")
+	(paper "A4")
+	(title_block
+		(title "5V inlet and USB Host via J8")
+		(date "2026-11-23")
+		(rev "A")
+		(comment 1 "RTL8812EU/AU wfb-ng, 5V >=3A")
+	)
+	(lib_symbols)
+	(text "5V 输入  +  USB 经 J8 扩展引出"
+		(exclude_from_sim no)
+		(at 20.32 25.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0d2ff54c-4ced-430a-a267-175332face94")
+	)
+	(text_box "5V inlet and USB Host via expansion J8\n- Board main input remains +5V (EA3036C VIN 2.7-5.5V). J7: 5.0V +/-0.25V, >=3A continuous (prefer 4A), ripple <200mV. KF128-5.08-2P is Phoenix MSTBA 2,5/2-G-5,08 compatible.\n- Current budget: RTL8812EU/AU peak ~1.8A; SoC/PMIC ~1.0-1.5A; size the inlet for >=3A.\n- F1: 1812 PTC, 4A hold (MF-MSMF400-2 or equivalent). This is board input protection, not a USB current limiter.\n- Onboard Host USB outlets J5 (USB-A) and J6 (2.54 1x04), and the U13 RT9742 VBUS switch plus its VBUS caps, were removed.\n- USB 2.0 PHY (U1 DP=ball27, DM=ball26) goes through U14 USBLC6-2SC6 to J8 pins 55=USB_DP, 57=USB_DM (odd row, right/east, near U1 USB balls), with GND on 53/56/58.\n- Expander USB VBUS uses J8 pins 59/60 raw +5V after F1 (moved next to USB for SI/routing). Each J8 contact is rated <=0.5A; there is no U13 3A limit. Do not draw more than 0.5A per contact.\n- USB_VBUSDET: existing 10k/18k from this +5V yields ~3.21V (Luckfox / RV1106). Do not drive the pin from 5V directly. Board +5V present => Host mode. QFN-128 has no USB_ID ball.\n- Only the expander should attach a USB device. One PHY: not a hub. High-speed ESD/length-matching belongs on the daughterboard connector.\n- AIC8800DC is unchanged (2.4G Wi-Fi/BT only, not video TX)."
+		(exclude_from_sim no)
+		(at 20.32 170.18 0)
+		(size 250 62)
+		(margins 1.27 1.27 1.27 1.27)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "2bc46290-33e1-4085-be48-2af0541d320b")
+	)
+	(bus_entry
+		(at 48.26 115.062)
+		(size 2.54 0)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "006dd27d-7282-4159-964b-1efcd3591497")
+	)
+	(bus_entry
+		(at 48.26 117.602)
+		(size 2.54 0)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc017fbd-0d10-4761-aff5-ad1975a26c95")
+	)
+	(wire
+		(pts
+			(xy 50.8 115.062) (xy 71.628 115.062)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f747a54-aaca-4021-aa13-4ae3eaa46d23")
+	)
+	(wire
+		(pts
+			(xy 50.8 117.602) (xy 71.628 117.602)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57f679ec-0afb-47a4-9068-a47b85f58d22")
+	)
+	(bus
+		(pts
+			(xy 45.72 112.522) (xy 48.26 112.522)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a346d85-382b-45bc-b4b9-7c34b2f88350")
+	)
+	(bus
+		(pts
+			(xy 48.26 112.522) (xy 48.26 117.602)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7c42eb1-e229-4f52-80d2-27e1318fb1c0")
+	)
+	(hierarchical_label "USB_DP"
+		(shape bidirectional)
+		(at 71.628 115.062 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8566478c-f25f-4a6e-bf70-3ef97d0a6815")
+	)
+	(hierarchical_label "USB{USB}"
+		(shape bidirectional)
+		(at 45.72 112.522 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a023a8e6-2e00-4c4f-b76e-5b1f21ff38d8")
+	)
+	(hierarchical_label "USB_DM"
+		(shape bidirectional)
+		(at 71.628 117.602 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "da0da6e5-d34b-41db-841b-22e74778b515")
+	)
+	(sheet_instances
+		(path "/"
+			(page "7")
+		)
+	)
+)
