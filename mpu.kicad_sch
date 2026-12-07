@@ -11867,6 +11867,16 @@
 	)
 	(wire
 		(pts
+			(xy 363.22 243.84) (xy 346.71 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "008c9b87-6bd2-4864-a47b-9f0676f825a5")
+	)
+	(wire
+		(pts
 			(xy 115.57 185.42) (xy 111.76 185.42)
 		)
 		(stroke
@@ -12354,16 +12364,6 @@
 			(type default)
 		)
 		(uuid "2ac16783-3559-437d-9103-cf8dec66edea")
-	)
-	(wire
-		(pts
-			(xy 346.71 243.84) (xy 368.3 243.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2af97970-d8dd-494b-99c1-2c05a4c23fed")
 	)
 	(wire
 		(pts
@@ -13274,6 +13274,16 @@
 			(type default)
 		)
 		(uuid "800cd1e4-9d38-449b-af86-9989b7192a9b")
+	)
+	(wire
+		(pts
+			(xy 363.22 243.586) (xy 363.22 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80d52447-1212-491b-a46c-469c2b1c80c7")
 	)
 	(wire
 		(pts
@@ -15576,7 +15586,7 @@
 	)
 	(hierarchical_label "USB_VBUSDET"
 		(shape input)
-		(at 368.3 243.84 0)
+		(at 363.22 243.586 0)
 		(effects
 			(font
 				(size 1.27 1.27)

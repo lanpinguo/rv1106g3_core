@@ -154,7 +154,7 @@
         "min_hole_to_hole": 0.1,
         "min_microvia_diameter": 0.4,
         "min_microvia_drill": 0.2,
-        "min_resolved_spokes": 2,
+        "min_resolved_spokes": 1,
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
@@ -546,13 +546,13 @@
         "bus_width": 12,
         "clearance": 0.1,
         "diff_pair_gap": 0.125,
-        "diff_pair_width": 0.16,
+        "diff_pair_width": 0.1,
         "line_style": 0,
         "name": "100R",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.16,
+        "track_width": 0.1,
         "tuning_profile": "",
         "via_diameter": 0.4,
         "via_drill": 0.2,
@@ -573,13 +573,13 @@
         "bus_width": 12,
         "clearance": 0.1,
         "diff_pair_gap": 0.125,
-        "diff_pair_width": 0.2,
+        "diff_pair_width": 0.1,
         "line_style": 0,
         "name": "90R",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.1,
         "tuning_profile": "",
         "via_diameter": 0.4,
         "via_drill": 0.2,
@@ -605,7 +605,7 @@
     "netclass_patterns": [
       {
         "netclass": "100R",
-        "pattern": "*EPHY.*"
+        "pattern": "*ETH*"
       },
       {
         "netclass": "90R",
@@ -625,7 +625,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "output/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
