@@ -105,7 +105,7 @@
 				(pin passive line
 					(at 53.34 -2.54 180)
 					(length 2.54)
-					(name "SDMMC2.D0"
+					(name "NC_2"
 						(effects
 							(font
 								(size 1 1)
@@ -123,7 +123,7 @@
 				(pin passive line
 					(at -2.54 -5.08 0)
 					(length 2.54)
-					(name "SDMMC2.CMD"
+					(name "NC_3"
 						(effects
 							(font
 								(size 1 1)
@@ -159,7 +159,7 @@
 				(pin passive line
 					(at -2.54 -7.62 0)
 					(length 2.54)
-					(name "SDMMC2.CLK"
+					(name "NC_5"
 						(effects
 							(font
 								(size 1 1)
@@ -213,7 +213,7 @@
 				(pin passive line
 					(at 53.34 -10.16 180)
 					(length 2.54)
-					(name "SDMMC2.D1"
+					(name "NC_8"
 						(effects
 							(font
 								(size 1 1)
@@ -249,7 +249,7 @@
 				(pin passive line
 					(at 53.34 -12.7 180)
 					(length 2.54)
-					(name "SDMMC2.D2"
+					(name "NC_10"
 						(effects
 							(font
 								(size 1 1)
@@ -285,7 +285,7 @@
 				(pin passive line
 					(at 53.34 -15.24 180)
 					(length 2.54)
-					(name "SDMMC2.D3"
+					(name "NC_12"
 						(effects
 							(font
 								(size 1 1)
@@ -1113,7 +1113,7 @@
 				(pin passive line
 					(at 53.34 -73.66 180)
 					(length 2.54)
-					(name "WL_HOST_WAKE"
+					(name "NC_58"
 						(effects
 							(font
 								(size 1 1)
@@ -1149,7 +1149,7 @@
 				(pin passive line
 					(at 53.34 -76.2 180)
 					(length 2.54)
-					(name "WL_REG_ON"
+					(name "NC_60"
 						(effects
 							(font
 								(size 1 1)
@@ -1275,7 +1275,7 @@
 				(pin passive line
 					(at -2.54 -86.36 0)
 					(length 2.54)
-					(name "BT_RST_N"
+					(name "NC_67"
 						(effects
 							(font
 								(size 1 1)
@@ -1293,7 +1293,7 @@
 				(pin passive line
 					(at 53.34 -86.36 180)
 					(length 2.54)
-					(name "BT_WAKE"
+					(name "NC_68"
 						(effects
 							(font
 								(size 1 1)
@@ -1311,7 +1311,7 @@
 				(pin passive line
 					(at -2.54 -88.9 0)
 					(length 2.54)
-					(name "BT_HOST_WAKE"
+					(name "NC_69"
 						(effects
 							(font
 								(size 1 1)
@@ -1329,7 +1329,7 @@
 				(pin passive line
 					(at 53.34 -88.9 180)
 					(length 2.54)
-					(name "BT_LPO"
+					(name "NC_70"
 						(effects
 							(font
 								(size 1 1)
@@ -2082,7 +2082,7 @@
 		)
 		(uuid "14aed23a-e150-47c5-a63c-bcf72f9bcf2b")
 	)
-	(text "BF 母座 / 80 触点 = 2 x 40；0.50mm 间距。\n供电：+5V（F1 后，仅 59，邻 USB；60 为 WL_REG_ON）及 +1V8（48/54，邻模拟）仅轻负载；额定 0.5A/触点。"
+	(text "BF 母座 / 80 触点 = 2 x 40；0.50mm 间距。\n供电：+5V（F1 后，仅 59，邻 USB；60=NC）及 +1V8（48/54，邻模拟）仅轻负载；额定 0.5A/触点。\nSDIO/WLAN/BT 控制脚 2/3/5/8/10/12/58/60/67-70 已改 NC，改由板载 AIC8800 独占。"
 		(exclude_from_sim no)
 		(at 167 20 0)
 		(effects
@@ -2104,7 +2104,7 @@
 		)
 		(uuid "72602e53-dcef-4d3a-9993-b8f2c0c7a599")
 	)
-	(text "USB Host 经 J8 引出（板载 J5/J6 与 U13 供电已删除）：\n55=USB_DP，57=USB_DM（奇数排相邻，位于右侧靠近 U1 USB 球），53/56=GND 隔离与回流（58 已改为 WL_HOST_WAKE）。\n设备 VBUS 使用 J8-59 的 +5V（F1 后，无 U13 限流；单触点额定 ≤0.5A），紧邻 USB。\nUSB_VBUSDET 引出到 J8-61（原冗余 GND，邻 +5V）；板上不分压、不绑 3.3V/5V，由扩展板驱动或检测。勿直接接 5V。\n仅扩展板应接入 USB 设备；高速差分在子板侧做 ESD/等长。nPOR 在左侧 9，远离 USB。"
+	(text "USB Host 经 J8 引出（板载 J5/J6 与 U13 供电已删除）：\n55=USB_DP，57=USB_DM（奇数排相邻，位于右侧靠近 U1 USB 球），53/56=GND 隔离与回流（58=NC；WL_HOST_WAKE 仅板载 AIC8800）。\n设备 VBUS 使用 J8-59 的 +5V（F1 后，无 U13 限流；单触点额定 ≤0.5A），紧邻 USB。\nUSB_VBUSDET 引出到 J8-61（原冗余 GND，邻 +5V）；板上不分压、不绑 3.3V/5V，由扩展板驱动或检测。勿直接接 5V。\n仅扩展板应接入 USB 设备；高速差分在子板侧做 ESD/等长。nPOR 在左侧 9，远离 USB。"
 		(exclude_from_sim no)
 		(at 19 198 0)
 		(effects
@@ -2125,26 +2125,6 @@
 			(justify left top)
 		)
 		(uuid "d64279c8-070a-469e-a67c-4a7c3b2362a0")
-	)
-	(wire
-		(pts
-			(xy 163.34 60.16) (xy 170.96 60.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "04fc2f9e-cb21-4dbd-91cb-77118d89c971")
-	)
-	(wire
-		(pts
-			(xy 107.46 55.08) (xy 99.84 55.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "08230cf0-94dc-46d2-af70-f3072f79f43b")
 	)
 	(wire
 		(pts
@@ -2298,16 +2278,6 @@
 	)
 	(wire
 		(pts
-			(xy 163.34 136.36) (xy 170.96 136.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3cc016af-0380-4075-8ba8-4b93f47e2a35")
-	)
-	(wire
-		(pts
 			(xy 163.34 72.86) (xy 170.96 72.86)
 		)
 		(stroke
@@ -2315,16 +2285,6 @@
 			(type default)
 		)
 		(uuid "3d266bae-d140-4d42-89e2-33c40b63f720")
-	)
-	(wire
-		(pts
-			(xy 163.34 52.54) (xy 170.96 52.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3dd16f95-a7b9-4f30-8216-b802fd126a46")
 	)
 	(wire
 		(pts
@@ -2408,16 +2368,6 @@
 	)
 	(wire
 		(pts
-			(xy 163.34 62.7) (xy 170.96 62.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55fe261a-02e0-43bb-8d71-aa6d64f92fa2")
-	)
-	(wire
-		(pts
 			(xy 107.46 93.18) (xy 99.84 93.18)
 		)
 		(stroke
@@ -2435,16 +2385,6 @@
 			(type default)
 		)
 		(uuid "56d85c80-b81e-4f43-a9b9-e5ea3806dd12")
-	)
-	(wire
-		(pts
-			(xy 107.46 57.62) (xy 99.84 57.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "58950106-41ad-4ef2-92a0-197c8fe14893")
 	)
 	(wire
 		(pts
@@ -2495,16 +2435,6 @@
 			(type default)
 		)
 		(uuid "6716bfad-1f0e-4e23-9a18-55edaef582ae")
-	)
-	(wire
-		(pts
-			(xy 163.34 126.2) (xy 170.96 126.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ab5e36f-d3e0-44f1-872a-bd74ae2efd72")
 	)
 	(wire
 		(pts
@@ -2648,16 +2578,6 @@
 	)
 	(wire
 		(pts
-			(xy 163.34 123.66) (xy 170.96 123.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e325733-d603-489d-9958-39e9013c17f7")
-	)
-	(wire
-		(pts
 			(xy 163.34 57.62) (xy 170.96 57.62)
 		)
 		(stroke
@@ -2678,16 +2598,6 @@
 	)
 	(wire
 		(pts
-			(xy 163.34 138.9) (xy 170.96 138.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a862672d-9dc5-4894-943c-7473b247dbf9")
-	)
-	(wire
-		(pts
 			(xy 107.46 131.28) (xy 99.84 131.28)
 		)
 		(stroke
@@ -2695,16 +2605,6 @@
 			(type default)
 		)
 		(uuid "abe72a06-11bf-4dad-89c0-b6d02ce7b587")
-	)
-	(wire
-		(pts
-			(xy 107.46 138.9) (xy 99.84 138.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b247cb69-2586-436e-bba1-1c6ac9387d76")
 	)
 	(wire
 		(pts
@@ -2748,16 +2648,6 @@
 	)
 	(wire
 		(pts
-			(xy 107.46 136.36) (xy 99.84 136.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5a227dc-e70b-4d5b-8915-a2c6f03396c0")
-	)
-	(wire
-		(pts
 			(xy 163.34 146.52) (xy 170.96 146.52)
 		)
 		(stroke
@@ -2775,16 +2665,6 @@
 			(type default)
 		)
 		(uuid "c6629876-2310-437e-91c1-6b38dc5e10a0")
-	)
-	(wire
-		(pts
-			(xy 163.34 65.24) (xy 170.96 65.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cf7e3525-8900-4ea4-a677-ad0067acc7c3")
 	)
 	(wire
 		(pts
@@ -3227,17 +3107,6 @@
 		)
 		(uuid "fcb3386d-3f45-4067-8c79-155aab52c4bc")
 	)
-	(hierarchical_label "BT_LPO"
-		(shape bidirectional)
-		(at 170.96 138.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "03a23095-71c5-4cf5-93e5-4ad24e53cf6a")
-	)
 	(hierarchical_label "ETH_TXN"
 		(shape bidirectional)
 		(at 170.96 143.98 0)
@@ -3337,17 +3206,6 @@
 		)
 		(uuid "3b3a515f-ea34-463b-a757-0beec4300bc7")
 	)
-	(hierarchical_label "BT_RST_N"
-		(shape bidirectional)
-		(at 99.84 136.36 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3cc6b15d-d3f8-497c-8f9c-5e962657c565")
-	)
 	(hierarchical_label "UART_RX"
 		(shape bidirectional)
 		(at 170.96 90.64 0)
@@ -3359,17 +3217,6 @@
 		)
 		(uuid "3faf4db0-49ef-4437-a783-25b6351af568")
 	)
-	(hierarchical_label "SDMMC2.D3"
-		(shape bidirectional)
-		(at 170.96 65.24 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "46f14533-fa3f-4464-acf2-1f3496f29765")
-	)
 	(hierarchical_label "UART1.TXD"
 		(shape bidirectional)
 		(at 99.84 131.28 180)
@@ -3380,17 +3227,6 @@
 			(justify right)
 		)
 		(uuid "475674ad-921d-4e82-aa6a-f977e7864c8a")
-	)
-	(hierarchical_label "WL_REG_ON"
-		(shape bidirectional)
-		(at 170.96 126.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4c812518-4df0-4b80-aae9-2c83f05613a1")
 	)
 	(hierarchical_label "UART4_TX"
 		(shape bidirectional)
@@ -3424,28 +3260,6 @@
 			(justify left)
 		)
 		(uuid "5168ca4c-351c-4c03-a2f3-52f9095f8c46")
-	)
-	(hierarchical_label "SDMMC2.CMD"
-		(shape bidirectional)
-		(at 99.84 55.08 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "52d1c4c4-875a-4da1-b9eb-2f9c78f38dc8")
-	)
-	(hierarchical_label "SDMMC2.D1"
-		(shape bidirectional)
-		(at 170.96 60.16 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5e019a31-26eb-410a-8511-b2c6671ab257")
 	)
 	(hierarchical_label "MIC1N"
 		(shape bidirectional)
@@ -3501,28 +3315,6 @@
 			(justify right)
 		)
 		(uuid "6a2bf903-1a45-4608-9da0-c0c2ac68984a")
-	)
-	(hierarchical_label "SDMMC2.D2"
-		(shape bidirectional)
-		(at 170.96 62.7 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6af4c691-7356-4bea-974f-253cfb4bd24b")
-	)
-	(hierarchical_label "SDMMC2.CLK"
-		(shape bidirectional)
-		(at 99.84 57.62 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6df11de6-2e6d-4bc5-a061-8bc64be69b7c")
 	)
 	(hierarchical_label "GPIO3_C4"
 		(shape bidirectional)
@@ -3634,17 +3426,6 @@
 		)
 		(uuid "98fe68b4-6f62-42ba-90e9-fd761897dfb3")
 	)
-	(hierarchical_label "BT_HOST_WAKE"
-		(shape bidirectional)
-		(at 99.84 138.9 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9f4c063c-9bdb-4193-99ae-8dc9191bc89a")
-	)
 	(hierarchical_label "SPI1_MOSI"
 		(shape bidirectional)
 		(at 99.84 103.34 180)
@@ -3755,28 +3536,6 @@
 		)
 		(uuid "d7a05e5f-803f-4c58-bcc8-c041543668e2")
 	)
-	(hierarchical_label "WL_HOST_WAKE"
-		(shape bidirectional)
-		(at 170.96 123.66 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e2fc7a38-4e1a-4e1b-9179-1f321e86d929")
-	)
-	(hierarchical_label "SDMMC2.D0"
-		(shape bidirectional)
-		(at 170.96 52.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e509bbb8-fff3-44e8-8b0e-89d4ed6c5b3c")
-	)
 	(hierarchical_label "I2C4.SCL"
 		(shape bidirectional)
 		(at 170.96 80.48 0)
@@ -3831,17 +3590,6 @@
 			(justify left)
 		)
 		(uuid "f75eee3f-0787-4dc0-a2ca-371a5535acb5")
-	)
-	(hierarchical_label "BT_WAKE"
-		(shape bidirectional)
-		(at 170.96 136.36 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f9f56efd-6d4b-44ea-99a7-c617b4e35513")
 	)
 	(hierarchical_label "GPIO0_A3"
 		(shape bidirectional)
@@ -4485,5 +4233,53 @@
 				)
 			)
 		)
+	)
+	(no_connect
+		(at 163.34 52.54)
+		(uuid "721fef6c-2d33-48c0-86f3-d094a7def682")
+	)
+	(no_connect
+		(at 107.46 55.08)
+		(uuid "6ad5fb9f-58f1-4bd5-aab0-3e4c10d32d14")
+	)
+	(no_connect
+		(at 107.46 57.62)
+		(uuid "981fe601-6790-457d-8b74-b28f9481454a")
+	)
+	(no_connect
+		(at 163.34 60.16)
+		(uuid "9c7124d2-e812-416f-a0da-5e7ad369154e")
+	)
+	(no_connect
+		(at 163.34 62.7)
+		(uuid "5ae20f7c-9e41-48e6-a6b6-cb17dae996cf")
+	)
+	(no_connect
+		(at 163.34 65.24)
+		(uuid "19aab73f-9992-4686-ab8a-028322642c68")
+	)
+	(no_connect
+		(at 163.34 123.66)
+		(uuid "a1324220-6ae9-4d2c-ac49-d791f4de38ba")
+	)
+	(no_connect
+		(at 163.34 126.2)
+		(uuid "d744c422-e0ac-4e6d-ba52-edb5f0cae56d")
+	)
+	(no_connect
+		(at 107.46 136.36)
+		(uuid "e0f9934f-c309-4d12-b6c0-6eda1b8b929c")
+	)
+	(no_connect
+		(at 163.34 136.36)
+		(uuid "206479e0-2537-403c-a1d8-de4c0b457d89")
+	)
+	(no_connect
+		(at 107.46 138.9)
+		(uuid "2850398f-f9b2-4633-80d6-8f8719174538")
+	)
+	(no_connect
+		(at 163.34 138.9)
+		(uuid "dea8b049-1c78-4f97-ad2a-fbb072aae50a")
 	)
 )

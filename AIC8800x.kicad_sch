@@ -7909,6 +7909,18 @@
 			)
 		)
 	)
+	(text "Onboard exclusive: SDMMC2 + WL_REG_ON/WL_HOST_WAKE/BT_HOST_WAKE. Not brought out on J8 (those pins NC)."
+		(exclude_from_sim no)
+		(at 25 20 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "60bf94ed-ab80-4e52-b748-b32118b12163")
+	)
+
 	(sheet_instances
 		(path "/"
 			(page "5")

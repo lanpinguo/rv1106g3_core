@@ -1602,16 +1602,6 @@
 	)
 	(wire
 		(pts
-			(xy 324.612 180.594) (xy 311.15 180.594)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "02857a37-6132-4fae-bdfc-58643c4fb1f5")
-	)
-	(wire
-		(pts
 			(xy 213.36 193.04) (xy 227.33 193.04)
 		)
 		(stroke
@@ -1619,16 +1609,6 @@
 			(type default)
 		)
 		(uuid "02ab2abf-cc77-4799-be81-37e154769187")
-	)
-	(wire
-		(pts
-			(xy 324.612 165.354) (xy 311.15 165.354)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "02e2bca2-9dfc-412d-bc08-1ad199f0669a")
 	)
 	(bus
 		(pts
@@ -1709,26 +1689,6 @@
 			(type default)
 		)
 		(uuid "082f7406-0074-4ada-b8db-9fafa8b33335")
-	)
-	(wire
-		(pts
-			(xy 324.612 198.374) (xy 311.15 198.374)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "09ce1e90-e563-45db-b7b3-f30202740c31")
-	)
-	(wire
-		(pts
-			(xy 170.18 107.95) (xy 159.258 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a23c9c5-637b-452e-aa34-0493d07c0296")
 	)
 	(wire
 		(pts
@@ -1819,26 +1779,6 @@
 			(type default)
 		)
 		(uuid "18bf76f9-dffc-483e-bc29-3a4b4cc1a93b")
-	)
-	(wire
-		(pts
-			(xy 324.612 195.834) (xy 311.15 195.834)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19a194cd-fbaa-4d4c-8bb9-e5620fde0b06")
-	)
-	(wire
-		(pts
-			(xy 324.612 157.734) (xy 311.15 157.734)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1abe8657-8c59-40d4-9e75-037488f798bc")
 	)
 	(wire
 		(pts
@@ -2062,16 +2002,6 @@
 	)
 	(wire
 		(pts
-			(xy 324.612 178.054) (xy 311.15 178.054)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3da22379-0fd9-4518-8213-6d2bc031ad5d")
-	)
-	(wire
-		(pts
 			(xy 213.36 165.1) (xy 227.33 165.1)
 		)
 		(stroke
@@ -2119,16 +2049,6 @@
 			(type default)
 		)
 		(uuid "494e6a95-20ec-4038-8a56-e124b0d76ace")
-	)
-	(wire
-		(pts
-			(xy 324.612 160.274) (xy 311.15 160.274)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "499f4131-4213-4c13-8ad7-be5fb50b62ae")
 	)
 	(wire
 		(pts
@@ -2522,16 +2442,6 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 110.49) (xy 159.258 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f663e2f-d206-4f73-944e-c66b8501d52d")
-	)
-	(wire
-		(pts
 			(xy 324.612 139.954) (xy 311.15 139.954)
 		)
 		(stroke
@@ -2579,16 +2489,6 @@
 			(type default)
 		)
 		(uuid "8558d05e-1755-4a9c-b6d2-72431f87aaff")
-	)
-	(wire
-		(pts
-			(xy 324.612 162.814) (xy 311.15 162.814)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "862d0a36-ebe9-4ce7-805b-b520122da12c")
 	)
 	(wire
 		(pts
@@ -2702,26 +2602,6 @@
 	)
 	(wire
 		(pts
-			(xy 324.612 172.974) (xy 311.15 172.974)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ddfe80d-ae8f-4d93-b3c5-2d87a53eecfd")
-	)
-	(wire
-		(pts
-			(xy 170.18 105.41) (xy 159.258 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a12f0644-5fc7-4a1e-81d1-7f141ec2fe30")
-	)
-	(wire
-		(pts
 			(xy 213.36 248.92) (xy 227.33 248.92)
 		)
 		(stroke
@@ -2749,16 +2629,6 @@
 			(type default)
 		)
 		(uuid "a5d0f1cd-dc3c-45cb-ae58-84c861ed5920")
-	)
-	(wire
-		(pts
-			(xy 324.612 193.294) (xy 311.15 193.294)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a71715e5-962b-46df-8177-5c93fc0b9255")
 	)
 	(wire
 		(pts
@@ -2889,16 +2759,6 @@
 			(type default)
 		)
 		(uuid "b3cf30b4-baef-4818-9607-149ae48888e4")
-	)
-	(wire
-		(pts
-			(xy 324.612 200.914) (xy 311.15 200.914)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b41d65a7-3504-4969-a27b-005bb2bf2921")
 	)
 	(bus
 		(pts
@@ -3282,16 +3142,6 @@
 	)
 	(wire
 		(pts
-			(xy 324.612 175.514) (xy 311.15 175.514)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "efeab046-195b-4ce3-b3f1-838d5e376876")
-	)
-	(wire
-		(pts
 			(xy 213.36 220.98) (xy 227.33 220.98)
 		)
 		(stroke
@@ -3430,16 +3280,6 @@
 		)
 		(uuid "129f1a7e-047c-4522-b189-021964b92379")
 	)
-	(label "BT_WAKE"
-		(at 311.15 195.834 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "16db8f62-ad1c-4186-baa5-4fd6329b3d34")
-	)
 	(label "X_UART4_RX"
 		(at 311.15 84.074 0)
 		(effects
@@ -3460,16 +3300,6 @@
 		)
 		(uuid "1b73c973-2c22-44c6-986c-84cdcdf74b97")
 	)
-	(label "BT_LPO"
-		(at 159.258 105.41 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1c9ba0d7-f41e-430b-8fc4-89b799ce3a04")
-	)
 	(label "X_GPIO1_C5"
 		(at 227.33 231.14 180)
 		(effects
@@ -3489,16 +3319,6 @@
 			(justify left bottom)
 		)
 		(uuid "1ee6c53d-475c-424f-ae2a-bcaf9f7075c5")
-	)
-	(label "BT_RST_N"
-		(at 159.258 107.95 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "20d0ce2d-9247-4c71-814f-3559fb086623")
 	)
 	(label "X_JTAG_TMS"
 		(at 311.15 99.314 0)
@@ -3529,16 +3349,6 @@
 			(justify right bottom)
 		)
 		(uuid "25350485-4a74-4cf1-a462-eb66dc768c4b")
-	)
-	(label "WL_REG_ON"
-		(at 311.15 180.594 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "283d67f0-4676-440d-a5c4-a6e9f319fd9f")
 	)
 	(label "X_nPOR"
 		(at 227.33 208.28 180)
@@ -3680,16 +3490,6 @@
 		)
 		(uuid "372ef7cb-ab33-4646-b2d5-ce2abaa26e93")
 	)
-	(label "SDMMC2.CMD"
-		(at 311.15 160.274 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "39593638-76a4-483b-b67d-4b141d35391c")
-	)
 	(label "X_SPI1_CS0"
 		(at 311.15 89.154 0)
 		(effects
@@ -3780,16 +3580,6 @@
 		)
 		(uuid "4b8ca3fc-e35e-415c-9814-f926525c1a28")
 	)
-	(label "SDMMC2.CLK"
-		(at 311.15 157.734 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "4c0bdc37-59e6-40e6-a7f0-ab292a82cacc")
-	)
 	(label "UART1.RXD"
 		(at 311.15 185.674 0)
 		(effects
@@ -3840,16 +3630,6 @@
 		)
 		(uuid "54207de2-68ea-4889-867a-feffab9316db")
 	)
-	(label "SDMMC2.D1"
-		(at 311.15 165.354 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "54e79d29-3c26-466e-9c70-5ff4113cb8c7")
-	)
 	(label "UART1.~{RTS}"
 		(at 140 102.87 0)
 		(effects
@@ -3899,16 +3679,6 @@
 			(justify left bottom)
 		)
 		(uuid "6c49fad7-cdda-4058-9238-caa055f116dc")
-	)
-	(label "SDMMC2.D2"
-		(at 311.15 172.974 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "71207b7d-71ff-4c8e-88f9-855b05b8b5d0")
 	)
 	(label "UART1.~{RTS}"
 		(at 311.15 188.214 0)
@@ -4070,16 +3840,6 @@
 		)
 		(uuid "90255c4b-edc5-495e-80d3-51ed6815b0c6")
 	)
-	(label "BT_WAKE"
-		(at 159.258 110.49 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "90be4fdc-7dee-4b59-9cb9-754f2a8e9bbc")
-	)
 	(label "X_UART3_TX"
 		(at 311.15 76.454 0)
 		(effects
@@ -4109,16 +3869,6 @@
 			(justify right bottom)
 		)
 		(uuid "97fdb419-cef6-41dd-acdc-b0352f363109")
-	)
-	(label "BT_RST_N"
-		(at 311.15 193.294 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "99fcc07a-19c9-48d2-bd99-81961a58b21c")
 	)
 	(label "UART1.TXD"
 		(at 311.15 183.134 0)
@@ -4209,16 +3959,6 @@
 			(justify right bottom)
 		)
 		(uuid "aa0fdac9-b4c2-4805-804c-8b8e1a9a375b")
-	)
-	(label "BT_HOST_WAKE"
-		(at 311.15 198.374 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "aa5bc27f-8b60-4a4f-abd4-736a5765ceb3")
 	)
 	(label "UART1.RXD"
 		(at 140 100.33 0)
@@ -4319,16 +4059,6 @@
 			(justify left bottom)
 		)
 		(uuid "b6bc6f1f-a9c5-4908-947d-ac2281f54dd8")
-	)
-	(label "BT_LPO"
-		(at 311.15 200.914 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "be8d176c-f8c2-470a-b2e2-9821e9a093b0")
 	)
 	(label "X_GPIO3_D1"
 		(at 227.33 218.44 180)
@@ -4460,16 +4190,6 @@
 		)
 		(uuid "d5d58291-1609-44ba-b77a-377b0ffed2cc")
 	)
-	(label "SDMMC2.D3"
-		(at 311.15 175.514 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "d78ddc60-0ac7-413d-aad1-bfeaa1617e78")
-	)
 	(label "X_GPIO1_D3"
 		(at 227.33 226.06 180)
 		(effects
@@ -4479,16 +4199,6 @@
 			(justify right bottom)
 		)
 		(uuid "d89de8ba-366b-4812-aebf-f3d01ca4f521")
-	)
-	(label "WL_HOST_WAKE"
-		(at 311.15 178.054 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "d91a0248-7275-464f-8dba-9840ac808e1e")
 	)
 	(label "X_GPIO1_C5"
 		(at 311.15 137.414 0)
@@ -4569,16 +4279,6 @@
 			(justify left bottom)
 		)
 		(uuid "e5f322c1-9cff-45b7-9203-161432e04678")
-	)
-	(label "SDMMC2.D0"
-		(at 311.15 162.814 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "e9e292df-5ce1-411c-8a91-c395014e6c77")
 	)
 	(label "X_SPI1_MISO"
 		(at 311.15 94.234 0)
@@ -6868,46 +6568,6 @@
 				(justify left)
 			)
 		)
-		(pin "SDMMC2.CLK" bidirectional
-			(at 324.612 157.734 180)
-			(uuid "e1960e87-222d-45c5-bcbb-8b5bd773b1e9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "SDMMC2.CMD" bidirectional
-			(at 324.612 160.274 180)
-			(uuid "0079f3d9-597f-465f-8390-5a49db63c5b7")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "SDMMC2.D0" bidirectional
-			(at 324.612 162.814 180)
-			(uuid "e6cf03ec-93a7-4c47-a2cc-7d54965470f2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "SDMMC2.D1" bidirectional
-			(at 324.612 165.354 180)
-			(uuid "2b2594eb-c28b-4d2a-ae3c-13a4103a047c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "UART_TX" bidirectional
 			(at 324.612 167.894 180)
 			(uuid "7587165b-f92b-4025-a974-9b970f824b16")
@@ -6921,46 +6581,6 @@
 		(pin "UART_RX" bidirectional
 			(at 324.612 170.434 180)
 			(uuid "f9b218a1-b9c4-46f4-ab81-949f7945c2bd")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "SDMMC2.D2" bidirectional
-			(at 324.612 172.974 180)
-			(uuid "ac40956e-4d08-497c-bd2c-617166c9efff")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "SDMMC2.D3" bidirectional
-			(at 324.612 175.514 180)
-			(uuid "af0a630d-f73e-414f-b41e-fbe4560c8009")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "WL_HOST_WAKE" bidirectional
-			(at 324.612 178.054 180)
-			(uuid "c02361fa-5ca4-4cfa-af34-1d3d29bc4257")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "WL_REG_ON" bidirectional
-			(at 324.612 180.594 180)
-			(uuid "e9157af4-616a-42f7-b2b4-e4197b73d575")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7001,46 +6621,6 @@
 		(pin "UART1.~{CTS}" bidirectional
 			(at 324.612 190.754 180)
 			(uuid "06711297-afe0-4052-bf52-de13ba764eef")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "BT_RST_N" bidirectional
-			(at 324.612 193.294 180)
-			(uuid "663793e5-9280-4052-bb12-acc38a529edf")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "BT_WAKE" bidirectional
-			(at 324.612 195.834 180)
-			(uuid "12e801a4-9beb-4e79-967b-404b1321d775")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "BT_HOST_WAKE" bidirectional
-			(at 324.612 198.374 180)
-			(uuid "b67ae2d0-7e2e-462c-9d0b-fa1c568e3205")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "BT_LPO" bidirectional
-			(at 324.612 200.914 180)
-			(uuid "2e9207c0-27a0-4f1b-a6f6-88cc119563ff")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7258,6 +6838,246 @@
 			)
 		)
 	)
+	(sheet
+		(at 71.12 129.54)
+		(size 30.48 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fee2cadb-1e4c-4f5a-bd19-e8700d653842")
+		(property "Sheetname" "AIC8800DC"
+			(at 71.12 128.8284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "AIC8800x.kicad_sch"
+			(at 71.12 160.6046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SDMMC2{MMC}" bidirectional
+			(at 101.6 134.62 0)
+			(uuid "f3fe8cfd-5f94-40e2-a2fd-71a406875f04")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART1{UART}" bidirectional
+			(at 101.6 137.16 0)
+			(uuid "a48451af-aa78-4a3c-b188-50a8b7cf1008")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BT_HOST_WAKE" input
+			(at 101.6 142.24 0)
+			(uuid "bc6be2c1-cacd-49f7-bcee-b200f004693f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "WL_HOST_WAKE" input
+			(at 101.6 153.67 0)
+			(uuid "0c929884-ac40-4b48-a126-e83533a104a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "WL_REG_ON" input
+			(at 101.6 156.21 0)
+			(uuid "f62db233-730a-43a0-8532-3365aa7a1f57")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "mote-rv1106g3"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc"
+					(page "6")
+				)
+			)
+		)
+	)
+	(bus
+		(pts
+			(xy 101.6 134.62) (xy 135.89 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "678ee0e0-8715-44be-a1db-4299a78e666b")
+	)
+	(bus
+		(pts
+			(xy 135.89 134.62) (xy 135.89 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a9d3780-0c74-443e-86f0-ee345a98c2e6")
+	)
+	(label "SDMMC2{MMC}"
+		(at 104.14 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d5f9975e-c999-4a5a-bcd5-e4b85879b0d0")
+	)
+	(bus
+		(pts
+			(xy 101.6 137.16) (xy 150 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6901be75-5dbf-4f06-9a3f-9f1496e56660")
+	)
+	(bus
+		(pts
+			(xy 150 137.16) (xy 150 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abbcaaeb-0c25-4bc2-abc5-db2b35e1ff52")
+	)
+	(label "UART1{UART}"
+		(at 104.14 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "27f177f1-5ba6-4bda-bb36-986976e68ea4")
+	)
+	(wire
+		(pts
+			(xy 101.6 142.24) (xy 111.76 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3eb77ca3-b75c-450d-8d3f-4e2969cb2427")
+	)
+	(label "BT_HOST_WAKE"
+		(at 111.76 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1ebeed9a-534d-4d8b-be96-f6b4aae3f69d")
+	)
+	(wire
+		(pts
+			(xy 101.6 153.67) (xy 111.76 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "702ed408-688d-4edd-aaf1-44a18704323a")
+	)
+	(label "WL_HOST_WAKE"
+		(at 111.76 153.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f7fec805-899d-47f2-ab30-3ce867f85bf0")
+	)
+	(wire
+		(pts
+			(xy 101.6 156.21) (xy 111.76 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd3ad25f-bd8c-4bae-85b6-072d449944de")
+	)
+	(label "WL_REG_ON"
+		(at 111.76 156.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "35eb80d3-7216-4465-8bd5-23bf4f7688ec")
+	)
+	(no_connect
+		(at 170.18 105.41)
+		(uuid "ff72e45e-baed-42a5-884f-18a70b61c01c")
+	)
+	(no_connect
+		(at 170.18 107.95)
+		(uuid "8658491d-e698-4e6e-ab55-7647db4c856e")
+	)
+	(no_connect
+		(at 170.18 110.49)
+		(uuid "e70f6879-2a27-4baa-86f6-2f121e2ca031")
+	)
+	(text "AIC8800DC onboard WiFi/BT (exclusive)\nJ8 pins NC: 2/3/5/8/10/12 SDMMC2, 58 WL_HOST_WAKE,\n60 WL_REG_ON, 67-70 BT_RST_N/BT_WAKE/BT_HOST_WAKE/BT_LPO.\nUART1 still on J8 63-66 (shared with AIC BT UART)."
+		(exclude_from_sim no)
+		(at 38.1 167.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dc8aaf01-3d2c-41a7-aef8-5ce81e47ec7c")
+	)
+
 	(sheet_instances
 		(path "/"
 			(page "1")
