@@ -1,0 +1,6 @@
+General-Lib (not a git repo) updated 2026-12-08 Asia/Shanghai:
+  C:\Users\lanpi\workspace\General-Lib\KiCAD\footprints\Local_Audio.pretty\SPU0410LR5H-QB.kicad_mod
+Restored electrical pad "6" smd custom annular GND (OD1.224/ID1.01 at center 0,-0.7345)
+separate from unnumbered NPTH acoustic port drill 0.61. Symbol pin 6 kept.
+Board MK1 instance synced. File backup:
+  mote-rv1106g3-backups/bak-2026-12-08_104727-mk1-pad6/
