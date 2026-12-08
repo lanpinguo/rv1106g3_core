@@ -7499,7 +7499,7 @@
 		(layer "F.Cu")
 		(uuid "51db3c59-d310-4650-a637-e071715055e6")
 		(at 132.437881 83.907844 180)
-		(descr "Knowles SPU0410LR5H-QB analog MEMS mic, bottom port 3.76x3.00; pad6 annular SMD OD1.224/ID1.01 GND (anchor on ring) + NPTH acoustic AP Ø0.61 (RevH land AP0.61; copper ID for 0.2 hole clearance)")
+		(descr "Knowles SPU0410LR5H-QB analog MEMS mic, bottom port 3.76x3.00; pad6 annular SMD OD1.224/ID1.01 GND (anchor on ring) + NPTH acoustic AP 脴0.61 (RevH land AP0.61; copper ID for 0.2 hole clearance)")
 		(tags "MEMS microphone analog SPU0410 bottom-port NPTH")
 		(property "Reference" "MK1"
 			(at 0 -2.8 0)
@@ -22470,14 +22470,13 @@
 			)
 		)
 	)
-	(footprint "Crystal:Crystal_SMD_Abracon_ABM10-4Pin_2.5x2.0mm"
+	(footprint "Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm"
 		(layer "B.Cu")
 		(uuid "99d1465a-9f99-4d8f-813f-aab8fb0b8131")
-		(at 99.115381 78.357844)
-		(descr "Abracon Miniature Ceramic Smd Crystal ABM10 http://www.abracon.com/Resonators/ABM10.pdf")
-		(tags "SMD SMT crystal Abracon ABM10")
+		(at 104.165381 68.757844 90)
+		(descr "SMD2016/4, Crystal, 2.0x1.6mm package, SMD, http://www.q-crystal.com/upload/5/2015552223166229.pdf")
 		(property "Reference" "Y2"
-			(at 0 2.5 180)
+			(at 0 2 270)
 			(layer "B.SilkS")
 			(uuid "77dc08ec-c66c-4f47-9d31-714b95ad3315")
 			(effects
@@ -22489,7 +22488,7 @@
 			)
 		)
 		(property "Value" "26MHz"
-			(at 0.04 -2.5 180)
+			(at 0 -2 270)
 			(layer "B.Fab")
 			(uuid "032d1c8e-2067-49ee-a295-5e920375858e")
 			(effects
@@ -22501,39 +22500,35 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 180)
-			(unlocked yes)
+			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "e0d7f65a-9094-4ae5-a7e3-246e7e18397b")
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 				(justify mirror)
 			)
 		)
 		(property "Description" "26 MHz 3225 crystal, CL=12pF typ (Oz64)"
-			(at 0 0 180)
-			(unlocked yes)
+			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "3ebd6241-dd67-4558-ac45-e443b17a557f")
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 				(justify mirror)
 			)
 		)
 		(property "MPN" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "fa074f96-96d4-48a1-98ac-2860ec9a77be")
+			(uuid "025e4511-fee3-4d66-aaf5-660180c2384b")
 			(effects
 				(font
 					(size 1 1)
@@ -22555,8 +22550,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -1.29 0.75)
-			(end -1.29 1.54)
+			(start -1.41 -1.21)
+			(end 1.41 -1.21)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -22565,8 +22560,8 @@
 			(uuid "aec38d11-a33b-4500-9f2e-3bd88409c19e")
 		)
 		(fp_line
-			(start -1.11 0.11)
-			(end -1.11 -0.11)
+			(start -1.41 1.21)
+			(end -1.41 -1.21)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -22574,166 +22569,83 @@
 			(layer "B.SilkS")
 			(uuid "fbf1004e-d6d0-488c-9436-89c678f040e9")
 		)
-		(fp_line
-			(start -0.5 1.54)
-			(end -1.29 1.54)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "f37d5e2f-5772-4c24-b11d-81715896480c")
-		)
-		(fp_line
-			(start 1.11 0.11)
-			(end 1.11 -0.11)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "4319159e-6399-45e3-a1f5-97dad9209d8a")
-		)
-		(fp_line
-			(start -1.53 -1.78)
-			(end 1.53 -1.78)
+		(fp_rect
+			(start -1.5 1.3)
+			(end 1.5 -1.3)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
+			(fill no)
 			(layer "B.CrtYd")
-			(uuid "4f3de07f-db9b-4649-bb86-2b6a8a9768d2")
+			(uuid "33689fc6-953e-429b-a66d-28147a4ea639")
 		)
-		(fp_line
-			(start -1.53 1.78)
-			(end -1.53 -1.78)
-			(stroke
-				(width 0.05)
-				(type solid)
+		(fp_poly
+			(pts
+				(xy 1 0.8) (xy 1 -0.8) (xy -0.6 -0.8) (xy -1 -0.4) (xy -1 0.8)
 			)
-			(layer "B.CrtYd")
-			(uuid "48c1fda7-5986-4186-8df6-e05600eb6cc5")
-		)
-		(fp_line
-			(start 1.53 1.78)
-			(end -1.53 1.78)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "c54a2811-71dc-4331-9559-012cd8b06283")
-		)
-		(fp_line
-			(start 1.53 1.78)
-			(end 1.53 -1.78)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "dcfbff53-43ef-4a21-a4e8-a493f2d33ea4")
-		)
-		(fp_line
-			(start -1 -1.25)
-			(end 1 -1.25)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
+			(fill no)
 			(layer "B.Fab")
-			(uuid "eb206c50-22df-42dc-9bd4-ea82f41db083")
-		)
-		(fp_line
-			(start -1 0.75)
-			(end -1 -1.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "1c158e24-41a2-4d11-b7fe-fe4cda95af4a")
-		)
-		(fp_line
-			(start -0.5 1.25)
-			(end -1 0.75)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "95bf6d03-c04d-47dc-bc21-3c45712c5a09")
-		)
-		(fp_line
-			(start -0.5 1.25)
-			(end 1 1.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "29495807-e0ba-4218-8554-e8bcf639fbce")
-		)
-		(fp_line
-			(start 1 1.25)
-			(end 1 -1.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "33404572-e64c-469c-9bdb-6289f27aadfd")
+			(uuid "421a374b-57ae-4c20-8dfb-f3c572770fa2")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 270)
 			(layer "B.Fab")
 			(uuid "cfc5d402-892f-4345-bfd5-7731410b900a")
 			(effects
 				(font
 					(size 0.5 0.5)
-					(thickness 0.075)
+					(thickness 0.08)
 				)
 				(justify mirror)
 			)
 		)
-		(pad "1" smd rect
-			(at -0.625 0.825)
-			(size 0.8 0.9)
+		(pad "1" smd roundrect
+			(at -0.7 -0.55 90)
+			(size 0.9 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net "Net-(U6-XTAL1)")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "0e05765c-25fb-490c-bf37-156dd1cd7914")
 		)
-		(pad "2" smd rect
-			(at -0.625 -0.825)
-			(size 0.8 0.9)
+		(pad "2" smd roundrect
+			(at 0.7 -0.55 90)
+			(size 0.9 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net "GND")
 			(pinfunction "G_2")
 			(pintype "passive")
 			(uuid "faea755d-ae72-4c51-aca9-05e2e692e999")
 		)
-		(pad "3" smd rect
-			(at 0.625 -0.825)
-			(size 0.8 0.9)
+		(pad "3" smd roundrect
+			(at 0.7 0.55 90)
+			(size 0.9 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net "Net-(U6-XTAL2)")
 			(pinfunction "3_3")
 			(pintype "passive")
 			(uuid "dba24c0d-e456-4f1e-a369-963e5ea1063b")
 		)
-		(pad "4" smd rect
-			(at 0.625 0.825)
-			(size 0.8 0.9)
+		(pad "4" smd roundrect
+			(at -0.7 0.55 90)
+			(size 0.9 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.25)
 			(net "GND")
 			(pinfunction "G_4")
 			(pintype "passive")
 			(uuid "0c54922c-f1cb-4a9b-a2f3-1fc9f26c64e2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_Abracon_ABM10-4Pin_2.5x2.0mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_2016-4Pin_2.0x1.6mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
