@@ -1574,392 +1574,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R_Pack04"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "RN"
-				(at -7.62 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R_Pack04"
-				(at 5.08 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 6.985 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "4 resistor network, parallel topology"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R network parallel topology isolated"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "DIP* SOIC* R*Array*Concave* R*Array*Convex* MSOP*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_Pack04_0_1"
-				(rectangle
-					(start -6.35 -2.413)
-					(end 3.81 2.413)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -5.715 1.905)
-					(end -4.445 -1.905)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 1.905) (xy -5.08 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 -2.54) (xy -5.08 -1.905)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -3.175 1.905)
-					(end -1.905 -1.905)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 1.905) (xy -2.54 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -2.54) (xy -2.54 -1.905)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -0.635 1.905)
-					(end 0.635 -1.905)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.905) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.54) (xy 0 -1.905)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 1.905 1.905)
-					(end 3.175 -1.905)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.905) (xy 2.54 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 2.54 -1.905)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_Pack04_1_1"
-				(pin passive line
-					(at -5.08 -5.08 90)
-					(length 2.54)
-					(name "R1.1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -5.08 90)
-					(length 2.54)
-					(name "R2.1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 90)
-					(length 2.54)
-					(name "R3.1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "R4.1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "R4.2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 5.08 270)
-					(length 2.54)
-					(name "R3.2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 5.08 270)
-					(length 2.54)
-					(name "R2.2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 5.08 270)
-					(length 2.54)
-					(name "R1.2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R_Small"
 			(pin_numbers
 				(hide yes)
@@ -2511,28 +2125,6 @@
 		)
 		(uuid "6040ef4a-d54d-5746-8645-0477cf2e8761")
 	)
-	(text "Onboard exclusive SDIO: U1/J8 on shared SDMMC2.*; AIC via R33-R38 0R (DNP可切断 AIC SDIO，供 LCD D8–D13). WL/BT ctrl still onboard-only."
-		(exclude_from_sim no)
-		(at 25 20 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "60bf94ed-ab80-4e52-b748-b32118b12163")
-	)
-	(text "Power notes:\n- VDD33 / VDD33_PA: +3V3 with 4.7uF+1uF at each pin; C104 0.1uF on the inlet (Oz64).\n- Decoupling GND vias: do not share with other branches.\n- V_RF: SW1 -- 10uH (Isat>=200mA, RDC<=300mohm, e.g. MPH201612S100MT) -- SW2/V_RF,\n  plus 4.7uF+1uF. Do not feed V_RF from a board rail.\n- V_CORE: internal ~0.9V, 1uF only. Do NOT connect to board +0V9 (that rail is for RV1106).\n- AVDD: internal 1.3V, 1uF only.\n- AVDD18: internal 1.8V OUTPUT, 1uF only. Do NOT short to board +1V8 (avoids fighting the PMIC).\n- VIO: tied to +1V8 because RV1106 SDMMC2 (sheet net) is wired to SDMMC1_M0 pins 109-114\n  (GPIO2_A0..A5), whose IO supply is GPIO5_VCC, placed on the +1V8 rail in mpu.kicad_sch."
-		(exclude_from_sim no)
-		(at 14.732 14.224 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "636ece5d-1a9d-5758-ae9a-5713f5db226e")
-	)
 	(text "Host interface:\n- SDMMC2 CLK/CMD/D0-D3 via R33-R38 0R series to AIC SDIO (DNP cuts AIC for LCD D8-D13); CMD/D0-D3 have 10k pull-ups to VIO on shared side.\n- UART1 crossed through 33R (host TXD->AIC RX, AIC TX->host RXD, RTS/CTS crossed).\n- WL_REG_ON -- 10k --> PWRKEY (do not hard-tie PWRKEY to VIO; it would stay always-on).\n- GPIOB2/WF_WAK_HST -> WL_HOST_WAKE; GPIOB3/BT_WAK_HST -> BT_HOST_WAKE.\n- AIC8800DC has no BT_LPO / BT_RST_N / BT_WAKE pins (HST_WAK_* are reserved, usually unused in SDIO).\n  Those three MPU pins are no-connected on the root sheet; do not stub them here.\n- USB_DM/DP, PCM and unused GPIOA left unconnected (no USB)."
 		(exclude_from_sim no)
 		(at 176.276 21.59 0)
@@ -2556,6 +2148,12 @@
 		(uuid "eed59eb7-e069-542f-80da-d95f7e2cbdb0")
 	)
 	(junction
+		(at 87.884 47.244)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "12043903-185a-489b-8395-7931711155f7")
+	)
+	(junction
 		(at 100.838 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2566,12 +2164,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2ee3299d-48a5-4c22-acfd-3f866fcf5bc8")
-	)
-	(junction
-		(at 87.884 47.244)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3f28dffa-bbbc-4756-a5ab-1a7f16b9e494")
 	)
 	(junction
 		(at 101.6 47.244)
@@ -2669,7 +2261,7 @@
 		(uuid "0f5af9c2-6daa-529f-bd19-48924e95432e")
 	)
 	(bus_entry
-		(at 203.2 104.14)
+		(at 193.04 104.14)
 		(size 2.54 -2.54)
 		(stroke
 			(width 0)
@@ -2678,7 +2270,7 @@
 		(uuid "2094185d-aefa-539e-9fa3-e5baf0c57649")
 	)
 	(bus_entry
-		(at 203.2 93.98)
+		(at 193.04 93.98)
 		(size 2.54 -2.54)
 		(stroke
 			(width 0)
@@ -2687,7 +2279,7 @@
 		(uuid "3a6fd247-8531-5bd8-9a31-8707831afe16")
 	)
 	(bus_entry
-		(at 203.2 106.68)
+		(at 193.04 106.68)
 		(size 2.54 -2.54)
 		(stroke
 			(width 0)
@@ -2696,7 +2288,7 @@
 		(uuid "3f90389d-9cca-5520-8f02-ba3d8cc6b80c")
 	)
 	(bus_entry
-		(at 203.2 96.52)
+		(at 193.04 96.52)
 		(size 2.54 -2.54)
 		(stroke
 			(width 0)
@@ -2705,7 +2297,7 @@
 		(uuid "473c1310-16c1-5716-9cc4-a501ae21d719")
 	)
 	(bus_entry
-		(at 203.2 99.06)
+		(at 193.04 99.06)
 		(size 2.54 -2.54)
 		(stroke
 			(width 0)
@@ -2732,7 +2324,7 @@
 		(uuid "7fea449b-e90b-591f-87fa-6baf0bd56f2c")
 	)
 	(bus_entry
-		(at 203.2 101.6)
+		(at 193.04 101.6)
 		(size 2.54 -2.54)
 		(stroke
 			(width 0)
@@ -2761,7 +2353,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 101.6) (xy 177.8 101.6)
+			(xy 153.67 101.6) (xy 193.04 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2811,7 +2403,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 99.06) (xy 177.8 99.06)
+			(xy 153.67 99.06) (xy 193.04 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2951,7 +2543,7 @@
 	)
 	(bus
 		(pts
-			(xy 205.74 91.44) (xy 208.28 91.44)
+			(xy 195.58 91.44) (xy 198.12 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2961,7 +2553,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 93.98) (xy 177.8 93.98)
+			(xy 153.67 93.98) (xy 193.04 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2991,16 +2583,6 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 104.14) (xy 203.2 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4041b3b1-5b85-49ed-9424-b0b317161531")
-	)
-	(wire
-		(pts
 			(xy 104.902 129.286) (xy 104.902 132.334)
 		)
 		(stroke
@@ -3021,7 +2603,7 @@
 	)
 	(bus
 		(pts
-			(xy 205.74 91.44) (xy 205.74 106.68)
+			(xy 195.58 91.44) (xy 195.58 106.68)
 		)
 		(stroke
 			(width 0)
@@ -3101,23 +2683,13 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 96.52) (xy 177.8 96.52)
+			(xy 153.67 96.52) (xy 193.04 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "56ae669f-6c25-4f08-96a8-53759d314039")
-	)
-	(wire
-		(pts
-			(xy 187.96 96.52) (xy 203.2 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5a94f03e-254f-4d60-b568-ea47deb0a191")
 	)
 	(wire
 		(pts
@@ -3138,16 +2710,6 @@
 			(type default)
 		)
 		(uuid "63cf075d-c47b-5c54-967d-d608a177902b")
-	)
-	(wire
-		(pts
-			(xy 187.96 93.98) (xy 203.2 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "678a15de-54d9-478b-baa6-fc180493d065")
 	)
 	(wire
 		(pts
@@ -3178,16 +2740,6 @@
 			(type default)
 		)
 		(uuid "6b8d1828-00dd-5966-b651-b628d9624f3f")
-	)
-	(wire
-		(pts
-			(xy 187.96 106.68) (xy 203.2 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6c541c43-c505-4312-9dcd-74e897ddf908")
 	)
 	(wire
 		(pts
@@ -3271,7 +2823,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 106.68) (xy 177.8 106.68)
+			(xy 153.67 106.68) (xy 193.04 106.68)
 		)
 		(stroke
 			(width 0)
@@ -3318,16 +2870,6 @@
 			(type default)
 		)
 		(uuid "8ee57671-fa2f-4171-8166-c4ce5fe3e4b6")
-	)
-	(wire
-		(pts
-			(xy 187.96 101.6) (xy 203.2 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "90770347-3a40-4411-8778-be1b058d4dd9")
 	)
 	(wire
 		(pts
@@ -3451,17 +2993,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 99.06) (xy 203.2 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c1ea2f76-c3ff-4979-ba69-c7f2442ff11c")
-	)
-	(wire
-		(pts
-			(xy 153.67 104.14) (xy 177.8 104.14)
+			(xy 153.67 104.14) (xy 193.04 104.14)
 		)
 		(stroke
 			(width 0)
@@ -3528,6 +3060,16 @@
 			(type default)
 		)
 		(uuid "da2713d2-9471-46fd-9700-704f0a283449")
+	)
+	(wire
+		(pts
+			(xy 77.47 47.244) (xy 87.884 47.244)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e429ac08-0366-4c41-86b1-4a4888dc8093")
 	)
 	(wire
 		(pts
@@ -3619,8 +3161,18 @@
 		)
 		(uuid "fc8979ac-c843-508c-8213-59d113f2942c")
 	)
+	(label "RF_IN"
+		(at 108.966 47.244 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "071f2ccd-c853-46c1-8c4e-64a42b2f16e9")
+	)
 	(label "SDMMC2.CLK"
-		(at 190.5 99.06 0)
+		(at 180.34 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3629,8 +3181,18 @@
 		)
 		(uuid "14fdf134-a2e6-538a-9c71-82d065591726")
 	)
+	(label "RF_OUT"
+		(at 78.486 47.244 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "18539510-be33-47e3-ab07-7babc87a915a")
+	)
 	(label "SDMMC2.CMD"
-		(at 190.5 101.6 0)
+		(at 180.34 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3640,7 +3202,7 @@
 		(uuid "2cfa8632-28d8-54d2-b47e-4d3398b8edfd")
 	)
 	(label "SDMMC2.D1"
-		(at 190.5 93.98 0)
+		(at 180.34 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3648,36 +3210,6 @@
 			(justify left bottom)
 		)
 		(uuid "33116570-d7db-5019-bef9-c2de00ade143")
-	)
-	(label "AIC_SDIO_D0"
-		(at 163.322 96.52 180)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify right bottom)
-		)
-		(uuid "3960cf81-5372-42b4-a649-3728921dbcc7")
-	)
-	(label "AIC_SDIO_CLK"
-		(at 164.084 99.06 180)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify right bottom)
-		)
-		(uuid "3c6adf53-4aa2-4634-9f73-574173307af4")
-	)
-	(label "AIC_SDIO_D3"
-		(at 163.576 104.14 180)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify right bottom)
-		)
-		(uuid "3ef5ca86-88df-490c-aea2-59eb89a8f8a4")
 	)
 	(label "UART1.~{RTS}"
 		(at 179.324 149.86 0)
@@ -3688,16 +3220,6 @@
 			(justify left bottom)
 		)
 		(uuid "5d883831-32aa-5af9-b6cf-af1c775a7542")
-	)
-	(label "AIC_SDIO_CMD"
-		(at 164.338 101.6 180)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify right bottom)
-		)
-		(uuid "8dd3e0cb-df1f-4f6b-bf76-292cc66425a0")
 	)
 	(label "UART1.RXD"
 		(at 65.786 126.746 0)
@@ -3718,16 +3240,6 @@
 			(justify left bottom)
 		)
 		(uuid "b2f88839-8c4e-5498-96a6-d1a41ce47477")
-	)
-	(label "AIC_SDIO_D2"
-		(at 163.83 106.68 180)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify right bottom)
-		)
-		(uuid "b8286424-5d91-4268-ab61-d6fc9ad3d6ea")
 	)
 	(label "WL_REG_ON"
 		(at 66.04 69.85 0)
@@ -3750,7 +3262,7 @@
 		(uuid "bdb92970-6790-5143-89f3-248e2fa49791")
 	)
 	(label "SDMMC2.D2"
-		(at 190.5 106.68 0)
+		(at 180.34 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3790,7 +3302,7 @@
 		(uuid "dfa6165d-c4f9-52d1-a732-3e5129ed742c")
 	)
 	(label "SDMMC2.D3"
-		(at 190.5 104.14 0)
+		(at 180.34 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3798,16 +3310,6 @@
 			(justify left bottom)
 		)
 		(uuid "e4dd6117-e70a-5bb3-b7d7-3112e2cc1e7f")
-	)
-	(label "AIC_SDIO_D1"
-		(at 163.322 93.98 180)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify right bottom)
-		)
-		(uuid "f2a2793e-d476-4dbd-b210-a582b89e3f5a")
 	)
 	(label "UART1.TXD"
 		(at 66.294 102.87 0)
@@ -3820,7 +3322,7 @@
 		(uuid "f6988a3c-f072-5b50-808c-801776e38062")
 	)
 	(label "SDMMC2.D0"
-		(at 190.5 96.52 0)
+		(at 180.34 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3864,7 +3366,7 @@
 	)
 	(hierarchical_label "SDMMC2{MMC}"
 		(shape bidirectional)
-		(at 208.28 91.44 0)
+		(at 198.12 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3988,7 +3490,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 82.804 47.244 0)
+		(at 72.39 47.244 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3999,7 +3501,7 @@
 		(dnp no)
 		(uuid "0ce9ccba-526f-51a7-90b2-b855c1ec6679")
 		(property "Reference" "J2"
-			(at 82.804 44.196 0)
+			(at 72.39 44.196 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4009,7 +3511,7 @@
 			)
 		)
 		(property "Value" "U.FL"
-			(at 78.232 47.244 0)
+			(at 67.818 47.244 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4019,7 +3521,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
-			(at 82.804 47.244 0)
+			(at 72.39 47.244 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4030,7 +3532,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.804 47.244 0)
+			(at 72.39 47.244 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4041,7 +3543,7 @@
 			)
 		)
 		(property "Description" "Hirose U.FL antenna connector, 50 Ohm"
-			(at 82.804 47.244 0)
+			(at 72.39 47.244 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4052,7 +3554,51 @@
 			)
 		)
 		(property "MPN" "HRS U.FL-R-SMT-1(80)"
-			(at 82.804 47.244 0)
+			(at 72.39 47.244 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Author" ""
+			(at 72.39 47.244 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 72.39 47.244 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 72.39 47.244 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 72.39 47.244 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4131,6 +3677,50 @@
 			)
 		)
 		(property "Description" "VIO decoupling 0.1uF"
+			(at 176.276 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Author" ""
+			(at 176.276 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 176.276 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 176.276 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 176.276 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -4242,6 +3832,50 @@
 				)
 			)
 		)
+		(property "Author" ""
+			(at 150.876 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 150.876 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 150.876 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 150.876 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f511723d-7b8d-5f96-9764-932786b2fcad")
 		)
@@ -4312,6 +3946,50 @@
 		)
 		(property "Description" "RF_IND to GND, 1.2 nH"
 			(at 94.488 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Author" ""
+			(at 94.488 90.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 94.488 90.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 94.488 90.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 94.488 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4792,6 +4470,50 @@
 				)
 			)
 		)
+		(property "Author" ""
+			(at 127 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 127 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 127 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 127 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "41f7698e-6d91-4265-a199-f7ecf3b839c5")
 		)
@@ -5053,6 +4775,50 @@
 				)
 			)
 		)
+		(property "Author" ""
+			(at 115.824 134.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 115.824 134.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 115.824 134.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 115.824 134.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6d420ce1-8df0-5cee-9199-ce9a50e4ee17")
 		)
@@ -5122,6 +4888,50 @@
 			)
 		)
 		(property "Description" "RF pi matching cap, DNP/NC (typical-application pi)"
+			(at 101.6 49.784 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Author" ""
+			(at 101.6 49.784 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 101.6 49.784 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 101.6 49.784 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 101.6 49.784 0)
 			(hide yes)
 			(show_name no)
@@ -5226,117 +5036,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Pack04")
-		(at 182.88 109.22 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "608b0a65-dd01-4501-9e5e-699ac8cfa7a8")
-		(property "Reference" "RN4"
-			(at 183.896 114.554 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0R"
-			(at 187.96 114.554 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_Array_Concave_4x0402"
-			(at 182.88 116.205 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4 resistor network, parallel topology"
-			(at 182.88 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CAT10-473J4LF"
-			(at 182.88 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "46704b8a-3058-4f00-9f06-8143d6f08844")
-		)
-		(pin "7"
-			(uuid "45b0f8c0-213f-48ad-9d1d-ad3c617c7df4")
-		)
-		(pin "2"
-			(uuid "555d71ef-0c8e-4e22-852c-4b5537a0306f")
-		)
-		(pin "1"
-			(uuid "e057aa06-c019-4e93-be9d-11f209065fcb")
-		)
-		(pin "8"
-			(uuid "62f78353-1b2d-4a4c-92c8-9f904fbdf762")
-		)
-		(pin "3"
-			(uuid "c38ac3a0-5f04-466b-900e-27094e978dc6")
-		)
-		(pin "4"
-			(uuid "9afc711b-0c15-4703-8626-94ee8384e23d")
-		)
-		(pin "6"
-			(uuid "b8952934-a294-4dc9-a34e-4816825c3e82")
-		)
-		(instances
-			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
-					(reference "RN4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 108.712 62.23 0)
 		(unit 1)
@@ -5390,6 +5089,50 @@
 			)
 		)
 		(property "Description" "AVDD 1.3V internal rail decoupling only"
+			(at 108.712 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Author" ""
+			(at 108.712 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 108.712 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 108.712 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 108.712 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -5479,6 +5222,50 @@
 				)
 			)
 		)
+		(property "Author" ""
+			(at 87.884 49.784 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 87.884 49.784 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 87.884 49.784 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 87.884 49.784 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1b29d94a-d9cb-5ea8-a9ac-580c76d98554")
 		)
@@ -5548,6 +5335,50 @@
 			)
 		)
 		(property "Description" "VDD33_PA decoupling 4.7uF"
+			(at 100.838 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Author" ""
+			(at 100.838 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 100.838 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 100.838 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 100.838 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -5715,6 +5546,50 @@
 				)
 			)
 		)
+		(property "Author" ""
+			(at 124.46 135.382 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 124.46 135.382 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 124.46 135.382 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 124.46 135.382 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8b1e169e-1a27-5c79-9e02-fe7c47226fa7")
 		)
@@ -5810,7 +5685,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 82.804 52.324 0)
+		(at 72.39 52.324 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5820,7 +5695,7 @@
 		(dnp no)
 		(uuid "73fff853-1da4-59b8-bcc6-8ac0d24257d1")
 		(property "Reference" "#PWR061"
-			(at 82.804 58.674 0)
+			(at 72.39 58.674 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5831,7 +5706,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 82.804 56.134 0)
+			(at 72.39 56.134 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5842,7 +5717,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 82.804 52.324 0)
+			(at 72.39 52.324 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5853,7 +5728,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.804 52.324 0)
+			(at 72.39 52.324 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5864,7 +5739,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 82.804 52.324 0)
+			(at 72.39 52.324 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5940,6 +5815,50 @@
 			)
 		)
 		(property "Description" "V_RF decoupling 4.7uF"
+			(at 142.748 53.848 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Author" ""
+			(at 142.748 53.848 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 142.748 53.848 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 142.748 53.848 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 142.748 53.848 0)
 			(hide yes)
 			(show_name no)
@@ -6176,6 +6095,50 @@
 		)
 		(property "Description" "GPIOA5/UART1_TX series 33R to UART1.RXD"
 			(at 83.058 126.746 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Author" ""
+			(at 83.058 126.746 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 83.058 126.746 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 83.058 126.746 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 83.058 126.746 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6574,6 +6537,50 @@
 				)
 			)
 		)
+		(property "Author" ""
+			(at 154.686 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 154.686 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 154.686 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 154.686 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8eecae6c-412d-5380-80be-5d0b5273395f")
 		)
@@ -6644,6 +6651,50 @@
 		)
 		(property "Description" "RF_ANT series matching 1.8 nH"
 			(at 94.488 47.244 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Author" ""
+			(at 94.488 47.244 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 94.488 47.244 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 94.488 47.244 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 94.488 47.244 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6800,6 +6851,50 @@
 			)
 		)
 		(property "Description" "VIO decoupling 1uF (tied to RV1106 SDMMC2 IO domain +1V8)"
+			(at 168.91 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Author" ""
+			(at 168.91 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 168.91 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 168.91 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 168.91 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6967,6 +7062,50 @@
 				)
 			)
 		)
+		(property "Author" ""
+			(at 98.806 134.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 98.806 134.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 98.806 134.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 98.806 134.874 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "57cd0674-8624-59cd-a6e6-5906138c543a")
 		)
@@ -7037,6 +7176,50 @@
 		)
 		(property "Description" "UART1.TXD series 33R to GPIOA3/UART1_RX"
 			(at 82.042 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Author" ""
+			(at 82.042 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 82.042 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 82.042 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 82.042 102.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7125,6 +7308,50 @@
 				)
 			)
 		)
+		(property "Author" ""
+			(at 163.576 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 163.576 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 163.576 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 163.576 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "64ffb24d-353d-5041-bd04-be9bdb1f09f6")
 		)
@@ -7195,6 +7422,50 @@
 		)
 		(property "Description" "WL_REG_ON series 10k to PWRKEY (active-high, internal 200k pulldown)"
 			(at 80.518 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Author" ""
+			(at 80.518 69.85 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 80.518 69.85 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 80.518 69.85 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 80.518 69.85 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7361,6 +7632,50 @@
 				)
 			)
 		)
+		(property "Author" ""
+			(at 92.456 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 92.456 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 92.456 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 92.456 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b83cab0b-edc7-53af-b614-d513dbe60384")
 		)
@@ -7517,6 +7832,50 @@
 				)
 			)
 		)
+		(property "Author" ""
+			(at 129.286 61.722 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 129.286 61.722 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 129.286 61.722 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 129.286 61.722 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cc334732-02d9-5ed5-a7b7-de22699c8103")
 		)
@@ -7527,117 +7886,6 @@
 			(project "mote-rv1106g3"
 				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "C58")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Pack04")
-		(at 182.88 99.06 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e63d02ee-c6ee-44b5-9ebc-2f61927731ad")
-		(property "Reference" "RN3"
-			(at 184.658 90.932 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0R"
-			(at 187.96 90.932 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_Array_Concave_4x0402"
-			(at 182.88 106.045 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4 resistor network, parallel topology"
-			(at 182.88 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CAT10-473J4LF"
-			(at 182.88 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "676d6d43-0e21-4b6f-b043-52254b7cb337")
-		)
-		(pin "7"
-			(uuid "f269e6d9-f535-4b1b-9cd5-8ad60febf41e")
-		)
-		(pin "2"
-			(uuid "e0ead249-d873-43db-88a0-beb8d745b7d9")
-		)
-		(pin "1"
-			(uuid "43a26f2e-19b2-45aa-b8a9-f4f3e3256be4")
-		)
-		(pin "8"
-			(uuid "b5d401a6-b290-44bc-8de1-20e76d0b70ee")
-		)
-		(pin "3"
-			(uuid "e9a91b4c-4102-4e1a-bde8-6773e25cd271")
-		)
-		(pin "4"
-			(uuid "b2018f3d-9340-4e80-ac7b-b14048bfa2d5")
-		)
-		(pin "6"
-			(uuid "1af2c9e8-79d3-4091-879c-0bb632af1c12")
-		)
-		(instances
-			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
-					(reference "RN3")
 					(unit 1)
 				)
 			)
@@ -7697,6 +7945,50 @@
 			)
 		)
 		(property "Description" "VDD33 decoupling 1uF"
+			(at 140.208 61.722 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Author" ""
+			(at 140.208 61.722 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 140.208 61.722 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 140.208 61.722 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 140.208 61.722 0)
 			(hide yes)
 			(show_name no)
@@ -7797,6 +8089,50 @@
 				)
 			)
 		)
+		(property "Author" ""
+			(at 108.712 142.494 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 108.712 142.494 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 108.712 142.494 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 108.712 142.494 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "15253253-a694-54f5-b97f-e43d46dedd2b")
 		)
@@ -7872,6 +8208,50 @@
 			)
 		)
 		(property "Description" "V_CORE 0.9V internal rail decoupling only; do not tie to board +0V9"
+			(at 158.75 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Author" ""
+			(at 158.75 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 158.75 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 158.75 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 158.75 86.36 0)
 			(hide yes)
 			(show_name no)

@@ -2104,6 +2104,17 @@
 		)
 		(uuid "72602e53-dcef-4d3a-9993-b8f2c0c7a599")
 	)
+	(text "LCD_D8–D13 与板载 AIC8800 SDIO 共球，焊接 AIC 时勿接屏高位"
+		(exclude_from_sim no)
+		(at 135.4 48.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8074af8f-8cfa-41cf-9576-87a55cd4a974")
+	)
 	(text "USB Host 经 J8 引出（板载 J5/J6 与 U13 供电已删除）：\n55=USB_DP，57=USB_DM（奇数排相邻，位于右侧靠近 U1 USB 球），53/56=GND 隔离与回流（58=NC；WL_HOST_WAKE 仅板载 AIC8800）。\n设备 VBUS 使用 J8-59 的 +5V（F1 后，无 U13 限流；单触点额定 ≤0.5A），紧邻 USB。\nUSB_VBUSDET 引出到 J8-61（原冗余 GND，邻 +5V）；板上不分压、不绑 3.3V/5V，由扩展板驱动或检测。勿直接接 5V。\n仅扩展板应接入 USB 设备；高速差分在子板侧做 ESD/等长。nPOR 在左侧 9，远离 USB。"
 		(exclude_from_sim no)
 		(at 19 198 0)
@@ -2125,6 +2136,44 @@
 			(justify left top)
 		)
 		(uuid "d64279c8-070a-469e-a67c-4a7c3b2362a0")
+	)
+	(no_connect
+		(at 107.46 138.9)
+		(uuid "2850398f-f9b2-4633-80d6-8f8719174538")
+	)
+	(no_connect
+		(at 163.34 138.9)
+		(uuid "dea8b049-1c78-4f97-ad2a-fbb072aae50a")
+	)
+	(wire
+		(pts
+			(xy 163.34 136.36) (xy 170.96 136.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "004d23f7-0f2b-4aac-b7ea-09676905d541")
+	)
+	(wire
+		(pts
+			(xy 163.34 123.66) (xy 170.96 123.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03eff82a-0abd-401a-9410-bcab672f4c73")
+	)
+	(wire
+		(pts
+			(xy 163.34 126.2) (xy 170.96 126.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07de7783-b019-4eac-b9f9-3d9265917f75")
 	)
 	(wire
 		(pts
@@ -2308,16 +2357,6 @@
 	)
 	(wire
 		(pts
-			(xy 135 161) (xy 135 166)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45aaa048-39a3-4316-b4ab-e54494672290")
-	)
-	(wire
-		(pts
 			(xy 107.46 98.26) (xy 99.84 98.26)
 		)
 		(stroke
@@ -2408,6 +2447,16 @@
 	)
 	(wire
 		(pts
+			(xy 163.34 62.7) (xy 170.96 62.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e1e82c0-6144-4a3f-aa3d-e9e3bd869102")
+	)
+	(wire
+		(pts
 			(xy 163.34 83.02) (xy 170.96 83.02)
 		)
 		(stroke
@@ -2428,6 +2477,16 @@
 	)
 	(wire
 		(pts
+			(xy 107.46 136.36) (xy 99.84 136.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "665fa34b-a7fb-45ed-b799-422da4df1a37")
+	)
+	(wire
+		(pts
 			(xy 163.34 116.04) (xy 170.96 116.04)
 		)
 		(stroke
@@ -2435,6 +2494,16 @@
 			(type default)
 		)
 		(uuid "6716bfad-1f0e-4e23-9a18-55edaef582ae")
+	)
+	(wire
+		(pts
+			(xy 163.34 65.24) (xy 170.96 65.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6863fe3f-428f-4aba-9d62-eb5c9ab8bcc9")
 	)
 	(wire
 		(pts
@@ -2475,6 +2544,16 @@
 			(type default)
 		)
 		(uuid "71cd2cd6-e27a-4a61-bef9-c63f77726261")
+	)
+	(wire
+		(pts
+			(xy 163.34 60.16) (xy 170.96 60.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73861ccf-ee0c-435a-a26d-bff53506691a")
 	)
 	(wire
 		(pts
@@ -2618,6 +2697,16 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 160.274) (xy 134.62 166.116)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb1ec0f6-5dbe-41ac-a196-6cbfeb5348d4")
+	)
+	(wire
+		(pts
 			(xy 107.46 85.56) (xy 99.84 85.56)
 		)
 		(stroke
@@ -2665,6 +2754,16 @@
 			(type default)
 		)
 		(uuid "c6629876-2310-437e-91c1-6b38dc5e10a0")
+	)
+	(wire
+		(pts
+			(xy 107.46 57.62) (xy 99.84 57.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca6c9f07-d2d4-44cd-967f-87c2b7113ebf")
 	)
 	(wire
 		(pts
@@ -2758,6 +2857,16 @@
 	)
 	(wire
 		(pts
+			(xy 163.34 52.54) (xy 170.96 52.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e90f4eac-e91e-4642-b9da-c8cc40bde70c")
+	)
+	(wire
+		(pts
 			(xy 105 24) (xy 105 29)
 		)
 		(stroke
@@ -2785,6 +2894,16 @@
 			(type default)
 		)
 		(uuid "f40d89fb-08e0-4a77-8063-919ed4dc55ea")
+	)
+	(wire
+		(pts
+			(xy 107.46 55.08) (xy 99.84 55.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f57a478a-33bc-4a71-a293-620579660b17")
 	)
 	(wire
 		(pts
@@ -2906,17 +3025,6 @@
 		)
 		(uuid "42643525-fa6a-4bc3-8f27-0931ffa7c338")
 	)
-	(hierarchical_label "USB_VBUSDET"
-		(shape input)
-		(at 99.84 128.74 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "fa87e592-426f-4520-9fa8-eae90a121cab")
-	)
 	(label "+3V3"
 		(at 170.96 151.6 0)
 		(effects
@@ -2998,12 +3106,12 @@
 		(uuid "aedfef02-ae21-4b22-ad61-4f2cb2681422")
 	)
 	(label "GND"
-		(at 135 161 0)
+		(at 134.62 160.274 270)
 		(effects
 			(font
 				(size 1 1)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "ba2a2b05-6462-4713-9ead-68e09bd01f91")
 	)
@@ -3107,6 +3215,17 @@
 		)
 		(uuid "fcb3386d-3f45-4067-8c79-155aab52c4bc")
 	)
+	(hierarchical_label "SDMMC2.D1"
+		(shape bidirectional)
+		(at 99.84 55.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0b50c51a-fdab-4bde-989a-3a1379f70095")
+	)
 	(hierarchical_label "ETH_TXN"
 		(shape bidirectional)
 		(at 170.96 143.98 0)
@@ -3117,6 +3236,17 @@
 			(justify left)
 		)
 		(uuid "0c7bd968-2580-441f-b252-e0f1c4ec91a9")
+	)
+	(hierarchical_label "SDMMC2.CLK"
+		(shape bidirectional)
+		(at 170.96 123.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0ce5876b-fd6e-4ac9-8f19-5ba9774d2040")
 	)
 	(hierarchical_label "GPIO1_D0"
 		(shape bidirectional)
@@ -3140,6 +3270,17 @@
 		)
 		(uuid "10b3ea98-1515-48ef-b594-192ae282a161")
 	)
+	(hierarchical_label "VSYNC"
+		(shape bidirectional)
+		(at 170.96 62.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "11ddf864-060c-455a-bec7-298428ed2914")
+	)
 	(hierarchical_label "GPIO0_A1"
 		(shape bidirectional)
 		(at 99.84 77.94 180)
@@ -3161,6 +3302,17 @@
 			(justify right)
 		)
 		(uuid "29bb2f58-658b-4fba-ad9f-9d9370e293b1")
+	)
+	(hierarchical_label "GPIO1_C7"
+		(shape bidirectional)
+		(at 170.96 60.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "306b4dfa-74f2-4141-84aa-ce630df38162")
 	)
 	(hierarchical_label "GPIO1_C1"
 		(shape bidirectional)
@@ -3205,6 +3357,17 @@
 			(justify left)
 		)
 		(uuid "3b3a515f-ea34-463b-a757-0beec4300bc7")
+	)
+	(hierarchical_label "SDMMC2.D2"
+		(shape bidirectional)
+		(at 170.96 136.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3da65d08-719b-421d-aaa1-21f32d2e08d2")
 	)
 	(hierarchical_label "UART_RX"
 		(shape bidirectional)
@@ -3327,6 +3490,17 @@
 		)
 		(uuid "742f382d-ff11-43e5-b298-26d2851542e0")
 	)
+	(hierarchical_label "SDMMC2.D3"
+		(shape bidirectional)
+		(at 99.84 136.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "785bdd48-8098-4119-ac24-4074b3ec4ba5")
+	)
 	(hierarchical_label "GPIO0_A0"
 		(shape bidirectional)
 		(at 99.84 80.48 180)
@@ -3404,6 +3578,17 @@
 		)
 		(uuid "900c7643-c00c-4a5b-babe-c1d083b460d4")
 	)
+	(hierarchical_label "HSYNC"
+		(shape bidirectional)
+		(at 170.96 65.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "916c7f41-bd1e-4ce2-abb3-d92893fe6f9f")
+	)
 	(hierarchical_label "GPIO1_C5"
 		(shape bidirectional)
 		(at 170.96 72.86 0)
@@ -3459,6 +3644,17 @@
 		)
 		(uuid "bc2f426d-c176-4ea5-9b4a-1e5f84efe9f3")
 	)
+	(hierarchical_label "SDMMC2.CMD"
+		(shape bidirectional)
+		(at 170.96 126.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bcf10376-0f2d-4daf-9a80-8af3b81e3c1c")
+	)
 	(hierarchical_label "UART_TX"
 		(shape bidirectional)
 		(at 170.96 88.1 0)
@@ -3513,6 +3709,17 @@
 			(justify right)
 		)
 		(uuid "ccd40602-2fd1-40cd-90ef-a5aa215c30ca")
+	)
+	(hierarchical_label "SDMMC2.D0"
+		(shape bidirectional)
+		(at 99.84 57.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ceefcd52-28be-40a2-8ea8-979cf1a1bd8a")
 	)
 	(hierarchical_label "GPIO3_D2"
 		(shape bidirectional)
@@ -3580,6 +3787,17 @@
 		)
 		(uuid "eb197d49-940b-4188-8aca-de73211c01cd")
 	)
+	(hierarchical_label "GPIO1_C6"
+		(shape bidirectional)
+		(at 170.96 52.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f5b82bde-e222-4ba2-a499-725b6e45cd8a")
+	)
 	(hierarchical_label "ETH_TXP"
 		(shape bidirectional)
 		(at 170.96 146.52 0)
@@ -3590,6 +3808,17 @@
 			(justify left)
 		)
 		(uuid "f75eee3f-0787-4dc0-a2ca-371a5535acb5")
+	)
+	(hierarchical_label "USB_VBUSDET"
+		(shape input)
+		(at 99.84 128.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fa87e592-426f-4520-9fa8-eae90a121cab")
 	)
 	(hierarchical_label "GPIO0_A3"
 		(shape bidirectional)
@@ -3712,7 +3941,7 @@
 			)
 		)
 		(property "Value" "SGD-DC-BF-05-080P (female)"
-			(at 135.4 160.49 0)
+			(at 156.972 161.798 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3744,6 +3973,50 @@
 			)
 		)
 		(property "Description" "BF female 60P family XY; height not selected. Project numbering not manufacturer-verified; daughter board must mirror."
+			(at 110 50 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Author" ""
+			(at 110 50 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" ""
+			(at 110 50 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 110 50 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
 			(at 110 50 0)
 			(hide yes)
 			(show_name no)
@@ -4082,7 +4355,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 135 166 0)
+		(at 134.62 166.116 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4092,7 +4365,7 @@
 		(dnp no)
 		(uuid "af957770-e421-495a-943f-7ea808d10041")
 		(property "Reference" "#PWR263"
-			(at 135 159.81 0)
+			(at 134.62 159.926 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4103,7 +4376,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 135 161.08 0)
+			(at 134.748 170.296 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4113,7 +4386,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 135 166 0)
+			(at 134.62 166.116 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4124,7 +4397,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135 166 0)
+			(at 134.62 166.116 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4135,7 +4408,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 135 166 0)
+			(at 134.62 166.116 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4233,234 +4506,5 @@
 				)
 			)
 		)
-	)
-	(no_connect
-		(at 107.46 138.9)
-		(uuid "2850398f-f9b2-4633-80d6-8f8719174538")
-	)
-	(no_connect
-		(at 163.34 138.9)
-		(uuid "dea8b049-1c78-4f97-ad2a-fbb072aae50a")
-	)
-	(hierarchical_label "GPIO1_C6"
-		(shape bidirectional)
-		(at 170.96 52.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f5b82bde-e222-4ba2-a499-725b6e45cd8a")
-	)
-	(wire
-		(pts
-			(xy 163.34 52.54) (xy 170.96 52.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e90f4eac-e91e-4642-b9da-c8cc40bde70c")
-	)
-	(hierarchical_label "GPIO1_C7"
-		(shape bidirectional)
-		(at 170.96 60.16 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "306b4dfa-74f2-4141-84aa-ce630df38162")
-	)
-	(wire
-		(pts
-			(xy 163.34 60.16) (xy 170.96 60.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73861ccf-ee0c-435a-a26d-bff53506691a")
-	)
-	(hierarchical_label "VSYNC"
-		(shape bidirectional)
-		(at 170.96 62.7 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "11ddf864-060c-455a-bec7-298428ed2914")
-	)
-	(wire
-		(pts
-			(xy 163.34 62.7) (xy 170.96 62.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e1e82c0-6144-4a3f-aa3d-e9e3bd869102")
-	)
-	(hierarchical_label "HSYNC"
-		(shape bidirectional)
-		(at 170.96 65.24 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "916c7f41-bd1e-4ce2-abb3-d92893fe6f9f")
-	)
-	(wire
-		(pts
-			(xy 163.34 65.24) (xy 170.96 65.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6863fe3f-428f-4aba-9d62-eb5c9ab8bcc9")
-	)
-	(wire
-		(pts
-			(xy 107.46 55.08) (xy 99.84 55.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f57a478a-33bc-4a71-a293-620579660b17")
-	)
-	(hierarchical_label "SDMMC2.D1"
-		(shape bidirectional)
-		(at 99.84 55.08 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0b50c51a-fdab-4bde-989a-3a1379f70095")
-	)
-	(wire
-		(pts
-			(xy 107.46 57.62) (xy 99.84 57.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca6c9f07-d2d4-44cd-967f-87c2b7113ebf")
-	)
-	(hierarchical_label "SDMMC2.D0"
-		(shape bidirectional)
-		(at 99.84 57.62 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ceefcd52-28be-40a2-8ea8-979cf1a1bd8a")
-	)
-	(wire
-		(pts
-			(xy 163.34 123.66) (xy 170.96 123.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03eff82a-0abd-401a-9410-bcab672f4c73")
-	)
-	(hierarchical_label "SDMMC2.CLK"
-		(shape bidirectional)
-		(at 170.96 123.66 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0ce5876b-fd6e-4ac9-8f19-5ba9774d2040")
-	)
-	(wire
-		(pts
-			(xy 163.34 126.20) (xy 170.96 126.20)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07de7783-b019-4eac-b9f9-3d9265917f75")
-	)
-	(hierarchical_label "SDMMC2.CMD"
-		(shape bidirectional)
-		(at 170.96 126.20 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "bcf10376-0f2d-4daf-9a80-8af3b81e3c1c")
-	)
-	(wire
-		(pts
-			(xy 107.46 136.36) (xy 99.84 136.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "665fa34b-a7fb-45ed-b799-422da4df1a37")
-	)
-	(hierarchical_label "SDMMC2.D3"
-		(shape bidirectional)
-		(at 99.84 136.36 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "785bdd48-8098-4119-ac24-4074b3ec4ba5")
-	)
-	(wire
-		(pts
-			(xy 163.34 136.36) (xy 170.96 136.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "004d23f7-0f2b-4aac-b7ea-09676905d541")
-	)
-	(hierarchical_label "SDMMC2.D2"
-		(shape bidirectional)
-		(at 170.96 136.36 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3da65d08-719b-421d-aaa1-21f32d2e08d2")
-	)
-	(text "LCD_D8–D13 与板载 AIC8800 SDIO 共球，焊接 AIC 时勿接屏高位"
-		(exclude_from_sim no)
-		(at 135.4 48.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8074af8f-8cfa-41cf-9576-87a55cd4a974")
 	)
 )

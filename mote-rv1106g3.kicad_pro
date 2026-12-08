@@ -212,6 +212,7 @@
       "track_widths": [
         0.0,
         0.1,
+        0.15,
         0.2,
         0.254,
         0.5,
@@ -564,7 +565,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.31,
+        "track_width": 0.15,
         "tuning_profile": "",
         "via_diameter": 0.4,
         "via_drill": 0.2
@@ -601,7 +602,14 @@
       "version": 5
     },
     "net_colors": null,
-    "netclass_assignments": null,
+    "netclass_assignments": {
+      "/AIC8800DC/RF_IN": [
+        "50R"
+      ],
+      "Net-(U6-RF_ANT)": [
+        "50R"
+      ]
+    },
     "netclass_patterns": [
       {
         "netclass": "100R",
@@ -618,6 +626,10 @@
       {
         "netclass": "50R",
         "pattern": "*SDMMC*"
+      },
+      {
+        "netclass": "50R",
+        "pattern": "*RF_*"
       }
     ]
   },
@@ -741,6 +753,18 @@
           "group_by": false,
           "label": "#",
           "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "KLC_S3.3",
+          "name": "KLC_S3.3",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "KLC_S4.1",
+          "name": "KLC_S4.1",
           "show": false
         }
       ],
@@ -869,6 +893,10 @@
     [
       "a8e0c4d2-1b73-4f6a-9d25-7f3e91c0b418",
       "AUDIO"
+    ],
+    [
+      "fee2cadb-1e4c-4f5a-bd19-e8700d653842",
+      "AIC8800DC"
     ],
     [
       "b7c4e1a0-6d2f-4f8b-9c3a-1e5d8a7b0c24",
