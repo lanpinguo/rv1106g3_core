@@ -105,7 +105,7 @@
 				(pin passive line
 					(at 53.34 -2.54 180)
 					(length 2.54)
-					(name "NC_2"
+					(name "GPIO1_C6"
 						(effects
 							(font
 								(size 1 1)
@@ -213,7 +213,7 @@
 				(pin passive line
 					(at 53.34 -10.16 180)
 					(length 2.54)
-					(name "NC_8"
+					(name "GPIO1_C7"
 						(effects
 							(font
 								(size 1 1)
@@ -249,7 +249,7 @@
 				(pin passive line
 					(at 53.34 -12.7 180)
 					(length 2.54)
-					(name "NC_10"
+					(name "VSYNC"
 						(effects
 							(font
 								(size 1 1)
@@ -285,7 +285,7 @@
 				(pin passive line
 					(at 53.34 -15.24 180)
 					(length 2.54)
-					(name "NC_12"
+					(name "HSYNC"
 						(effects
 							(font
 								(size 1 1)
@@ -2082,7 +2082,7 @@
 		)
 		(uuid "14aed23a-e150-47c5-a63c-bcf72f9bcf2b")
 	)
-	(text "BF 母座 / 80 触点 = 2 x 40；0.50mm 间距。\n供电：+5V（F1 后，仅 59，邻 USB；60=NC）及 +1V8（48/54，邻模拟）仅轻负载；额定 0.5A/触点。\nSDIO/WLAN/BT 控制脚 2/3/5/8/10/12/58/60/67-70 已改 NC，改由板载 AIC8800 独占。"
+	(text "BF 母座 / 80 触点 = 2 x 40；0.50mm 间距。\n供电：+5V（F1 后，仅 59，邻 USB；60=NC）及 +1V8（48/54，邻模拟）仅轻负载；额定 0.5A/触点。\nLCD：12=HSYNC(U1.87) 10=VSYNC(U1.86) 8=GPIO1_C7/D0(U1.84) 2=GPIO1_C6/D1(U1.83)；3/5/58/60/67-70 仍为 NC（D8–D13 与板载 AIC SDMMC2 同球，无法作 LCD 数据；无假并行触点）。"
 		(exclude_from_sim no)
 		(at 167 20 0)
 		(effects
@@ -4235,28 +4235,12 @@
 		)
 	)
 	(no_connect
-		(at 163.34 52.54)
-		(uuid "721fef6c-2d33-48c0-86f3-d094a7def682")
-	)
-	(no_connect
 		(at 107.46 55.08)
 		(uuid "6ad5fb9f-58f1-4bd5-aab0-3e4c10d32d14")
 	)
 	(no_connect
 		(at 107.46 57.62)
 		(uuid "981fe601-6790-457d-8b74-b28f9481454a")
-	)
-	(no_connect
-		(at 163.34 60.16)
-		(uuid "9c7124d2-e812-416f-a0da-5e7ad369154e")
-	)
-	(no_connect
-		(at 163.34 62.7)
-		(uuid "5ae20f7c-9e41-48e6-a6b6-cb17dae996cf")
-	)
-	(no_connect
-		(at 163.34 65.24)
-		(uuid "19aab73f-9992-4686-ab8a-028322642c68")
 	)
 	(no_connect
 		(at 163.34 123.66)
@@ -4281,5 +4265,89 @@
 	(no_connect
 		(at 163.34 138.9)
 		(uuid "dea8b049-1c78-4f97-ad2a-fbb072aae50a")
+	)
+	(hierarchical_label "GPIO1_C6"
+		(shape bidirectional)
+		(at 170.96 52.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f5b82bde-e222-4ba2-a499-725b6e45cd8a")
+	)
+	(wire
+		(pts
+			(xy 163.34 52.54) (xy 170.96 52.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e90f4eac-e91e-4642-b9da-c8cc40bde70c")
+	)
+	(hierarchical_label "GPIO1_C7"
+		(shape bidirectional)
+		(at 170.96 60.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "306b4dfa-74f2-4141-84aa-ce630df38162")
+	)
+	(wire
+		(pts
+			(xy 163.34 60.16) (xy 170.96 60.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73861ccf-ee0c-435a-a26d-bff53506691a")
+	)
+	(hierarchical_label "VSYNC"
+		(shape bidirectional)
+		(at 170.96 62.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "11ddf864-060c-455a-bec7-298428ed2914")
+	)
+	(wire
+		(pts
+			(xy 163.34 62.7) (xy 170.96 62.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e1e82c0-6144-4a3f-aa3d-e9e3bd869102")
+	)
+	(hierarchical_label "HSYNC"
+		(shape bidirectional)
+		(at 170.96 65.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "916c7f41-bd1e-4ce2-abb3-d92893fe6f9f")
+	)
+	(wire
+		(pts
+			(xy 163.34 65.24) (xy 170.96 65.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6863fe3f-428f-4aba-9d62-eb5c9ab8bcc9")
 	)
 )

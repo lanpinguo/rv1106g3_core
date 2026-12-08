@@ -5457,7 +5457,7 @@
 				(justify right)
 			)
 		)
-		(pin "STROBE1" bidirectional
+		(pin "HSYNC" bidirectional
 			(at 213.36 110.49 0)
 			(uuid "7ee2b1d8-d7b9-4118-b7de-8b79a0667acb")
 			(effects
@@ -5467,7 +5467,7 @@
 				(justify right)
 			)
 		)
-		(pin "XSHUTDOWN" bidirectional
+		(pin "GPIO1_C6" bidirectional
 			(at 213.36 115.57 0)
 			(uuid "db498c45-b8e7-4410-b7f5-e5dc356ab153")
 			(effects
@@ -5547,7 +5547,7 @@
 				(justify right)
 			)
 		)
-		(pin "STROBE2" bidirectional
+		(pin "GPIO1_C7" bidirectional
 			(at 213.36 137.16 0)
 			(uuid "388cd9c3-ec41-43fe-9854-7ef8a671d952")
 			(effects
@@ -6698,6 +6698,46 @@
 				(justify right)
 			)
 		)
+		(pin "HSYNC" bidirectional
+			(at 388.112 78.994 0)
+			(uuid "8c757b5e-865c-4b24-a2a8-d3e70964422e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VSYNC" bidirectional
+			(at 388.112 81.534 0)
+			(uuid "1450fd34-3aac-4a4e-a199-8174e4d5961c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GPIO1_C7" bidirectional
+			(at 388.112 84.074 0)
+			(uuid "0053c2bb-116c-4121-a1cc-2feb5bb9c35e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GPIO1_C6" bidirectional
+			(at 388.112 86.614 0)
+			(uuid "5ea32120-e5af-4d7f-bd8f-f2a924817ab3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "mote-rv1106g3"
 				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc"
@@ -7066,7 +7106,7 @@
 		(at 170.18 110.49)
 		(uuid "e70f6879-2a27-4baa-86f6-2f121e2ca031")
 	)
-	(text "AIC8800DC onboard WiFi/BT (exclusive)\nJ8 pins NC: 2/3/5/8/10/12 SDMMC2, 58 WL_HOST_WAKE,\n60 WL_REG_ON, 67-70 BT_RST_N/BT_WAKE/BT_HOST_WAKE/BT_LPO.\nUART1 still on J8 63-66 (shared with AIC BT UART)."
+	(text "AIC8800DC onboard WiFi/BT (exclusive).\nJ8 LCD: 12=HSYNC 10=VSYNC 8=GPIO1_C7(D0) 2=GPIO1_C6(D1);\n3/5/58/60/67-70 remain NC (D8-D13 == AIC SDMMC2 balls).\nUART1 still on J8 63-66 (shared with AIC BT UART)."
 		(exclude_from_sim no)
 		(at 38.1 167.64 0)
 		(effects
@@ -7084,4 +7124,164 @@
 		)
 	)
 	(embedded_fonts no)
+	(label "X_HSYNC"
+		(at 227.33 110.49 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "7da06ffc-69b1-4d85-93d0-f65ebaaf6835")
+	)
+	(wire
+		(pts
+			(xy 213.36 110.49) (xy 227.33 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e03fa8a-2f75-4260-8227-18cdbf8245d8")
+	)
+	(label "X_HSYNC"
+		(at 402.112 78.994 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "ca25e3fa-73b0-4fc0-9a34-2afffda17070")
+	)
+	(wire
+		(pts
+			(xy 388.112 78.994) (xy 402.112 78.994)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12399047-12a7-48e8-8d6e-34d8047633ba")
+	)
+	(label "X_VSYNC"
+		(at 227.33 113.03 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "ff5bc740-1c44-4a3e-bc86-6c9ea6c676df")
+	)
+	(wire
+		(pts
+			(xy 213.36 113.03) (xy 227.33 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a9a3855-519b-408a-855e-45ebb8285d93")
+	)
+	(label "X_VSYNC"
+		(at 402.112 81.534 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "92887778-fbc7-49a9-ac51-ade7f3bb3dbc")
+	)
+	(wire
+		(pts
+			(xy 388.112 81.534) (xy 402.112 81.534)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af6d9356-06a3-484d-9abf-9b6e74cf2e4c")
+	)
+	(label "X_GPIO1_C6"
+		(at 227.33 115.57 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "bf0d5504-bb13-42f7-897f-d1d4c201b5d1")
+	)
+	(wire
+		(pts
+			(xy 213.36 115.57) (xy 227.33 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fb66101-5ebb-4e4f-919c-ffa7fac2edd7")
+	)
+	(label "X_GPIO1_C6"
+		(at 402.112 86.614 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "cf98667c-07c3-4e8c-83ec-7f31fa52659c")
+	)
+	(wire
+		(pts
+			(xy 388.112 86.614) (xy 402.112 86.614)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "566da7d3-c5cf-4f41-82f3-e729bc7831bd")
+	)
+	(label "X_GPIO1_C7"
+		(at 227.33 137.16 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "495ccb90-8481-4f19-a001-3d0294d7f126")
+	)
+	(wire
+		(pts
+			(xy 213.36 137.16) (xy 227.33 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c4288ba-cbf6-40b0-a10a-4010fdd287cc")
+	)
+	(label "X_GPIO1_C7"
+		(at 402.112 84.074 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "27fe51a4-3594-424e-b602-fac5cae7635d")
+	)
+	(wire
+		(pts
+			(xy 388.112 84.074) (xy 402.112 84.074)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ac3c81f-ea53-4137-8f0a-13d7c6de0f86")
+	)
 )

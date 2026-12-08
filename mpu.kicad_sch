@@ -13237,16 +13237,6 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 48.26) (xy 264.16 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c57dfaf-8af9-4c5f-b7c5-defaa7728e98")
-	)
-	(wire
-		(pts
 			(xy 114.3 140.97) (xy 114.3 143.51)
 		)
 		(stroke
@@ -13294,16 +13284,6 @@
 			(type default)
 		)
 		(uuid "8152d070-af87-4643-9a1c-c056aedbd2a8")
-	)
-	(wire
-		(pts
-			(xy 261.62 73.66) (xy 270.51 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81d44a4f-79d2-4978-8f47-7f1298217b70")
 	)
 	(wire
 		(pts
@@ -13654,16 +13634,6 @@
 			(type default)
 		)
 		(uuid "a698e0a4-419b-4f8b-b98c-efade75e4a7c")
-	)
-	(wire
-		(pts
-			(xy 261.62 71.12) (xy 270.51 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a706351a-37f5-4342-987c-0398136ccd88")
 	)
 	(wire
 		(pts
@@ -15091,7 +15061,7 @@
 	)
 	(hierarchical_label "GPIO1_C0"
 		(shape bidirectional)
-		(at 261.62 66.04 0)
+		(at 261.62 58.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15234,7 +15204,7 @@
 	)
 	(hierarchical_label "GPIO1_C4"
 		(shape bidirectional)
-		(at 261.62 55.88 0)
+		(at 261.62 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15300,7 +15270,7 @@
 	)
 	(hierarchical_label "GPIO1_D3"
 		(shape bidirectional)
-		(at 261.62 68.58 0)
+		(at 261.62 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15311,7 +15281,7 @@
 	)
 	(hierarchical_label "I2C4.SDA"
 		(shape bidirectional)
-		(at 269.24 58.42 0)
+		(at 261.62 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15366,7 +15336,7 @@
 	)
 	(hierarchical_label "VSYNC"
 		(shape bidirectional)
-		(at 270.51 71.12 0)
+		(at 261.62 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15377,7 +15347,7 @@
 	)
 	(hierarchical_label "GPIO1_D0"
 		(shape bidirectional)
-		(at 261.62 76.2 0)
+		(at 261.62 48.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15474,9 +15444,9 @@
 		)
 		(uuid "ae75da80-0e6b-4f9b-9c48-dc76c2b569c5")
 	)
-	(hierarchical_label "STROBE2"
+	(hierarchical_label "GPIO1_C7"
 		(shape bidirectional)
-		(at 264.16 48.26 0)
+		(at 261.62 76.20 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15487,7 +15457,7 @@
 	)
 	(hierarchical_label "I2C4.SCL"
 		(shape bidirectional)
-		(at 269.24 60.96 0)
+		(at 261.62 63.50 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15617,9 +15587,9 @@
 		)
 		(uuid "dbf55e1e-7e90-4c5e-9dee-c1d8aaddec1a")
 	)
-	(hierarchical_label "STROBE1"
+	(hierarchical_label "HSYNC"
 		(shape bidirectional)
-		(at 264.16 50.8 0)
+		(at 261.62 50.80 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15663,7 +15633,7 @@
 	)
 	(hierarchical_label "GPIO1_C1"
 		(shape bidirectional)
-		(at 261.62 63.5 0)
+		(at 261.62 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15694,9 +15664,9 @@
 		)
 		(uuid "e8df67b6-0201-47d7-a1cb-4162e9aae25d")
 	)
-	(hierarchical_label "XSHUTDOWN"
+	(hierarchical_label "GPIO1_C6"
 		(shape bidirectional)
-		(at 270.51 73.66 0)
+		(at 261.62 73.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15729,7 +15699,7 @@
 	)
 	(hierarchical_label "GPIO1_C5"
 		(shape bidirectional)
-		(at 261.62 53.34 0)
+		(at 261.62 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
