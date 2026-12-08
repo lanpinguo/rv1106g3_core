@@ -1574,6 +1574,392 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:R_Pack04"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "RN"
+				(at -7.62 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_Pack04"
+				(at 5.08 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 6.985 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "4 resistor network, parallel topology"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R network parallel topology isolated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "DIP* SOIC* R*Array*Concave* R*Array*Convex* MSOP*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Pack04_0_1"
+				(rectangle
+					(start -6.35 -2.413)
+					(end 3.81 2.413)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -5.715 1.905)
+					(end -4.445 -1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 1.905) (xy -5.08 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -2.54) (xy -5.08 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.175 1.905)
+					(end -1.905 -1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 1.905) (xy -2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.54) (xy -2.54 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.635 1.905)
+					(end 0.635 -1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.905) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 1.905 1.905)
+					(end 3.175 -1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.905) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Pack04_1_1"
+				(pin passive line
+					(at -5.08 -5.08 90)
+					(length 2.54)
+					(name "R1.1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -5.08 90)
+					(length 2.54)
+					(name "R2.1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "R3.1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "R4.1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "R4.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "R3.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 5.08 270)
+					(length 2.54)
+					(name "R2.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 270)
+					(length 2.54)
+					(name "R1.2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R_Small"
 			(pin_numbers
 				(hide yes)
@@ -2125,6 +2511,17 @@
 		)
 		(uuid "6040ef4a-d54d-5746-8645-0477cf2e8761")
 	)
+	(text "Onboard exclusive SDIO: U1/J8 on shared SDMMC2.*; AIC via R33-R38 0R (DNP可切断 AIC SDIO，供 LCD D8–D13). WL/BT ctrl still onboard-only."
+		(exclude_from_sim no)
+		(at 25 20 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "60bf94ed-ab80-4e52-b748-b32118b12163")
+	)
 	(text "Power notes:\n- VDD33 / VDD33_PA: +3V3 with 4.7uF+1uF at each pin; C104 0.1uF on the inlet (Oz64).\n- Decoupling GND vias: do not share with other branches.\n- V_RF: SW1 -- 10uH (Isat>=200mA, RDC<=300mohm, e.g. MPH201612S100MT) -- SW2/V_RF,\n  plus 4.7uF+1uF. Do not feed V_RF from a board rail.\n- V_CORE: internal ~0.9V, 1uF only. Do NOT connect to board +0V9 (that rail is for RV1106).\n- AVDD: internal 1.3V, 1uF only.\n- AVDD18: internal 1.8V OUTPUT, 1uF only. Do NOT short to board +1V8 (avoids fighting the PMIC).\n- VIO: tied to +1V8 because RV1106 SDMMC2 (sheet net) is wired to SDMMC1_M0 pins 109-114\n  (GPIO2_A0..A5), whose IO supply is GPIO5_VCC, placed on the +1V8 rail in mpu.kicad_sch."
 		(exclude_from_sim no)
 		(at 14.732 14.224 0)
@@ -2364,6 +2761,16 @@
 	)
 	(wire
 		(pts
+			(xy 153.67 101.6) (xy 177.8 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03ad46b1-bdcb-4d61-90b0-aef00dc436cb")
+	)
+	(wire
+		(pts
 			(xy 104.902 132.334) (xy 104.902 142.494)
 		)
 		(stroke
@@ -2404,6 +2811,16 @@
 	)
 	(wire
 		(pts
+			(xy 153.67 99.06) (xy 177.8 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f1f1b5c-e624-4e6e-af95-2795afdfef1d")
+	)
+	(wire
+		(pts
 			(xy 92.456 57.15) (xy 92.456 59.69)
 		)
 		(stroke
@@ -2441,16 +2858,6 @@
 			(type default)
 		)
 		(uuid "1dd5f687-66ce-45df-b764-eb3bafbc52f4")
-	)
-	(wire
-		(pts
-			(xy 65.786 124.206) (xy 80.518 124.206)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "248673ec-7198-5f67-a86b-1359dec71ee9")
 	)
 	(wire
 		(pts
@@ -2554,13 +2961,13 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 104.14) (xy 203.2 104.14)
+			(xy 153.67 93.98) (xy 177.8 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3e065df1-925d-55f6-81bb-d1425711be56")
+		(uuid "3d618e0e-69f3-457b-b067-2bc07f3221a5")
 	)
 	(wire
 		(pts
@@ -2581,6 +2988,16 @@
 			(type default)
 		)
 		(uuid "401e548f-b393-5181-b58e-4c180e98e7b4")
+	)
+	(wire
+		(pts
+			(xy 187.96 104.14) (xy 203.2 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4041b3b1-5b85-49ed-9424-b0b317161531")
 	)
 	(wire
 		(pts
@@ -2684,6 +3101,26 @@
 	)
 	(wire
 		(pts
+			(xy 153.67 96.52) (xy 177.8 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56ae669f-6c25-4f08-96a8-53759d314039")
+	)
+	(wire
+		(pts
+			(xy 187.96 96.52) (xy 203.2 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a94f03e-254f-4d60-b568-ea47deb0a191")
+	)
+	(wire
+		(pts
 			(xy 112.522 132.334) (xy 112.522 142.494)
 		)
 		(stroke
@@ -2691,26 +3128,6 @@
 			(type default)
 		)
 		(uuid "5cf4d07a-26bd-5902-ae73-3e86bff28acc")
-	)
-	(wire
-		(pts
-			(xy 185.42 93.98) (xy 203.2 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5df20d48-7285-5499-b5cc-a56dae4c7c67")
-	)
-	(wire
-		(pts
-			(xy 84.582 92.71) (xy 100.33 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "613e9de3-8d96-5d9c-ac72-cb6497de2931")
 	)
 	(wire
 		(pts
@@ -2724,13 +3141,13 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 101.6) (xy 203.2 101.6)
+			(xy 187.96 93.98) (xy 203.2 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6411fdf7-96a1-5eec-ae54-c7c8a5867d37")
+		(uuid "678a15de-54d9-478b-baa6-fc180493d065")
 	)
 	(wire
 		(pts
@@ -2764,6 +3181,16 @@
 	)
 	(wire
 		(pts
+			(xy 187.96 106.68) (xy 203.2 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c541c43-c505-4312-9dcd-74e897ddf908")
+	)
+	(wire
+		(pts
 			(xy 89.662 90.17) (xy 91.948 90.17)
 		)
 		(stroke
@@ -2771,16 +3198,6 @@
 			(type default)
 		)
 		(uuid "7248b1dc-a386-46ef-8910-0e179e677161")
-	)
-	(wire
-		(pts
-			(xy 116.84 124.206) (xy 85.598 124.206)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73afa1db-4cca-5d6d-b944-c8060528f239")
 	)
 	(wire
 		(pts
@@ -2824,16 +3241,6 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 123.19) (xy 116.84 124.206)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "79b931b3-0590-51a6-a502-af706c3a244e")
-	)
-	(wire
-		(pts
 			(xy 134.62 68.58) (xy 134.62 71.12)
 		)
 		(stroke
@@ -2864,6 +3271,16 @@
 	)
 	(wire
 		(pts
+			(xy 153.67 106.68) (xy 177.8 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "830a0f02-ae22-4989-8029-dd1c7199242d")
+	)
+	(wire
+		(pts
 			(xy 179.324 152.4) (xy 193.04 152.4)
 		)
 		(stroke
@@ -2871,16 +3288,6 @@
 			(type default)
 		)
 		(uuid "88668e41-489c-5d84-8b75-a18adad48182")
-	)
-	(wire
-		(pts
-			(xy 185.42 106.68) (xy 203.2 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89d73a7f-73f8-59b0-9e32-f45e4e0c9fba")
 	)
 	(wire
 		(pts
@@ -2914,13 +3321,13 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 96.52) (xy 203.2 96.52)
+			(xy 187.96 101.6) (xy 203.2 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "94c8ff63-3605-5943-afc9-77ebef7a689d")
+		(uuid "90770347-3a40-4411-8778-be1b058d4dd9")
 	)
 	(wire
 		(pts
@@ -3044,6 +3451,26 @@
 	)
 	(wire
 		(pts
+			(xy 187.96 99.06) (xy 203.2 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1ea2f76-c3ff-4979-ba69-c7f2442ff11c")
+	)
+	(wire
+		(pts
+			(xy 153.67 104.14) (xy 177.8 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c473de13-59d8-413b-9aba-257aafecb80c")
+	)
+	(wire
+		(pts
 			(xy 121.92 57.15) (xy 121.92 71.12)
 		)
 		(stroke
@@ -3101,16 +3528,6 @@
 			(type default)
 		)
 		(uuid "da2713d2-9471-46fd-9700-704f0a283449")
-	)
-	(wire
-		(pts
-			(xy 66.294 92.71) (xy 79.502 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc08050e-d4f5-5428-9035-383983429687")
 	)
 	(wire
 		(pts
@@ -3232,15 +3649,35 @@
 		)
 		(uuid "33116570-d7db-5019-bef9-c2de00ade143")
 	)
-	(label "UART1.~{RTS}"
-		(at 65.786 124.206 0)
+	(label "AIC_SDIO_D0"
+		(at 163.322 96.52 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.016 1.016)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "3d5cef66-73a9-57b5-9a9a-ded953f61463")
+		(uuid "3960cf81-5372-42b4-a649-3728921dbcc7")
+	)
+	(label "AIC_SDIO_CLK"
+		(at 164.084 99.06 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "3c6adf53-4aa2-4634-9f73-574173307af4")
+	)
+	(label "AIC_SDIO_D3"
+		(at 163.576 104.14 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "3ef5ca86-88df-490c-aea2-59eb89a8f8a4")
 	)
 	(label "UART1.~{RTS}"
 		(at 179.324 149.86 0)
@@ -3252,6 +3689,16 @@
 		)
 		(uuid "5d883831-32aa-5af9-b6cf-af1c775a7542")
 	)
+	(label "AIC_SDIO_CMD"
+		(at 164.338 101.6 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "8dd3e0cb-df1f-4f6b-bf76-292cc66425a0")
+	)
 	(label "UART1.RXD"
 		(at 65.786 126.746 0)
 		(effects
@@ -3262,16 +3709,6 @@
 		)
 		(uuid "8e3b8fcb-e987-5c66-a49d-809198c5efd9")
 	)
-	(label "UART1.~{CTS}"
-		(at 66.294 92.71 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9179f858-9255-55f3-ab62-edba738a8c6d")
-	)
 	(label "WL_REG_ON"
 		(at 184.15 119.38 0)
 		(effects
@@ -3281,6 +3718,16 @@
 			(justify left bottom)
 		)
 		(uuid "b2f88839-8c4e-5498-96a6-d1a41ce47477")
+	)
+	(label "AIC_SDIO_D2"
+		(at 163.83 106.68 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "b8286424-5d91-4268-ab61-d6fc9ad3d6ea")
 	)
 	(label "WL_REG_ON"
 		(at 66.04 69.85 0)
@@ -3351,6 +3798,16 @@
 			(justify left bottom)
 		)
 		(uuid "e4dd6117-e70a-5bb3-b7d7-3112e2cc1e7f")
+	)
+	(label "AIC_SDIO_D1"
+		(at 163.322 93.98 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "f2a2793e-d476-4dbd-b210-a582b89e3f5a")
 	)
 	(label "UART1.TXD"
 		(at 66.294 102.87 0)
@@ -3522,7 +3979,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "#PWR069")
 					(unit 1)
 				)
@@ -3613,7 +4070,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "J2")
 					(unit 1)
 				)
@@ -3692,7 +4149,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "C65")
 					(unit 1)
 				)
@@ -3793,7 +4250,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "L7")
 					(unit 1)
 				)
@@ -3872,7 +4329,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "L5")
 					(unit 1)
 				)
@@ -3950,87 +4407,8 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "#PWR064")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 182.88 101.6 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3998214a-4d91-5f26-b46c-0f82a118641c")
-		(property "Reference" "R30"
-			(at 177.292 100.838 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 187.706 100.838 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 182.88 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "SDMMC2.CMD pull-up to VIO"
-			(at 182.88 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6b8ea4ab-18ee-5545-a047-5650f0cdbd71")
-		)
-		(pin "2"
-			(uuid "53692568-89c2-569c-828c-2ee744b50ed4")
-		)
-		(instances
-			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
-					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -4107,7 +4485,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "#PWR077")
 					(unit 1)
 				)
@@ -4185,7 +4563,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "#PWR070")
 					(unit 1)
 				)
@@ -4263,7 +4641,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "#PWR080")
 					(unit 1)
 				)
@@ -4341,7 +4719,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "#PWR078")
 					(unit 1)
 				)
@@ -4527,7 +4905,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "U6")
 					(unit 1)
 				)
@@ -4604,87 +4982,8 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "#PWR071")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 182.88 106.68 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5b1b5bd5-4b8e-5e34-aad8-4c90385b81ee")
-		(property "Reference" "R32"
-			(at 177.292 105.664 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 187.706 105.918 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 182.88 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "SDMMC2.D2 pull-up to VIO"
-			(at 182.88 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a713c620-5483-5929-afad-bec264b72952")
-		)
-		(pin "2"
-			(uuid "397da77b-0c5f-597a-b21c-5f099d64a1a6")
-		)
-		(instances
-			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
-					(reference "R32")
 					(unit 1)
 				)
 			)
@@ -4762,7 +5061,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "C57")
 					(unit 1)
 				)
@@ -4841,7 +5140,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "C53")
 					(unit 1)
 				)
@@ -4919,8 +5218,119 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "#PWR084")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Pack04")
+		(at 182.88 109.22 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "608b0a65-dd01-4501-9e5e-699ac8cfa7a8")
+		(property "Reference" "RN4"
+			(at 183.896 114.554 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0R"
+			(at 187.96 114.554 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_Array_Concave_4x0402"
+			(at 182.88 116.205 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4 resistor network, parallel topology"
+			(at 182.88 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CAT10-473J4LF"
+			(at 182.88 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "46704b8a-3058-4f00-9f06-8143d6f08844")
+		)
+		(pin "7"
+			(uuid "45b0f8c0-213f-48ad-9d1d-ad3c617c7df4")
+		)
+		(pin "2"
+			(uuid "555d71ef-0c8e-4e22-852c-4b5537a0306f")
+		)
+		(pin "1"
+			(uuid "e057aa06-c019-4e93-be9d-11f209065fcb")
+		)
+		(pin "8"
+			(uuid "62f78353-1b2d-4a4c-92c8-9f904fbdf762")
+		)
+		(pin "3"
+			(uuid "c38ac3a0-5f04-466b-900e-27094e978dc6")
+		)
+		(pin "4"
+			(uuid "9afc711b-0c15-4703-8626-94ee8384e23d")
+		)
+		(pin "6"
+			(uuid "b8952934-a294-4dc9-a34e-4816825c3e82")
+		)
+		(instances
+			(project "mote-rv1106g3"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
+					(reference "RN4")
 					(unit 1)
 				)
 			)
@@ -4998,7 +5408,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "C55")
 					(unit 1)
 				)
@@ -5077,7 +5487,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "C51")
 					(unit 1)
 				)
@@ -5156,7 +5566,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "C52")
 					(unit 1)
 				)
@@ -5234,7 +5644,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "#PWR083")
 					(unit 1)
 				)
@@ -5313,7 +5723,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "C60")
 					(unit 1)
 				)
@@ -5391,7 +5801,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "#PWR075")
 					(unit 1)
 				)
@@ -5469,7 +5879,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "#PWR061")
 					(unit 1)
 				)
@@ -5548,7 +5958,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "C61")
 					(unit 1)
 				)
@@ -5626,7 +6036,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "#PWR072")
 					(unit 1)
 				)
@@ -5704,7 +6114,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "#PWR065")
 					(unit 1)
 				)
@@ -5783,7 +6193,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "R24")
 					(unit 1)
 				)
@@ -5860,7 +6270,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "#PWR074")
 					(unit 1)
 				)
@@ -5937,87 +6347,8 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "#PWR082")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 83.058 124.206 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9d3b3b1c-c0d1-5793-87a2-3edb4d1766ee")
-		(property "Reference" "R23"
-			(at 87.884 122.428 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "33R"
-			(at 83.058 122.428 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 83.058 124.206 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 83.058 124.206 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "UART1.~{RTS} series 33R to GPIOA6/UART1_CTS"
-			(at 83.058 124.206 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9c950aa8-cd36-5f49-83eb-779f287c858c")
-		)
-		(pin "2"
-			(uuid "7d2a2258-d1a1-59fb-98f2-3bc61657707e")
-		)
-		(instances
-			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
-					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -6094,7 +6425,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "#PWR062")
 					(unit 1)
 				)
@@ -6172,7 +6503,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "#PWR068")
 					(unit 1)
 				)
@@ -6251,7 +6582,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "R27")
 					(unit 1)
 				)
@@ -6330,7 +6661,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "L6")
 					(unit 1)
 				)
@@ -6408,7 +6739,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "#PWR076")
 					(unit 1)
 				)
@@ -6487,7 +6818,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "C64")
 					(unit 1)
 				)
@@ -6565,7 +6896,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "#PWR073")
 					(unit 1)
 				)
@@ -6644,87 +6975,8 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "C56")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 182.88 104.14 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bd91c1ca-38f6-5bff-bc4b-ff72f08f81eb")
-		(property "Reference" "R31"
-			(at 177.292 103.378 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 187.706 103.378 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 182.88 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "SDMMC2.D3 pull-up to VIO"
-			(at 182.88 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7c8b7b5a-ec03-56ec-8328-3463ef36f85e")
-		)
-		(pin "2"
-			(uuid "7adcb45f-5106-5cc8-9750-277decaf2d8d")
-		)
-		(instances
-			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
-					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -6802,87 +7054,8 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "R22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 82.042 92.71 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "be01e41f-f9e6-5918-9076-b35f99350e1e")
-		(property "Reference" "R21"
-			(at 76.2 95.25 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "33R"
-			(at 82.042 94.996 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 82.042 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 82.042 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "GPIOA7/UART1_RTS series 33R to UART1.~{CTS}"
-			(at 82.042 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b9ce7606-2cb1-507e-a6d9-9d0606903c8b")
-		)
-		(pin "2"
-			(uuid "a64f5980-a040-596b-83f9-61f597ca7b76")
-		)
-		(instances
-			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
-					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -6960,7 +7133,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "R26")
 					(unit 1)
 				)
@@ -7039,87 +7212,8 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "R25")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 182.88 96.52 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ccb6df26-b29a-5eef-914f-e49d76d8bd56")
-		(property "Reference" "R29"
-			(at 177.038 95.758 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 187.706 95.758 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 182.88 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "SDMMC2.D0 pull-up to VIO"
-			(at 182.88 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dd32cdee-6492-5b07-8d4a-434394930f97")
-		)
-		(pin "2"
-			(uuid "cf6080bc-9b05-5b0f-9002-023a0b909c4d")
-		)
-		(instances
-			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
-					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -7196,7 +7290,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "#PWR063")
 					(unit 1)
 				)
@@ -7275,87 +7369,8 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "C50")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 182.88 93.98 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dd0dd5e6-2018-55d0-b9d3-402eac67e1c5")
-		(property "Reference" "R28"
-			(at 177.292 92.964 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 187.706 92.964 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 182.88 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "SDMMC2.D1 pull-up to VIO"
-			(at 182.88 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9a823251-5de9-5fca-a78a-0ce261a54a9d")
-		)
-		(pin "2"
-			(uuid "e4c3115e-8084-5f9e-828b-d055b0993e9f")
-		)
-		(instances
-			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
-					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -7431,7 +7446,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "#PWR081")
 					(unit 1)
 				)
@@ -7510,8 +7525,119 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "C58")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Pack04")
+		(at 182.88 99.06 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e63d02ee-c6ee-44b5-9ebc-2f61927731ad")
+		(property "Reference" "RN3"
+			(at 184.658 90.932 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0R"
+			(at 187.96 90.932 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_Array_Concave_4x0402"
+			(at 182.88 106.045 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4 resistor network, parallel topology"
+			(at 182.88 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CAT10-473J4LF"
+			(at 182.88 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "676d6d43-0e21-4b6f-b043-52254b7cb337")
+		)
+		(pin "7"
+			(uuid "f269e6d9-f535-4b1b-9cd5-8ad60febf41e")
+		)
+		(pin "2"
+			(uuid "e0ead249-d873-43db-88a0-beb8d745b7d9")
+		)
+		(pin "1"
+			(uuid "43a26f2e-19b2-45aa-b8a9-f4f3e3256be4")
+		)
+		(pin "8"
+			(uuid "b5d401a6-b290-44bc-8de1-20e76d0b70ee")
+		)
+		(pin "3"
+			(uuid "e9a91b4c-4102-4e1a-bde8-6773e25cd271")
+		)
+		(pin "4"
+			(uuid "b2018f3d-9340-4e80-ac7b-b14048bfa2d5")
+		)
+		(pin "6"
+			(uuid "1af2c9e8-79d3-4091-879c-0bb632af1c12")
+		)
+		(instances
+			(project "mote-rv1106g3"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
+					(reference "RN3")
 					(unit 1)
 				)
 			)
@@ -7589,7 +7715,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "C59")
 					(unit 1)
 				)
@@ -7627,7 +7753,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
+		(property "Footprint" "Local_Misc:Crystal_SMD_1610-4Pin_1.6x1.0mm"
 			(at 108.712 142.494 0)
 			(hide yes)
 			(show_name no)
@@ -7649,7 +7775,7 @@
 				)
 			)
 		)
-		(property "Description" "26 MHz 3225 crystal, CL=12pF typ (Oz64)"
+		(property "Description" "26 MHz 1610 crystal, CL=12pF typ (Oz64)"
 			(at 108.712 142.494 0)
 			(hide yes)
 			(show_name no)
@@ -7685,7 +7811,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "Y2")
 					(unit 1)
 				)
@@ -7764,7 +7890,7 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "C63")
 					(unit 1)
 				)
@@ -7842,693 +7968,16 @@
 		)
 		(instances
 			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/fee2cadb-1e4c-4f5a-bd19-e8700d653842"
 					(reference "#PWR066")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(text "Onboard exclusive SDIO: U1/J8 on shared SDMMC2.*; AIC via R33-R38 0R (DNP可切断 AIC SDIO，供 LCD D8–D13). WL/BT ctrl still onboard-only."
-		(exclude_from_sim no)
-		(at 25 20 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "60bf94ed-ab80-4e52-b748-b32118b12163")
-	)
-
 	(sheet_instances
 		(path "/"
 			(page "5")
 		)
-	)
-	(wire
-		(pts
-			(xy 153.67 93.98) (xy 165.10 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d618e0e-69f3-457b-b067-2bc07f3221a5")
-	)
-	(label "AIC_SDIO_D1"
-		(at 159.00 93.98 180)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify right bottom)
-		)
-		(uuid "f2a2793e-d476-4dbd-b210-a582b89e3f5a")
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 167.64 93.98 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "95123185-53cd-48b6-acd3-60639430086d")
-		(property "Reference" "R33"
-			(at 165.64 92.48 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 169.64 92.48 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 167.64 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 167.64 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "SDMMC2.D1 series 0R (DNP cuts AIC SDIO for LCD D8-D13)"
-			(at 167.64 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7366add2-f94e-499b-8c8a-753719a8fc56")
-		)
-		(pin "2"
-			(uuid "f8a525de-6075-41ad-b26c-fcca62d9ec8c")
-		)
-		(instances
-			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
-					(reference "R33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 170.18 93.98) (xy 180.34 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b25744b-f9d6-4588-bad1-869aad8becb2")
-	)
-	(wire
-		(pts
-			(xy 153.67 96.52) (xy 165.10 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56ae669f-6c25-4f08-96a8-53759d314039")
-	)
-	(label "AIC_SDIO_D0"
-		(at 159.00 96.52 180)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify right bottom)
-		)
-		(uuid "3960cf81-5372-42b4-a649-3728921dbcc7")
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 167.64 96.52 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4865c672-009b-4a75-9416-9f69a6fc63c3")
-		(property "Reference" "R34"
-			(at 165.64 95.02 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 169.64 95.02 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 167.64 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 167.64 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "SDMMC2.D0 series 0R (DNP cuts AIC SDIO for LCD D8-D13)"
-			(at 167.64 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "740e5c12-7a8d-42bb-a76b-cae4ebdcaa5d")
-		)
-		(pin "2"
-			(uuid "c1c6a721-2d86-4f33-99c1-d113e7c98c41")
-		)
-		(instances
-			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
-					(reference "R34")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 170.18 96.52) (xy 180.34 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c6022155-c087-4d1e-822f-3c5045cfaa07")
-	)
-	(wire
-		(pts
-			(xy 153.67 99.06) (xy 165.10 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f1f1b5c-e624-4e6e-af95-2795afdfef1d")
-	)
-	(label "AIC_SDIO_CLK"
-		(at 159.00 99.06 180)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify right bottom)
-		)
-		(uuid "3c6adf53-4aa2-4634-9f73-574173307af4")
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 167.64 99.06 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "06048066-3721-4249-9d20-7ae2cf9eaeff")
-		(property "Reference" "R35"
-			(at 165.64 97.56 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 169.64 97.56 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 167.64 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 167.64 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "SDMMC2.CLK series 0R (DNP cuts AIC SDIO for LCD D8-D13)"
-			(at 167.64 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "293201b9-ac3e-4ff9-94e1-cb63c58a3df9")
-		)
-		(pin "2"
-			(uuid "be4dc7e5-f487-4382-b2ec-e4203da9c001")
-		)
-		(instances
-			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
-					(reference "R35")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 170.18 99.06) (xy 203.20 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dba57095-0828-407b-821e-f832c2caf90e")
-	)
-	(wire
-		(pts
-			(xy 153.67 101.60) (xy 165.10 101.60)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03ad46b1-bdcb-4d61-90b0-aef00dc436cb")
-	)
-	(label "AIC_SDIO_CMD"
-		(at 159.00 101.60 180)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify right bottom)
-		)
-		(uuid "8dd3e0cb-df1f-4f6b-bf76-292cc66425a0")
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 167.64 101.60 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "14d17213-b4c2-4d3f-8d64-313d44690f71")
-		(property "Reference" "R36"
-			(at 165.64 100.10 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 169.64 100.10 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 167.64 101.60 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 167.64 101.60 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "SDMMC2.CMD series 0R (DNP cuts AIC SDIO for LCD D8-D13)"
-			(at 167.64 101.60 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "212680dc-c3f1-420d-874f-cac1745a60cb")
-		)
-		(pin "2"
-			(uuid "d0162ef6-fd84-4fc2-b0a1-0736faa42205")
-		)
-		(instances
-			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
-					(reference "R36")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 170.18 101.60) (xy 180.34 101.60)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a26128f-5750-414f-9276-c593ab6c935c")
-	)
-	(wire
-		(pts
-			(xy 153.67 104.14) (xy 165.10 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1fe4826e-8471-4468-8630-2503b6393d21")
-	)
-	(label "AIC_SDIO_D3"
-		(at 159.00 104.14 180)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify right bottom)
-		)
-		(uuid "3ef5ca86-88df-490c-aea2-59eb89a8f8a4")
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 167.64 104.14 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e9e44d29-5074-4976-a940-716d7886c536")
-		(property "Reference" "R37"
-			(at 165.64 102.64 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 169.64 102.64 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 167.64 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 167.64 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "SDMMC2.D3 series 0R (DNP cuts AIC SDIO for LCD D8-D13)"
-			(at 167.64 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bd35b159-728b-4761-96e1-4fc507fedfab")
-		)
-		(pin "2"
-			(uuid "8d5d09b0-047f-4450-86fc-f0fc07b4d80e")
-		)
-		(instances
-			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
-					(reference "R37")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 170.18 104.14) (xy 180.34 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2663256f-bdf7-40ad-967c-934ab88b12ec")
-	)
-	(wire
-		(pts
-			(xy 153.67 106.68) (xy 165.10 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5a6bbdd-c8e9-4c21-9d3c-ee92372c8bd0")
-	)
-	(label "AIC_SDIO_D2"
-		(at 159.00 106.68 180)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify right bottom)
-		)
-		(uuid "b8286424-5d91-4268-ab61-d6fc9ad3d6ea")
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 167.64 106.68 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8e27333a-cfd3-410a-97ec-f47cf83c9fe8")
-		(property "Reference" "R38"
-			(at 165.64 105.18 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 169.64 105.18 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 167.64 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 167.64 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "SDMMC2.D2 series 0R (DNP cuts AIC SDIO for LCD D8-D13)"
-			(at 167.64 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e5f0ead3-f542-4748-bac8-64a1aa735152")
-		)
-		(pin "2"
-			(uuid "81d85a91-03ad-46ef-841d-67a2c32c03ee")
-		)
-		(instances
-			(project "mote-rv1106g3"
-				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
-					(reference "R38")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 170.18 106.68) (xy 180.34 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4c4f76ba-8d96-4c16-bbcb-dc608c3d6d69")
-	)
-	(text "R33-R38=0R 串阻；DNP 可切断 AIC SDIO，供 LCD D8–D13"
-		(exclude_from_sim no)
-		(at 167.64 90.17 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cbcf2841-4af0-45a5-853e-5102d5d890a7")
 	)
 )

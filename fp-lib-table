@@ -6,4 +6,5 @@
 	(lib (name "KiLib") (type "KiCad") (uri "${KIPRJMOD}/kilib/kilib.pretty") (options "") (descr ""))
 	(lib (name "Local_Audio") (type "KiCad") (uri "${KIPRJMOD}/../../../../../General-Lib/KiCAD/footprints/Local_Audio.pretty") (options "") (descr "Onboard audio footprints"))
 	(lib (name "Local_Connector") (type "KiCad") (uri "${KIPRJMOD}/../../../../../General-Lib/KiCAD/footprints/Local_Connector.pretty") (options "") (descr "Local connector footprints including RF-BTB-M-30P-0.5P"))
+	(lib (name "Local_Misc") (type "KiCad") (uri "${KIPRJMOD}/../../../../../General-Lib/KiCAD/footprints/Local_Misc.pretty") (options "") (descr "Local misc footprints including Crystal_SMD_1610"))
 )

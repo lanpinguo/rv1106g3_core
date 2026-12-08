@@ -22470,13 +22470,13 @@
 			)
 		)
 	)
-	(footprint "Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm"
+	(footprint "Local_Misc:Crystal_SMD_1610-4Pin_1.6x1.0mm"
 		(layer "B.Cu")
 		(uuid "99d1465a-9f99-4d8f-813f-aab8fb0b8131")
 		(at 104.165381 68.757844 90)
-		(descr "SMD2016/4, Crystal, 2.0x1.6mm package, SMD, http://www.q-crystal.com/upload/5/2015552223166229.pdf")
+		(descr "SMD Crystal 1610/4, 1.6x1.0mm package, 4-pin (GND on 2/4). Land pattern typical of 1610 4-pad crystals.")
 		(property "Reference" "Y2"
-			(at 0 2 270)
+			(at 0 1.6 270)
 			(layer "B.SilkS")
 			(uuid "77dc08ec-c66c-4f47-9d31-714b95ad3315")
 			(effects
@@ -22488,7 +22488,7 @@
 			)
 		)
 		(property "Value" "26MHz"
-			(at 0 -2 270)
+			(at 0 -1.6 270)
 			(layer "B.Fab")
 			(uuid "032d1c8e-2067-49ee-a295-5e920375858e")
 			(effects
@@ -22511,7 +22511,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "26 MHz 3225 crystal, CL=12pF typ (Oz64)"
+		(property "Description" "26 MHz 1610 crystal, CL=12pF typ (Oz64)"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -22550,8 +22550,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -1.41 -1.21)
-			(end 1.41 -1.21)
+			(start -1.1 0.85)
+			(end 1.1 0.85)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -22560,8 +22560,8 @@
 			(uuid "aec38d11-a33b-4500-9f2e-3bd88409c19e")
 		)
 		(fp_line
-			(start -1.41 1.21)
-			(end -1.41 -1.21)
+			(start -1.1 -0.85)
+			(end -1.1 0.85)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -22570,8 +22570,8 @@
 			(uuid "fbf1004e-d6d0-488c-9436-89c678f040e9")
 		)
 		(fp_rect
-			(start -1.5 1.3)
-			(end 1.5 -1.3)
+			(start -1.2 1.0)
+			(end 1.2 -1.0)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -22582,7 +22582,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy 1 0.8) (xy 1 -0.8) (xy -0.6 -0.8) (xy -1 -0.4) (xy -1 0.8)
+				(xy 0.8 0.5) (xy 0.8 -0.5) (xy -0.5 -0.5) (xy -0.8 -0.25) (xy -0.8 0.5)
 			)
 			(stroke
 				(width 0.1)
@@ -22598,15 +22598,15 @@
 			(uuid "cfc5d402-892f-4345-bfd5-7731410b900a")
 			(effects
 				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
+					(size 0.4 0.4)
+					(thickness 0.06)
 				)
 				(justify mirror)
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.7 -0.55 90)
-			(size 0.9 0.8)
+			(at -0.5 -0.35 90)
+			(size 0.7 0.55)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(U6-XTAL1)")
@@ -22615,8 +22615,8 @@
 			(uuid "0e05765c-25fb-490c-bf37-156dd1cd7914")
 		)
 		(pad "2" smd roundrect
-			(at 0.7 -0.55 90)
-			(size 0.9 0.8)
+			(at 0.5 -0.35 90)
+			(size 0.7 0.55)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
@@ -22625,8 +22625,8 @@
 			(uuid "faea755d-ae72-4c51-aca9-05e2e692e999")
 		)
 		(pad "3" smd roundrect
-			(at 0.7 0.55 90)
-			(size 0.9 0.8)
+			(at 0.5 0.35 90)
+			(size 0.7 0.55)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(U6-XTAL2)")
@@ -22635,8 +22635,8 @@
 			(uuid "dba24c0d-e456-4f1e-a369-963e5ea1063b")
 		)
 		(pad "4" smd roundrect
-			(at -0.7 0.55 90)
-			(size 0.9 0.8)
+			(at -0.5 0.35 90)
+			(size 0.7 0.55)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
@@ -22645,17 +22645,6 @@
 			(uuid "0c54922c-f1cb-4a9b-a2f3-1fc9f26c64e2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_2016-4Pin_2.0x1.6mm.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "B.Cu")
