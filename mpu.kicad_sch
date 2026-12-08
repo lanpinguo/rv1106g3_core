@@ -14685,7 +14685,7 @@
 		)
 		(uuid "5b7d8318-f46e-4a78-9fbc-c1c629f1fe4e")
 	)
-		(label "SDMMC2.CLK"
+	(label "SDMMC2.CLK"
 		(at 49.53 78.74 180)
 		(effects
 			(font
@@ -14875,7 +14875,7 @@
 		)
 		(uuid "9d38bac2-d4ae-48dc-8b2a-e0dec577d810")
 	)
-		(label "UART1.~{CTS}"
+	(label "UART1.~{CTS}"
 		(at 256.54 139.7 180)
 		(effects
 			(font
