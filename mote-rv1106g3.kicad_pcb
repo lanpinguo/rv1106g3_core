@@ -7763,6 +7763,7 @@
 			(at 0.5585 -0.7345)
 			(size 0.08 0.08)
 			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "GND")
 			(pinfunction "GND")
 			(pintype "passive")
 			(uuid "e475cd5f-b172-441f-bd6c-c7ab2896e71b")
