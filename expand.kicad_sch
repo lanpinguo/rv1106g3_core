@@ -123,7 +123,7 @@
 				(pin passive line
 					(at -2.54 -5.08 0)
 					(length 2.54)
-					(name "NC_3"
+					(name "LCD_D8"
 						(effects
 							(font
 								(size 1 1)
@@ -159,7 +159,7 @@
 				(pin passive line
 					(at -2.54 -7.62 0)
 					(length 2.54)
-					(name "NC_5"
+					(name "LCD_D9"
 						(effects
 							(font
 								(size 1 1)
@@ -1113,7 +1113,7 @@
 				(pin passive line
 					(at 53.34 -73.66 180)
 					(length 2.54)
-					(name "NC_58"
+					(name "LCD_D10"
 						(effects
 							(font
 								(size 1 1)
@@ -1149,7 +1149,7 @@
 				(pin passive line
 					(at 53.34 -76.2 180)
 					(length 2.54)
-					(name "NC_60"
+					(name "LCD_D11"
 						(effects
 							(font
 								(size 1 1)
@@ -1275,7 +1275,7 @@
 				(pin passive line
 					(at -2.54 -86.36 0)
 					(length 2.54)
-					(name "NC_67"
+					(name "LCD_D12"
 						(effects
 							(font
 								(size 1 1)
@@ -1293,7 +1293,7 @@
 				(pin passive line
 					(at 53.34 -86.36 180)
 					(length 2.54)
-					(name "NC_68"
+					(name "LCD_D13"
 						(effects
 							(font
 								(size 1 1)
@@ -2082,7 +2082,7 @@
 		)
 		(uuid "14aed23a-e150-47c5-a63c-bcf72f9bcf2b")
 	)
-	(text "BF 母座 / 80 触点 = 2 x 40；0.50mm 间距。\n供电：+5V（F1 后，仅 59，邻 USB；60=NC）及 +1V8（48/54，邻模拟）仅轻负载；额定 0.5A/触点。\nLCD：12=HSYNC(U1.87) 10=VSYNC(U1.86) 8=GPIO1_C7/D0(U1.84) 2=GPIO1_C6/D1(U1.83)；3/5/58/60/67-70 仍为 NC（D8–D13 与板载 AIC SDMMC2 同球，无法作 LCD 数据；无假并行触点）。"
+	(text "BF 母座 / 80 触点 = 2 x 40；0.50mm 间距。\n供电：+5V（F1 后，仅 59，邻 USB；60=NC）及 +1V8（48/54，邻模拟）仅轻负载；额定 0.5A/触点。\nLCD：12=HSYNC(U1.87) 10=VSYNC(U1.86) 8=GPIO1_C7/D0(U1.84) 2=GPIO1_C6/D1(U1.83)；3=LCD_D8/SDMMC2.D1(U1.109) 5=LCD_D9/SDMMC2.D0(U1.110) 58=LCD_D10/SDMMC2.CLK(U1.111 via R2) 60=LCD_D11/SDMMC2.CMD(U1.112) 67=LCD_D12/SDMMC2.D3(U1.113) 68=LCD_D13/SDMMC2.D2(U1.114)；69/70=NC。LCD_D8–D13 与板载 AIC8800 SDIO 共球，焊接 AIC 时勿接屏高位（互斥）。"
 		(exclude_from_sim no)
 		(at 167 20 0)
 		(effects
@@ -4235,30 +4235,6 @@
 		)
 	)
 	(no_connect
-		(at 107.46 55.08)
-		(uuid "6ad5fb9f-58f1-4bd5-aab0-3e4c10d32d14")
-	)
-	(no_connect
-		(at 107.46 57.62)
-		(uuid "981fe601-6790-457d-8b74-b28f9481454a")
-	)
-	(no_connect
-		(at 163.34 123.66)
-		(uuid "a1324220-6ae9-4d2c-ac49-d791f4de38ba")
-	)
-	(no_connect
-		(at 163.34 126.2)
-		(uuid "d744c422-e0ac-4e6d-ba52-edb5f0cae56d")
-	)
-	(no_connect
-		(at 107.46 136.36)
-		(uuid "e0f9934f-c309-4d12-b6c0-6eda1b8b929c")
-	)
-	(no_connect
-		(at 163.34 136.36)
-		(uuid "206479e0-2537-403c-a1d8-de4c0b457d89")
-	)
-	(no_connect
 		(at 107.46 138.9)
 		(uuid "2850398f-f9b2-4633-80d6-8f8719174538")
 	)
@@ -4349,5 +4325,142 @@
 			(type default)
 		)
 		(uuid "6863fe3f-428f-4aba-9d62-eb5c9ab8bcc9")
+	)
+	(wire
+		(pts
+			(xy 107.46 55.08) (xy 99.84 55.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f57a478a-33bc-4a71-a293-620579660b17")
+	)
+	(hierarchical_label "SDMMC2.D1"
+		(shape bidirectional)
+		(at 99.84 55.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0b50c51a-fdab-4bde-989a-3a1379f70095")
+	)
+	(wire
+		(pts
+			(xy 107.46 57.62) (xy 99.84 57.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca6c9f07-d2d4-44cd-967f-87c2b7113ebf")
+	)
+	(hierarchical_label "SDMMC2.D0"
+		(shape bidirectional)
+		(at 99.84 57.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ceefcd52-28be-40a2-8ea8-979cf1a1bd8a")
+	)
+	(wire
+		(pts
+			(xy 163.34 123.66) (xy 170.96 123.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03eff82a-0abd-401a-9410-bcab672f4c73")
+	)
+	(hierarchical_label "SDMMC2.CLK"
+		(shape bidirectional)
+		(at 170.96 123.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0ce5876b-fd6e-4ac9-8f19-5ba9774d2040")
+	)
+	(wire
+		(pts
+			(xy 163.34 126.20) (xy 170.96 126.20)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07de7783-b019-4eac-b9f9-3d9265917f75")
+	)
+	(hierarchical_label "SDMMC2.CMD"
+		(shape bidirectional)
+		(at 170.96 126.20 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bcf10376-0f2d-4daf-9a80-8af3b81e3c1c")
+	)
+	(wire
+		(pts
+			(xy 107.46 136.36) (xy 99.84 136.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "665fa34b-a7fb-45ed-b799-422da4df1a37")
+	)
+	(hierarchical_label "SDMMC2.D3"
+		(shape bidirectional)
+		(at 99.84 136.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "785bdd48-8098-4119-ac24-4074b3ec4ba5")
+	)
+	(wire
+		(pts
+			(xy 163.34 136.36) (xy 170.96 136.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "004d23f7-0f2b-4aac-b7ea-09676905d541")
+	)
+	(hierarchical_label "SDMMC2.D2"
+		(shape bidirectional)
+		(at 170.96 136.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3da65d08-719b-421d-aaa1-21f32d2e08d2")
+	)
+	(text "LCD_D8–D13 与板载 AIC8800 SDIO 共球，焊接 AIC 时勿接屏高位"
+		(exclude_from_sim no)
+		(at 135.4 48.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8074af8f-8cfa-41cf-9576-87a55cd4a974")
 	)
 )

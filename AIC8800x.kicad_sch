@@ -2136,7 +2136,7 @@
 		)
 		(uuid "636ece5d-1a9d-5758-ae9a-5713f5db226e")
 	)
-	(text "Host interface:\n- SDMMC2 CLK/CMD/D0-D3 <-> AIC SDIO; CMD/D0-D3 have 10k pull-ups to VIO.\n- UART1 crossed through 33R (host TXD->AIC RX, AIC TX->host RXD, RTS/CTS crossed).\n- WL_REG_ON -- 10k --> PWRKEY (do not hard-tie PWRKEY to VIO; it would stay always-on).\n- GPIOB2/WF_WAK_HST -> WL_HOST_WAKE; GPIOB3/BT_WAK_HST -> BT_HOST_WAKE.\n- AIC8800DC has no BT_LPO / BT_RST_N / BT_WAKE pins (HST_WAK_* are reserved, usually unused in SDIO).\n  Those three MPU pins are no-connected on the root sheet; do not stub them here.\n- USB_DM/DP, PCM and unused GPIOA left unconnected (no USB)."
+	(text "Host interface:\n- SDMMC2 CLK/CMD/D0-D3 via R33-R38 0R series to AIC SDIO (DNP cuts AIC for LCD D8-D13); CMD/D0-D3 have 10k pull-ups to VIO on shared side.\n- UART1 crossed through 33R (host TXD->AIC RX, AIC TX->host RXD, RTS/CTS crossed).\n- WL_REG_ON -- 10k --> PWRKEY (do not hard-tie PWRKEY to VIO; it would stay always-on).\n- GPIOB2/WF_WAK_HST -> WL_HOST_WAKE; GPIOB3/BT_WAK_HST -> BT_HOST_WAKE.\n- AIC8800DC has no BT_LPO / BT_RST_N / BT_WAKE pins (HST_WAK_* are reserved, usually unused in SDIO).\n  Those three MPU pins are no-connected on the root sheet; do not stub them here.\n- USB_DM/DP, PCM and unused GPIOA left unconnected (no USB)."
 		(exclude_from_sim no)
 		(at 176.276 21.59 0)
 		(effects
@@ -2444,26 +2444,6 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 93.98) (xy 180.34 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e3d7523-a8c4-5e55-8b27-91a05f7fa50d")
-	)
-	(wire
-		(pts
-			(xy 153.67 99.06) (xy 203.2 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "22393cbc-ed67-5e27-926d-ce6764819f36")
-	)
-	(wire
-		(pts
 			(xy 65.786 124.206) (xy 80.518 124.206)
 		)
 		(stroke
@@ -2754,16 +2734,6 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 106.68) (xy 180.34 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "68bb070c-5b28-556d-9668-ebf990be322a")
-	)
-	(wire
-		(pts
 			(xy 127 123.19) (xy 127 128.778)
 		)
 		(stroke
@@ -2801,16 +2771,6 @@
 			(type default)
 		)
 		(uuid "7248b1dc-a386-46ef-8910-0e179e677161")
-	)
-	(wire
-		(pts
-			(xy 153.67 101.6) (xy 180.34 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "72e093c2-a0b3-507a-accc-0c798350eb1b")
 	)
 	(wire
 		(pts
@@ -2974,16 +2934,6 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 96.52) (xy 180.34 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "96587ce3-673d-5269-9e6d-49d4e3b76b7e")
-	)
-	(wire
-		(pts
 			(xy 154.686 125.73) (xy 154.686 123.19)
 		)
 		(stroke
@@ -3061,16 +3011,6 @@
 			(type default)
 		)
 		(uuid "af3d7742-9805-4f10-bffe-2adf85acb144")
-	)
-	(wire
-		(pts
-			(xy 153.67 104.14) (xy 180.34 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b6ee70fe-b2ea-5cdf-a9d3-a166c0f23c05")
 	)
 	(wire
 		(pts
@@ -7909,7 +7849,7 @@
 			)
 		)
 	)
-	(text "Onboard exclusive: SDMMC2 + WL_REG_ON/WL_HOST_WAKE/BT_HOST_WAKE. Not brought out on J8 (those pins NC)."
+	(text "Onboard exclusive SDIO: U1/J8 on shared SDMMC2.*; AIC via R33-R38 0R (DNP可切断 AIC SDIO，供 LCD D8–D13). WL/BT ctrl still onboard-only."
 		(exclude_from_sim no)
 		(at 25 20 0)
 		(effects
@@ -7925,5 +7865,670 @@
 		(path "/"
 			(page "5")
 		)
+	)
+	(wire
+		(pts
+			(xy 153.67 93.98) (xy 165.10 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d618e0e-69f3-457b-b067-2bc07f3221a5")
+	)
+	(label "AIC_SDIO_D1"
+		(at 159.00 93.98 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "f2a2793e-d476-4dbd-b210-a582b89e3f5a")
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 167.64 93.98 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "95123185-53cd-48b6-acd3-60639430086d")
+		(property "Reference" "R33"
+			(at 165.64 92.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 169.64 92.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 167.64 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "SDMMC2.D1 series 0R (DNP cuts AIC SDIO for LCD D8-D13)"
+			(at 167.64 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7366add2-f94e-499b-8c8a-753719a8fc56")
+		)
+		(pin "2"
+			(uuid "f8a525de-6075-41ad-b26c-fcca62d9ec8c")
+		)
+		(instances
+			(project "mote-rv1106g3"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+					(reference "R33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 170.18 93.98) (xy 180.34 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b25744b-f9d6-4588-bad1-869aad8becb2")
+	)
+	(wire
+		(pts
+			(xy 153.67 96.52) (xy 165.10 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56ae669f-6c25-4f08-96a8-53759d314039")
+	)
+	(label "AIC_SDIO_D0"
+		(at 159.00 96.52 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "3960cf81-5372-42b4-a649-3728921dbcc7")
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 167.64 96.52 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4865c672-009b-4a75-9416-9f69a6fc63c3")
+		(property "Reference" "R34"
+			(at 165.64 95.02 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 169.64 95.02 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 167.64 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "SDMMC2.D0 series 0R (DNP cuts AIC SDIO for LCD D8-D13)"
+			(at 167.64 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "740e5c12-7a8d-42bb-a76b-cae4ebdcaa5d")
+		)
+		(pin "2"
+			(uuid "c1c6a721-2d86-4f33-99c1-d113e7c98c41")
+		)
+		(instances
+			(project "mote-rv1106g3"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+					(reference "R34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 170.18 96.52) (xy 180.34 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6022155-c087-4d1e-822f-3c5045cfaa07")
+	)
+	(wire
+		(pts
+			(xy 153.67 99.06) (xy 165.10 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f1f1b5c-e624-4e6e-af95-2795afdfef1d")
+	)
+	(label "AIC_SDIO_CLK"
+		(at 159.00 99.06 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "3c6adf53-4aa2-4634-9f73-574173307af4")
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 167.64 99.06 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "06048066-3721-4249-9d20-7ae2cf9eaeff")
+		(property "Reference" "R35"
+			(at 165.64 97.56 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 169.64 97.56 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 167.64 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "SDMMC2.CLK series 0R (DNP cuts AIC SDIO for LCD D8-D13)"
+			(at 167.64 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "293201b9-ac3e-4ff9-94e1-cb63c58a3df9")
+		)
+		(pin "2"
+			(uuid "be4dc7e5-f487-4382-b2ec-e4203da9c001")
+		)
+		(instances
+			(project "mote-rv1106g3"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+					(reference "R35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 170.18 99.06) (xy 203.20 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dba57095-0828-407b-821e-f832c2caf90e")
+	)
+	(wire
+		(pts
+			(xy 153.67 101.60) (xy 165.10 101.60)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03ad46b1-bdcb-4d61-90b0-aef00dc436cb")
+	)
+	(label "AIC_SDIO_CMD"
+		(at 159.00 101.60 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "8dd3e0cb-df1f-4f6b-bf76-292cc66425a0")
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 167.64 101.60 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "14d17213-b4c2-4d3f-8d64-313d44690f71")
+		(property "Reference" "R36"
+			(at 165.64 100.10 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 169.64 100.10 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 167.64 101.60 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 101.60 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "SDMMC2.CMD series 0R (DNP cuts AIC SDIO for LCD D8-D13)"
+			(at 167.64 101.60 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "212680dc-c3f1-420d-874f-cac1745a60cb")
+		)
+		(pin "2"
+			(uuid "d0162ef6-fd84-4fc2-b0a1-0736faa42205")
+		)
+		(instances
+			(project "mote-rv1106g3"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+					(reference "R36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 170.18 101.60) (xy 180.34 101.60)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a26128f-5750-414f-9276-c593ab6c935c")
+	)
+	(wire
+		(pts
+			(xy 153.67 104.14) (xy 165.10 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fe4826e-8471-4468-8630-2503b6393d21")
+	)
+	(label "AIC_SDIO_D3"
+		(at 159.00 104.14 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "3ef5ca86-88df-490c-aea2-59eb89a8f8a4")
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 167.64 104.14 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e9e44d29-5074-4976-a940-716d7886c536")
+		(property "Reference" "R37"
+			(at 165.64 102.64 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 169.64 102.64 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 167.64 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "SDMMC2.D3 series 0R (DNP cuts AIC SDIO for LCD D8-D13)"
+			(at 167.64 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bd35b159-728b-4761-96e1-4fc507fedfab")
+		)
+		(pin "2"
+			(uuid "8d5d09b0-047f-4450-86fc-f0fc07b4d80e")
+		)
+		(instances
+			(project "mote-rv1106g3"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+					(reference "R37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 170.18 104.14) (xy 180.34 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2663256f-bdf7-40ad-967c-934ab88b12ec")
+	)
+	(wire
+		(pts
+			(xy 153.67 106.68) (xy 165.10 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5a6bbdd-c8e9-4c21-9d3c-ee92372c8bd0")
+	)
+	(label "AIC_SDIO_D2"
+		(at 159.00 106.68 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "b8286424-5d91-4268-ab61-d6fc9ad3d6ea")
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 167.64 106.68 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8e27333a-cfd3-410a-97ec-f47cf83c9fe8")
+		(property "Reference" "R38"
+			(at 165.64 105.18 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 169.64 105.18 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 167.64 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "SDMMC2.D2 series 0R (DNP cuts AIC SDIO for LCD D8-D13)"
+			(at 167.64 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e5f0ead3-f542-4748-bac8-64a1aa735152")
+		)
+		(pin "2"
+			(uuid "81d85a91-03ad-46ef-841d-67a2c32c03ee")
+		)
+		(instances
+			(project "mote-rv1106g3"
+				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc/bcb1075a-8e21-4925-879f-96aab310dcdf"
+					(reference "R38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 170.18 106.68) (xy 180.34 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c4f76ba-8d96-4c16-bbcb-dc608c3d6d69")
+	)
+	(text "R33-R38=0R 串阻；DNP 可切断 AIC SDIO，供 LCD D8–D13"
+		(exclude_from_sim no)
+		(at 167.64 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cbcf2841-4af0-45a5-853e-5102d5d890a7")
 	)
 )

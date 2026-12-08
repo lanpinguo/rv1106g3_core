@@ -6738,6 +6738,66 @@
 				(justify right)
 			)
 		)
+		(pin "SDMMC2.D1" bidirectional
+			(at 388.112 89.154 0)
+			(uuid "9954c5e1-9319-413d-9d96-0ec549173e3b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDMMC2.D0" bidirectional
+			(at 388.112 91.694 0)
+			(uuid "7789e2ec-b9ad-4fc3-890c-1d0173465a60")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDMMC2.CLK" bidirectional
+			(at 388.112 94.234 0)
+			(uuid "ec7b60e0-9e5c-4b5a-9251-4a3b3522f847")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDMMC2.CMD" bidirectional
+			(at 388.112 96.774 0)
+			(uuid "2d29830d-4399-4d72-ad00-ef615e119a9e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDMMC2.D3" bidirectional
+			(at 388.112 99.314 0)
+			(uuid "2c4d6d6b-5d35-406d-aeeb-3e2a9135daea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDMMC2.D2" bidirectional
+			(at 388.112 101.854 0)
+			(uuid "43197bf6-46b6-4b79-a127-438151553fc7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "mote-rv1106g3"
 				(path "/6672ba93-cf23-43d1-a630-d60a05df29bc"
@@ -7106,7 +7166,7 @@
 		(at 170.18 110.49)
 		(uuid "e70f6879-2a27-4baa-86f6-2f121e2ca031")
 	)
-	(text "AIC8800DC onboard WiFi/BT (exclusive).\nJ8 LCD: 12=HSYNC 10=VSYNC 8=GPIO1_C7(D0) 2=GPIO1_C6(D1);\n3/5/58/60/67-70 remain NC (D8-D13 == AIC SDMMC2 balls).\nUART1 still on J8 63-66 (shared with AIC BT UART)."
+	(text "AIC8800DC onboard WiFi/BT (exclusive).\nJ8 LCD: 12=HSYNC 10=VSYNC 8=GPIO1_C7(D0) 2=GPIO1_C6(D1);\n3/5/58/60/67/68=LCD_D8-D13 tap SDMMC2 (mutex w/ AIC populate); 69/70=NC.\nUART1 still on J8 63-66 (shared with AIC BT UART)."
 		(exclude_from_sim no)
 		(at 38.1 167.64 0)
 		(effects
@@ -7283,5 +7343,125 @@
 			(type default)
 		)
 		(uuid "0ac3c81f-ea53-4137-8f0a-13d7c6de0f86")
+	)
+	(label "SDMMC2.D1"
+		(at 402.112 89.154 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "579f7e30-1b26-4866-8db2-526ce2148f43")
+	)
+	(wire
+		(pts
+			(xy 388.112 89.154) (xy 402.112 89.154)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ca03e79-868b-4443-a1f7-6a2a2acff681")
+	)
+	(label "SDMMC2.D0"
+		(at 402.112 91.694 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "25c90f74-df0c-4964-8104-a808f72f2a6b")
+	)
+	(wire
+		(pts
+			(xy 388.112 91.694) (xy 402.112 91.694)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54a9fe61-23f4-4757-9b22-e6db6e68d149")
+	)
+	(label "SDMMC2.CLK"
+		(at 402.112 94.234 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "cfd18dc4-105f-485f-9698-0d57390ae173")
+	)
+	(wire
+		(pts
+			(xy 388.112 94.234) (xy 402.112 94.234)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ffb2166-f3fe-4fd9-a2c2-e997d50f17b8")
+	)
+	(label "SDMMC2.CMD"
+		(at 402.112 96.774 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "6d790f88-df06-4321-adcd-b156e1ba6bcb")
+	)
+	(wire
+		(pts
+			(xy 388.112 96.774) (xy 402.112 96.774)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "570e5ec7-09bc-4a83-ad75-6a7ae3a30c85")
+	)
+	(label "SDMMC2.D3"
+		(at 402.112 99.314 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "c3bd1091-4d3d-4bd7-983a-84159c23dc7b")
+	)
+	(wire
+		(pts
+			(xy 388.112 99.314) (xy 402.112 99.314)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8678fb2-45ef-49da-8d4b-72719a96f524")
+	)
+	(label "SDMMC2.D2"
+		(at 402.112 101.854 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b2833d1d-08e5-468a-8018-cb6df5d7791f")
+	)
+	(wire
+		(pts
+			(xy 388.112 101.854) (xy 402.112 101.854)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75fdabff-4766-482b-ba37-b57d2d0e83c4")
 	)
 )
