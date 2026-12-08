@@ -11115,7 +11115,7 @@
 	)
 	(rectangle
 		(start 236.22 43.18)
-		(end 292.1 83.82)
+		(end 298.958 83.82)
 		(stroke
 			(width 0.508)
 			(type dash)
@@ -11568,7 +11568,7 @@
 		(uuid "21f0f1aa-ba2e-4733-b8cb-e6168b7b4bfd")
 	)
 	(bus_entry
-		(at 275.59 58.42)
+		(at 284.734 58.42)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -11775,7 +11775,7 @@
 		(uuid "ca1a5905-72a7-4eea-9b7e-84790376608b")
 	)
 	(bus_entry
-		(at 275.59 55.88)
+		(at 284.734 55.88)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -12137,16 +12137,6 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 50.8) (xy 261.62 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a957175-f688-4983-ae8d-1ff74c892ab3")
-	)
-	(wire
-		(pts
 			(xy 180.34 246.38) (xy 180.34 248.92)
 		)
 		(stroke
@@ -12257,6 +12247,16 @@
 	)
 	(wire
 		(pts
+			(xy 271.272 55.88) (xy 261.62 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "225a8125-1e49-4390-896c-8dcbc7d5abb0")
+	)
+	(wire
+		(pts
 			(xy 180.34 256.54) (xy 170.18 256.54)
 		)
 		(stroke
@@ -12357,6 +12357,16 @@
 	)
 	(wire
 		(pts
+			(xy 261.62 60.96) (xy 282.194 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28e92fb5-a5ba-4bc3-a308-e6f384283cc6")
+	)
+	(wire
+		(pts
 			(xy 273.05 245.11) (xy 283.21 245.11)
 		)
 		(stroke
@@ -12384,16 +12394,6 @@
 			(type default)
 		)
 		(uuid "2cb0ca9a-4528-5b4d-86a1-d3c35ac10b0e")
-	)
-	(wire
-		(pts
-			(xy 261.62 60.96) (xy 273.05 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2cf01feb-2776-49fd-81ef-cb9d1303f796")
 	)
 	(wire
 		(pts
@@ -12895,6 +12895,16 @@
 		)
 		(uuid "56703a7a-b0d6-4073-a5d0-efb2239858fe")
 	)
+	(wire
+		(pts
+			(xy 261.62 58.42) (xy 282.194 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56b5783e-9641-4c10-a317-4a17fe508319")
+	)
 	(bus
 		(pts
 			(xy 342.9 133.35) (xy 342.9 130.81)
@@ -12914,6 +12924,16 @@
 			(type default)
 		)
 		(uuid "573e708d-2e66-4df9-b727-87630b4ddf33")
+	)
+	(wire
+		(pts
+			(xy 277.114 66.802) (xy 286.512 66.802)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "583b290f-6cc4-4af5-a2c6-e602c5e21ad1")
 	)
 	(wire
 		(pts
@@ -13347,7 +13367,7 @@
 	)
 	(bus
 		(pts
-			(xy 275.59 53.34) (xy 275.59 58.42)
+			(xy 284.734 53.34) (xy 284.734 58.42)
 		)
 		(stroke
 			(width 0)
@@ -13684,6 +13704,16 @@
 			(type default)
 		)
 		(uuid "aafcd6dd-057e-44f1-bded-c63dd39fcfd7")
+	)
+	(wire
+		(pts
+			(xy 277.114 64.262) (xy 286.512 64.262)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab63dbfd-c323-4342-bc64-86cc0c7069e7")
 	)
 	(wire
 		(pts
@@ -14277,7 +14307,7 @@
 	)
 	(bus
 		(pts
-			(xy 278.13 53.34) (xy 275.59 53.34)
+			(xy 287.274 53.34) (xy 284.734 53.34)
 		)
 		(stroke
 			(width 0)
@@ -14307,13 +14337,13 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 58.42) (xy 273.05 58.42)
+			(xy 261.62 50.8) (xy 264.16 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ec1ebde1-36ed-40e6-b990-6496199fdfd1")
+		(uuid "ed6b0ebc-06b3-4b0b-9682-34ed7ac820f2")
 	)
 	(wire
 		(pts
@@ -14655,17 +14685,7 @@
 		)
 		(uuid "5b7d8318-f46e-4a78-9fbc-c1c629f1fe4e")
 	)
-	(label "I2C4.SDA"
-		(at 261.62 58.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5e023014-2b81-4092-82d2-26589c9d696a")
-	)
-	(label "SDMMC2.CLK"
+		(label "SDMMC2.CLK"
 		(at 49.53 78.74 180)
 		(effects
 			(font
@@ -14684,6 +14704,16 @@
 			(justify right bottom)
 		)
 		(uuid "6c8fa29b-114e-4214-8a9b-97e38ea5bb38")
+	)
+	(label "I2C4.SCL"
+		(at 277.114 66.802 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "72ae5517-16fb-4bf0-bde6-b474141479f7")
 	)
 	(label "UART1.~{CTS}"
 		(at 339.09 133.35 180)
@@ -14825,6 +14855,16 @@
 		)
 		(uuid "959437c2-5260-4a13-aefa-263fdb4d6ebb")
 	)
+	(label "I2C4.SDA"
+		(at 277.114 64.262 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9b4e1ed3-7d73-46f4-a343-94d7b3c43ff7")
+	)
 	(label "LED1"
 		(at 201.93 96.52 180)
 		(effects
@@ -14835,17 +14875,7 @@
 		)
 		(uuid "9d38bac2-d4ae-48dc-8b2a-e0dec577d810")
 	)
-	(label "I2C4.SCL"
-		(at 261.62 60.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9f825ad1-92a8-4116-a715-659902043f65")
-	)
-	(label "UART1.~{CTS}"
+		(label "UART1.~{CTS}"
 		(at 256.54 139.7 180)
 		(effects
 			(font
@@ -15061,7 +15091,7 @@
 	)
 	(hierarchical_label "GPIO1_C0"
 		(shape bidirectional)
-		(at 261.62 58.42 0)
+		(at 286.512 64.262 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15270,7 +15300,7 @@
 	)
 	(hierarchical_label "GPIO1_D3"
 		(shape bidirectional)
-		(at 261.62 55.88 0)
+		(at 271.272 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15380,7 +15410,7 @@
 	)
 	(hierarchical_label "I2C4{I2C}"
 		(shape bidirectional)
-		(at 278.13 53.34 0)
+		(at 287.274 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15446,7 +15476,7 @@
 	)
 	(hierarchical_label "GPIO1_C7"
 		(shape bidirectional)
-		(at 261.62 76.20 0)
+		(at 261.62 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15457,7 +15487,7 @@
 	)
 	(hierarchical_label "I2C4.SCL"
 		(shape bidirectional)
-		(at 261.62 63.50 0)
+		(at 261.62 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15589,7 +15619,7 @@
 	)
 	(hierarchical_label "HSYNC"
 		(shape bidirectional)
-		(at 261.62 50.80 0)
+		(at 263.906 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15633,7 +15663,7 @@
 	)
 	(hierarchical_label "GPIO1_C1"
 		(shape bidirectional)
-		(at 261.62 60.96 0)
+		(at 286.512 66.802 0)
 		(effects
 			(font
 				(size 1.27 1.27)
