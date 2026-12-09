@@ -1217,4 +1217,15 @@
 		(uuid "b44f1db6-85f4-4119-8c85-4f0128efff78")
 	)
 	(embedded_fonts no)
+	(model "step/QFN-128_L12.3-W12.3-P0.35-TL-EP7.0-1.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
