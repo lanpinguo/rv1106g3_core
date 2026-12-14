@@ -3510,7 +3510,7 @@
 				)
 			)
 		)
-		(property "Value" "U.FL"
+		(property "Value" "MHF4"
 			(at 67.818 47.244 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3520,7 +3520,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
+		(property "Footprint" "Local_RF:I-PEX_MHF4_20449-001E"
 			(at 72.39 47.244 0)
 			(hide yes)
 			(show_name no)
@@ -3542,7 +3542,7 @@
 				)
 			)
 		)
-		(property "Description" "Hirose U.FL antenna connector, 50 Ohm"
+		(property "Description" "I-PEX MHF4 / IPEX gen4 antenna receptacle, 50 Ohm"
 			(at 72.39 47.244 0)
 			(hide yes)
 			(show_name no)
@@ -3553,7 +3553,7 @@
 				)
 			)
 		)
-		(property "MPN" "HRS U.FL-R-SMT-1(80)"
+		(property "MPN" "I-PEX 20449-001E-03"
 			(at 72.39 47.244 0)
 			(hide yes)
 			(show_name no)
@@ -8045,7 +8045,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Local_Misc:Crystal_SMD_1610-4Pin_1.6x1.0mm"
+		(property "Footprint" "Local_Misc:Crystal_SMD_1612-4Pin_1.6x1.2mm"
 			(at 108.712 142.494 0)
 			(hide yes)
 			(show_name no)

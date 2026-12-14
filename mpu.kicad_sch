@@ -19065,7 +19065,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Local_Misc:Crystal_SMD_1610-4Pin_1.6x1.0mm"
+		(property "Footprint" "Local_Misc:Crystal_SMD_1612-4Pin_1.6x1.2mm"
 			(at 370.84 196.85 0)
 			(hide yes)
 			(show_name no)

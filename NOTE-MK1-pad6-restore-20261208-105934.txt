@@ -1,5 +1,0 @@
-Restored MK1 board footprint from git HEAD (had pad 6) because KiCad
-running session overwrote worktree after 7ee48ba (~10:54) and dropped pad 6.
-Backup: mote-rv1106g3.kicad_pcb.bak-pre-mk1-pad6-20261208-105934
-Acoustic hole remains unnumbered NPTH; pad 6 is annular SMD GND.
-Reload PCB from disk in KiCad; do not Save over this from old buffer.
