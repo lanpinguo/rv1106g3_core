@@ -11557,15 +11557,6 @@
 		(uuid "21f0f1aa-ba2e-4733-b8cb-e6168b7b4bfd")
 	)
 	(bus_entry
-		(at 284.734 58.42)
-		(size -2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5271bf87-8b06-4252-8aaf-f605610d70e3")
-	)
-	(bus_entry
 		(at 187.96 69.85)
 		(size 2.54 2.54)
 		(stroke
@@ -11762,15 +11753,6 @@
 			(type default)
 		)
 		(uuid "ca1a5905-72a7-4eea-9b7e-84790376608b")
-	)
-	(bus_entry
-		(at 284.734 55.88)
-		(size -2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cf5afcbd-2628-40f0-9d25-74592272c2db")
 	)
 	(bus_entry
 		(at 31.75 71.12)
@@ -12006,6 +11988,16 @@
 	)
 	(wire
 		(pts
+			(xy 263.144 58.42) (xy 261.62 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f889b26-5fd1-4ff2-8f2b-600c452d186d")
+	)
+	(wire
+		(pts
 			(xy 50.8 246.38) (xy 50.8 248.92)
 		)
 		(stroke
@@ -12236,7 +12228,7 @@
 	)
 	(wire
 		(pts
-			(xy 271.272 55.88) (xy 261.62 55.88)
+			(xy 263.144 55.88) (xy 261.62 55.88)
 		)
 		(stroke
 			(width 0)
@@ -12346,16 +12338,6 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 60.96) (xy 282.194 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "28e92fb5-a5ba-4bc3-a308-e6f384283cc6")
-	)
-	(wire
-		(pts
 			(xy 273.05 245.11) (xy 283.21 245.11)
 		)
 		(stroke
@@ -12383,6 +12365,16 @@
 			(type default)
 		)
 		(uuid "2cb0ca9a-4528-5b4d-86a1-d3c35ac10b0e")
+	)
+	(wire
+		(pts
+			(xy 263.144 71.12) (xy 261.62 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2df92433-efc2-4780-bb90-8ec6b9825565")
 	)
 	(wire
 		(pts
@@ -12884,16 +12876,6 @@
 		)
 		(uuid "56703a7a-b0d6-4073-a5d0-efb2239858fe")
 	)
-	(wire
-		(pts
-			(xy 261.62 58.42) (xy 282.194 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56b5783e-9641-4c10-a317-4a17fe508319")
-	)
 	(bus
 		(pts
 			(xy 342.9 133.35) (xy 342.9 130.81)
@@ -12913,16 +12895,6 @@
 			(type default)
 		)
 		(uuid "573e708d-2e66-4df9-b727-87630b4ddf33")
-	)
-	(wire
-		(pts
-			(xy 277.114 66.802) (xy 286.512 66.802)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "583b290f-6cc4-4af5-a2c6-e602c5e21ad1")
 	)
 	(wire
 		(pts
@@ -13056,7 +13028,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.176 53.34) (xy 261.62 53.34)
+			(xy 263.144 53.34) (xy 261.62 53.34)
 		)
 		(stroke
 			(width 0)
@@ -13173,6 +13145,16 @@
 			(type default)
 		)
 		(uuid "7343ba90-51b7-4dbc-a63b-492ec73b635f")
+	)
+	(wire
+		(pts
+			(xy 263.144 63.5) (xy 261.62 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7437a982-7636-4e41-ae32-e6ebbd0d36e6")
 	)
 	(wire
 		(pts
@@ -13356,6 +13338,16 @@
 	)
 	(wire
 		(pts
+			(xy 263.144 68.58) (xy 261.62 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "892f9f12-b00f-4bf0-b8f0-9ed6fe5a0a57")
+	)
+	(wire
+		(pts
 			(xy 382.27 196.85) (xy 382.27 204.47)
 		)
 		(stroke
@@ -13363,16 +13355,6 @@
 			(type default)
 		)
 		(uuid "8b587fcf-8475-4950-82ec-35a627b2f54c")
-	)
-	(bus
-		(pts
-			(xy 284.734 53.34) (xy 284.734 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8b5ab16d-f54a-46aa-ba23-1b3b93b3e54f")
 	)
 	(wire
 		(pts
@@ -13426,7 +13408,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 143.51) (xy 200.66 148.59)
+			(xy 206.756 143.51) (xy 206.756 148.59)
 		)
 		(stroke
 			(width 0)
@@ -13706,16 +13688,6 @@
 	)
 	(wire
 		(pts
-			(xy 277.114 64.262) (xy 286.512 64.262)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab63dbfd-c323-4342-bc64-86cc0c7069e7")
-	)
-	(wire
-		(pts
 			(xy 115.57 182.88) (xy 115.57 185.42)
 		)
 		(stroke
@@ -13776,6 +13748,26 @@
 	)
 	(wire
 		(pts
+			(xy 263.144 66.04) (xy 261.62 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0819e34-96f8-4851-9abf-81ff69a56312")
+	)
+	(wire
+		(pts
+			(xy 263.144 73.66) (xy 261.62 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b09345f7-daee-4116-a002-21da35c57914")
+	)
+	(wire
+		(pts
 			(xy 273.05 252.73) (xy 273.05 255.27)
 		)
 		(stroke
@@ -13816,7 +13808,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.922 48.26) (xy 261.62 48.26)
+			(xy 262.89 48.26) (xy 261.62 48.26)
 		)
 		(stroke
 			(width 0)
@@ -13873,6 +13865,16 @@
 			(type default)
 		)
 		(uuid "b77756a1-678a-4fcd-9b99-dc90d0392756")
+	)
+	(wire
+		(pts
+			(xy 263.144 60.96) (xy 261.62 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b81f36bc-9ec7-4652-8c81-1db70b98e55f")
 	)
 	(wire
 		(pts
@@ -14086,6 +14088,16 @@
 	)
 	(wire
 		(pts
+			(xy 263.144 76.2) (xy 261.62 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0c5548c-63d1-46ae-834b-b2977f58be0e")
+	)
+	(wire
+		(pts
 			(xy 52.07 180.34) (xy 52.07 182.88)
 		)
 		(stroke
@@ -14286,7 +14298,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 153.67) (xy 200.66 157.48)
+			(xy 206.756 153.67) (xy 206.756 157.48)
 		)
 		(stroke
 			(width 0)
@@ -14314,16 +14326,6 @@
 		)
 		(uuid "e92bb972-9c3a-4fad-85f9-4f956e0f8dfd")
 	)
-	(bus
-		(pts
-			(xy 287.274 53.34) (xy 284.734 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb0c2960-0c11-4742-a5a0-a426e8822d71")
-	)
 	(wire
 		(pts
 			(xy 143.51 246.38) (xy 143.51 248.92)
@@ -14346,7 +14348,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 50.8) (xy 264.922 50.8)
+			(xy 261.62 50.8) (xy 262.89 50.8)
 		)
 		(stroke
 			(width 0)
@@ -14704,16 +14706,6 @@
 		)
 		(uuid "6c8fa29b-114e-4214-8a9b-97e38ea5bb38")
 	)
-	(label "I2C4.SCL"
-		(at 277.114 66.802 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "72ae5517-16fb-4bf0-bde6-b474141479f7")
-	)
 	(label "UART1.~{CTS}"
 		(at 329.184 133.35 0)
 		(effects
@@ -14824,8 +14816,8 @@
 		)
 		(uuid "86f8ffe3-ddcb-4423-8111-67b621175dca")
 	)
-	(label "I2C4.SDA"
-		(at 200.66 157.48 180)
+	(label "VO_LCDC_D4"
+		(at 206.756 157.48 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14844,7 +14836,7 @@
 		)
 		(uuid "8c9da6ac-aafc-41cc-93a0-23d5a103f255")
 	)
-	(label "I2C4.SCL"
+	(label "VO_LCDC_D5"
 		(at 189.23 157.48 180)
 		(effects
 			(font
@@ -14853,16 +14845,6 @@
 			(justify right bottom)
 		)
 		(uuid "959437c2-5260-4a13-aefa-263fdb4d6ebb")
-	)
-	(label "I2C4.SDA"
-		(at 277.114 64.262 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9b4e1ed3-7d73-46f4-a343-94d7b3c43ff7")
 	)
 	(label "LED1"
 		(at 201.93 96.52 180)
@@ -15044,7 +15026,7 @@
 		)
 		(uuid "f95daa34-32d3-437d-9e0e-0492c71002bc")
 	)
-	(hierarchical_label "UART4_TX"
+	(hierarchical_label "UART4_TX_M0"
 		(shape bidirectional)
 		(at 313.69 143.51 0)
 		(effects
@@ -15066,7 +15048,7 @@
 		)
 		(uuid "0496c8fe-21f2-4005-b7a5-953291b5e948")
 	)
-	(hierarchical_label "GPIO0_A2"
+	(hierarchical_label "PWM3_IR_M0"
 		(shape bidirectional)
 		(at 257.81 129.54 180)
 		(effects
@@ -15087,17 +15069,6 @@
 			(justify left)
 		)
 		(uuid "08cfd113-49f1-4d8c-94eb-49272ed12bdc")
-	)
-	(hierarchical_label "GPIO1_C0"
-		(shape bidirectional)
-		(at 286.512 64.262 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0bc645c3-dc38-457e-8121-050a1876562b")
 	)
 	(hierarchical_label "BT_HOST_WAKE"
 		(shape input)
@@ -15143,7 +15114,7 @@
 		)
 		(uuid "20a0d778-14fe-51b2-8cdc-50a8e3e44137")
 	)
-	(hierarchical_label "MIC1P"
+	(hierarchical_label "CODEC_MIC1P"
 		(shape input)
 		(at 290.83 201.93 180)
 		(effects
@@ -15154,7 +15125,7 @@
 		)
 		(uuid "27d465f0-3edb-4ed8-bce4-80603aac6d61")
 	)
-	(hierarchical_label "GPIO0_A1"
+	(hierarchical_label "UART0_TX_M0"
 		(shape bidirectional)
 		(at 257.81 127 180)
 		(effects
@@ -15165,7 +15136,7 @@
 		)
 		(uuid "281ceb49-fb34-4d62-b2b8-11cdc712fc9d")
 	)
-	(hierarchical_label "GPIO0_A0"
+	(hierarchical_label "UART0_RX_M0"
 		(shape bidirectional)
 		(at 257.81 124.46 180)
 		(effects
@@ -15176,7 +15147,7 @@
 		)
 		(uuid "29e6edfa-56d4-4108-ac61-8025beb72ca2")
 	)
-	(hierarchical_label "SPI1_MOSI"
+	(hierarchical_label "EMMC_D6"
 		(shape bidirectional)
 		(at 113.03 76.2 0)
 		(effects
@@ -15220,7 +15191,7 @@
 		)
 		(uuid "3dcda3ad-3cc8-4e17-ba8b-d9bcf039eb67")
 	)
-	(hierarchical_label "JTAG_TMS"
+	(hierarchical_label "JTAG_CPU_TMS_M1"
 		(shape bidirectional)
 		(at 313.69 148.59 0)
 		(effects
@@ -15231,9 +15202,9 @@
 		)
 		(uuid "3f3cc1f1-06e4-424e-8e17-bb6412cb885c")
 	)
-	(hierarchical_label "GPIO1_C4"
+	(hierarchical_label "VO_LCDC_CLK"
 		(shape bidirectional)
-		(at 261.62 68.58 0)
+		(at 263.144 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15242,7 +15213,7 @@
 		)
 		(uuid "495a7edf-fba9-4106-b9dd-161d36881ce8")
 	)
-	(hierarchical_label "ETH_RXN"
+	(hierarchical_label "ETH_PHY_RXN"
 		(shape input)
 		(at 290.83 241.3 180)
 		(effects
@@ -15253,7 +15224,7 @@
 		)
 		(uuid "4c159ee3-8aa6-460b-8431-05075004c3f9")
 	)
-	(hierarchical_label "GPIO0_A4"
+	(hierarchical_label "PMIC_PWR_CTRL_M0"
 		(shape bidirectional)
 		(at 257.81 134.62 180)
 		(effects
@@ -15275,7 +15246,7 @@
 		)
 		(uuid "5d856813-8b8d-48b9-b419-6dcacdd5e270")
 	)
-	(hierarchical_label "SPI1_MISO"
+	(hierarchical_label "EMMC_D7"
 		(shape bidirectional)
 		(at 113.03 78.74 0)
 		(effects
@@ -15297,9 +15268,9 @@
 		)
 		(uuid "64abb217-e87c-4aab-97f3-29c04df69094")
 	)
-	(hierarchical_label "GPIO1_D3"
+	(hierarchical_label "VO_LCDC_D3"
 		(shape bidirectional)
-		(at 271.272 55.88 0)
+		(at 263.144 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15308,9 +15279,9 @@
 		)
 		(uuid "676908f7-63c0-47f4-9bf5-863ccd0aac7a")
 	)
-	(hierarchical_label "I2C4.SDA"
+	(hierarchical_label "VO_LCDC_D7"
 		(shape bidirectional)
-		(at 261.62 66.04 0)
+		(at 263.144 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15352,7 +15323,7 @@
 		)
 		(uuid "77ce98cd-5c2d-55ee-b2b9-530db7f1250b")
 	)
-	(hierarchical_label "UART_TX"
+	(hierarchical_label "UART0_TX_M1"
 		(shape bidirectional)
 		(at 236.22 144.78 180)
 		(effects
@@ -15363,9 +15334,9 @@
 		)
 		(uuid "7880accf-06ef-40c2-88e5-e9b2a3fe6762")
 	)
-	(hierarchical_label "VSYNC"
+	(hierarchical_label "VO_LCDC_D2"
 		(shape bidirectional)
-		(at 265.176 53.34 0)
+		(at 263.144 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15374,9 +15345,9 @@
 		)
 		(uuid "7b60f1f3-3194-4dba-81e4-23fc5f252469")
 	)
-	(hierarchical_label "GPIO1_D0"
+	(hierarchical_label "VO_LCDC_D0"
 		(shape bidirectional)
-		(at 264.922 48.26 0)
+		(at 262.89 48.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15385,7 +15356,7 @@
 		)
 		(uuid "834ac651-56cf-4163-a94d-2f769d99e6c5")
 	)
-	(hierarchical_label "ETH_TXP"
+	(hierarchical_label "ETH_PHY_TXP"
 		(shape output)
 		(at 290.83 236.22 180)
 		(effects
@@ -15407,17 +15378,6 @@
 		)
 		(uuid "8d26283e-76b5-477f-8e0e-60e76ef1bef2")
 	)
-	(hierarchical_label "I2C4{I2C}"
-		(shape bidirectional)
-		(at 287.274 53.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8e341957-5f98-4cdc-8d5e-762638f459a3")
-	)
 	(hierarchical_label "USP-DN"
 		(shape bidirectional)
 		(at 363.22 241.3 0)
@@ -15429,7 +15389,7 @@
 		)
 		(uuid "8ed56a49-0b98-48fc-9fbf-e0ae4d076dab")
 	)
-	(hierarchical_label "GPIO3_C7"
+	(hierarchical_label "VI_CIF_D11"
 		(shape bidirectional)
 		(at 205.74 38.1 180)
 		(effects
@@ -15440,7 +15400,7 @@
 		)
 		(uuid "96e373e2-34d5-4a08-9da2-1f8cc1fa414a")
 	)
-	(hierarchical_label "ETH_TXN"
+	(hierarchical_label "ETH_PHY_TXN"
 		(shape output)
 		(at 290.83 233.68 180)
 		(effects
@@ -15451,7 +15411,7 @@
 		)
 		(uuid "aa9ce73c-a4d4-4f2a-8ded-87371690d586")
 	)
-	(hierarchical_label "GPIO3_C4"
+	(hierarchical_label "MIPI_CLK0_OUT"
 		(shape bidirectional)
 		(at 205.74 93.98 180)
 		(effects
@@ -15462,7 +15422,7 @@
 		)
 		(uuid "acb31557-38f3-42a7-a818-70052fdec6f9")
 	)
-	(hierarchical_label "GPIO0_A3"
+	(hierarchical_label "PMIC_PWR_CTRL_M1"
 		(shape bidirectional)
 		(at 257.81 132.08 180)
 		(effects
@@ -15473,9 +15433,9 @@
 		)
 		(uuid "ae75da80-0e6b-4f9b-9c48-dc76c2b569c5")
 	)
-	(hierarchical_label "GPIO1_C7"
+	(hierarchical_label "VO_LCDC_DEN"
 		(shape bidirectional)
-		(at 261.62 76.2 0)
+		(at 263.144 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15484,9 +15444,9 @@
 		)
 		(uuid "b040ff9a-3e65-4fe9-9437-2ff58b688447")
 	)
-	(hierarchical_label "I2C4.SCL"
+	(hierarchical_label "VO_LCDC_D6"
 		(shape bidirectional)
-		(at 261.62 63.5 0)
+		(at 263.144 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15495,7 +15455,18 @@
 		)
 		(uuid "b07feb52-f420-4dae-87ec-21b0feba84f9")
 	)
-	(hierarchical_label "GPIO3_D1"
+	(hierarchical_label "VO_LCDC_D5"
+		(shape bidirectional)
+		(at 263.144 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b3376592-f166-443c-9721-0bc9019151cf")
+	)
+	(hierarchical_label "VI_CIF_D13"
 		(shape bidirectional)
 		(at 205.74 43.18 180)
 		(effects
@@ -15506,7 +15477,7 @@
 		)
 		(uuid "c1779e8c-9292-4e0f-8dc1-ab12902be935")
 	)
-	(hierarchical_label "GPIO3_D0"
+	(hierarchical_label "VI_CIF_D12"
 		(shape bidirectional)
 		(at 205.74 40.64 180)
 		(effects
@@ -15517,7 +15488,7 @@
 		)
 		(uuid "c23d1bc5-9da6-4c2c-aff9-40d0582bd210")
 	)
-	(hierarchical_label "GPIO3_D3"
+	(hierarchical_label "VI_CIF_D15"
 		(shape bidirectional)
 		(at 205.74 48.26 180)
 		(effects
@@ -15539,7 +15510,7 @@
 		)
 		(uuid "c545456f-0900-4f4d-a763-d0d49eec7503")
 	)
-	(hierarchical_label "UART_RX"
+	(hierarchical_label "UART0_RX_M1"
 		(shape bidirectional)
 		(at 236.22 147.32 180)
 		(effects
@@ -15561,7 +15532,7 @@
 		)
 		(uuid "c91dfb68-6ea2-4788-88ef-303a51fccf46")
 	)
-	(hierarchical_label "SPI1_CS0"
+	(hierarchical_label "EMMC_D4"
 		(shape bidirectional)
 		(at 113.03 71.12 0)
 		(effects
@@ -15572,7 +15543,7 @@
 		)
 		(uuid "d46b6e20-a876-4a01-a916-cb14f6f9dfee")
 	)
-	(hierarchical_label "JTAG_TCK"
+	(hierarchical_label "JTAG_CPU_TCK_M1"
 		(shape bidirectional)
 		(at 313.69 146.05 0)
 		(effects
@@ -15605,7 +15576,7 @@
 		)
 		(uuid "da167c92-90a4-4cfc-b2b3-b998b6326ae3")
 	)
-	(hierarchical_label "ETH_RXP"
+	(hierarchical_label "ETH_PHY_RXP"
 		(shape input)
 		(at 290.83 238.76 180)
 		(effects
@@ -15616,9 +15587,9 @@
 		)
 		(uuid "dbf55e1e-7e90-4c5e-9dee-c1d8aaddec1a")
 	)
-	(hierarchical_label "HSYNC"
+	(hierarchical_label "VO_LCDC_D1"
 		(shape bidirectional)
-		(at 264.922 50.8 0)
+		(at 262.89 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15627,7 +15598,7 @@
 		)
 		(uuid "dc65fa1b-b63f-4184-bb6f-54bc828653c8")
 	)
-	(hierarchical_label "UART3_RX"
+	(hierarchical_label "UART3_RX_M0"
 		(shape bidirectional)
 		(at 313.69 130.81 0)
 		(effects
@@ -15638,7 +15609,7 @@
 		)
 		(uuid "ddbff562-b21a-4d7b-9a5c-e2df1cab47d8")
 	)
-	(hierarchical_label "GPIO3_D2"
+	(hierarchical_label "VI_CIF_D14"
 		(shape bidirectional)
 		(at 205.74 45.72 180)
 		(effects
@@ -15649,7 +15620,7 @@
 		)
 		(uuid "de864ceb-5a3f-4cfd-ac36-76592cf2d5dd")
 	)
-	(hierarchical_label "UART4_RX"
+	(hierarchical_label "UART4_RX_M0"
 		(shape bidirectional)
 		(at 313.69 140.97 0)
 		(effects
@@ -15660,18 +15631,7 @@
 		)
 		(uuid "e17475bf-cb26-4c1d-bd6a-1c77dc2505b7")
 	)
-	(hierarchical_label "GPIO1_C1"
-		(shape bidirectional)
-		(at 286.512 66.802 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e51e3b65-8de7-4bb8-bdf1-dfbec06064a8")
-	)
-	(hierarchical_label "SPI1_CLK"
+	(hierarchical_label "EMMC_D5"
 		(shape bidirectional)
 		(at 113.03 73.66 0)
 		(effects
@@ -15693,9 +15653,9 @@
 		)
 		(uuid "e8df67b6-0201-47d7-a1cb-4162e9aae25d")
 	)
-	(hierarchical_label "GPIO1_C6"
+	(hierarchical_label "VO_LCDC_HSYNC"
 		(shape bidirectional)
-		(at 261.62 73.66 0)
+		(at 263.144 73.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15715,7 +15675,18 @@
 		)
 		(uuid "ece65652-d190-5071-9a0c-75efd329234a")
 	)
-	(hierarchical_label "UART3_TX"
+	(hierarchical_label "VO_LCDC_D4"
+		(shape bidirectional)
+		(at 263.144 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f40bcc44-6966-4ead-9ffa-f1cbf2d01957")
+	)
+	(hierarchical_label "UART3_TX_M0"
 		(shape bidirectional)
 		(at 313.69 128.27 0)
 		(effects
@@ -15726,9 +15697,9 @@
 		)
 		(uuid "f4691e87-9238-4eb0-9b52-e2d0fe3211fa")
 	)
-	(hierarchical_label "GPIO1_C5"
+	(hierarchical_label "VO_LCDC_VSYNC"
 		(shape bidirectional)
-		(at 261.62 71.12 0)
+		(at 263.144 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15748,7 +15719,7 @@
 		)
 		(uuid "fdeda172-870b-5ec5-9aa9-682d180a71d1")
 	)
-	(hierarchical_label "MIC1N"
+	(hierarchical_label "CODEC_MIC1N"
 		(shape input)
 		(at 290.83 204.47 180)
 		(effects
@@ -20696,7 +20667,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 200.66 143.51 0)
+		(at 206.756 143.51 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20707,7 +20678,7 @@
 		(fields_autoplaced yes)
 		(uuid "9a92dc25-24bc-4bc4-9596-0a3c54dd7ac5")
 		(property "Reference" "#PWR024"
-			(at 200.66 147.32 0)
+			(at 206.756 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20718,7 +20689,7 @@
 			)
 		)
 		(property "Value" "+1V8"
-			(at 200.66 138.43 0)
+			(at 206.756 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20728,7 +20699,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 143.51 0)
+			(at 206.756 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20739,7 +20710,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 143.51 0)
+			(at 206.756 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20750,7 +20721,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 200.66 143.51 0)
+			(at 206.756 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21833,7 +21804,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 200.66 151.13 0)
+		(at 206.756 151.13 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -21844,7 +21815,7 @@
 		(dnp no)
 		(uuid "ab4c1fa1-6b5d-4b06-95ba-a9eb9d0a6ce1")
 		(property "Reference" "R6"
-			(at 198.12 149.8599 0)
+			(at 204.216 149.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21855,7 +21826,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 198.12 152.3999 0)
+			(at 204.216 152.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21866,7 +21837,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 200.66 151.13 0)
+			(at 206.756 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21877,7 +21848,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 151.13 0)
+			(at 206.756 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21888,7 +21859,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 200.66 151.13 0)
+			(at 206.756 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21899,7 +21870,7 @@
 			)
 		)
 		(property "MPN" "RC0402FR-074K7L"
-			(at 200.66 151.13 0)
+			(at 206.756 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21910,7 +21881,7 @@
 			)
 		)
 		(property "Author" ""
-			(at 200.66 151.13 0)
+			(at 206.756 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21921,7 +21892,7 @@
 			)
 		)
 		(property "License" ""
-			(at 200.66 151.13 0)
+			(at 206.756 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21932,7 +21903,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 200.66 151.13 0)
+			(at 206.756 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21943,7 +21914,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 200.66 151.13 0)
+			(at 206.756 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

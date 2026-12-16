@@ -1350,17 +1350,6 @@
 		)
 		(uuid "2af9dcda-bf6c-4f5d-9b72-a2759e147b90")
 	)
-	(text "AIC8800DC onboard WiFi/BT (exclusive).\nJ8 LCD: 12=HSYNC 10=VSYNC 8=GPIO1_C7(D0) 2=GPIO1_C6(D1);\n3/5/58/60/67/68=LCD_D8-D13 tap SDMMC2 (mutex w/ AIC populate); 69/70=NC.\nUART1 still on J8 63-66 (shared with AIC BT UART)."
-		(exclude_from_sim no)
-		(at 39.116 67.31 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "dc8aaf01-3d2c-41a7-aef8-5ce81e47ec7c")
-	)
 	(text "RV1106G3"
 		(exclude_from_sim no)
 		(at 191.516 43.942 0)
@@ -1605,6 +1594,16 @@
 			(type default)
 		)
 		(uuid "042265fb-bfb5-4168-81c4-9d4da82710b1")
+	)
+	(wire
+		(pts
+			(xy 388.112 101.854) (xy 402.112 101.854)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04c70842-19f9-4408-a282-908e6990e3cc")
 	)
 	(wire
 		(pts
@@ -1928,6 +1927,16 @@
 	)
 	(wire
 		(pts
+			(xy 388.112 96.774) (xy 402.112 96.774)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "375a17d6-827f-44b9-9aa0-8eb8da2a3ae4")
+	)
+	(wire
+		(pts
 			(xy 213.36 238.76) (xy 227.33 238.76)
 		)
 		(stroke
@@ -1995,6 +2004,16 @@
 			(type default)
 		)
 		(uuid "419cfc26-c898-45f4-b36f-f4aac715a401")
+	)
+	(wire
+		(pts
+			(xy 388.112 89.154) (xy 402.112 89.154)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42f5cd57-df5e-4785-be36-71dde980d1ec")
 	)
 	(wire
 		(pts
@@ -2398,6 +2417,16 @@
 	)
 	(wire
 		(pts
+			(xy 324.612 142.494) (xy 311.15 142.494)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b303bd1-c794-4628-a5df-3fc457df393b")
+	)
+	(wire
+		(pts
 			(xy 324.612 114.554) (xy 311.15 114.554)
 		)
 		(stroke
@@ -2698,6 +2727,16 @@
 	)
 	(wire
 		(pts
+			(xy 388.112 94.234) (xy 402.112 94.234)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9c9b8b9-f2a6-4c8f-84ea-1d14600ed564")
+	)
+	(wire
+		(pts
 			(xy 213.36 246.38) (xy 227.33 246.38)
 		)
 		(stroke
@@ -2928,6 +2967,16 @@
 	)
 	(wire
 		(pts
+			(xy 388.112 99.314) (xy 402.112 99.314)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3d97fdd-da23-4b3a-95ee-954a95cf6a33")
+	)
+	(wire
+		(pts
 			(xy 170.18 114.3) (xy 158.242 114.3)
 		)
 		(stroke
@@ -3108,6 +3157,16 @@
 	)
 	(wire
 		(pts
+			(xy 213.36 160.02) (xy 227.33 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e93697f2-8cb8-416d-ba75-bbea4e0671eb")
+	)
+	(wire
+		(pts
 			(xy 213.36 256.54) (xy 227.33 256.54)
 		)
 		(stroke
@@ -3115,6 +3174,16 @@
 			(type default)
 		)
 		(uuid "eb699635-5195-46b2-b130-cd99cf501fa4")
+	)
+	(wire
+		(pts
+			(xy 213.36 157.48) (xy 227.33 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec2a7063-fde4-448f-9855-8fbd91e49728")
 	)
 	(wire
 		(pts
@@ -3155,6 +3224,16 @@
 			(type default)
 		)
 		(uuid "f122cf56-04d6-4089-8c01-f99ee03e5337")
+	)
+	(wire
+		(pts
+			(xy 388.112 91.694) (xy 402.112 91.694)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3607324-cba9-40f2-ae49-72bdb47f8490")
 	)
 	(wire
 		(pts
@@ -3226,7 +3305,37 @@
 		)
 		(uuid "fcb947cb-6b2e-5d8d-b6a0-b0f4af476565")
 	)
-	(label "ETH_RXP"
+	(wire
+		(pts
+			(xy 324.612 145.034) (xy 311.15 145.034)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffe317fb-a991-4077-b094-c4e9f71c171c")
+	)
+	(label "SDMMC2.CMD"
+		(at 402.112 96.774 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "02477577-e79d-4718-b15e-a829390793ea")
+	)
+	(label "X_VO_LCDC_D6"
+		(at 311.15 142.494 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "052ba106-711b-4e33-9f76-a84d001d0efd")
+	)
+	(label "ETH_PHY_RXP"
 		(at 311.15 205.994 0)
 		(effects
 			(font
@@ -3236,7 +3345,7 @@
 		)
 		(uuid "0b2d6e63-ffe9-4640-ac44-9eac6ddbc2c2")
 	)
-	(label "X_GPIO0_A0"
+	(label "X_UART0_RX_M0"
 		(at 311.15 101.854 0)
 		(effects
 			(font
@@ -3246,7 +3355,7 @@
 		)
 		(uuid "0c61e0e0-ee09-42ec-81a9-51a13bf0e7eb")
 	)
-	(label "X_SPI1_MOSI"
+	(label "X_EMMC_D6"
 		(at 311.15 91.694 0)
 		(effects
 			(font
@@ -3276,7 +3385,7 @@
 		)
 		(uuid "10e6b7cc-02e9-434a-a928-8abe73154697")
 	)
-	(label "X_JTAG_TCK"
+	(label "X_JTAG_CPU_TCK_M1"
 		(at 227.33 190.5 180)
 		(effects
 			(font
@@ -3286,7 +3395,7 @@
 		)
 		(uuid "1236f829-df28-4f65-bd62-1a1fb7f5e03b")
 	)
-	(label "X_GPIO3_D3"
+	(label "X_VI_CIF_D15"
 		(at 227.33 223.52 180)
 		(effects
 			(font
@@ -3296,7 +3405,7 @@
 		)
 		(uuid "129f1a7e-047c-4522-b189-021964b92379")
 	)
-	(label "X_UART4_RX"
+	(label "X_UART4_RX_M0"
 		(at 311.15 84.074 0)
 		(effects
 			(font
@@ -3306,7 +3415,17 @@
 		)
 		(uuid "18d49edd-6095-43e8-b7e2-e515e964df46")
 	)
-	(label "X_UART_TX"
+	(label "SDMMC2.D0"
+		(at 402.112 91.694 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "1af84772-21c4-4c9f-95f4-ebb2e2d3154d")
+	)
+	(label "X_UART0_TX_M1"
 		(at 159.258 76.2 0)
 		(effects
 			(font
@@ -3316,7 +3435,7 @@
 		)
 		(uuid "1b73c973-2c22-44c6-986c-84cdcdf74b97")
 	)
-	(label "X_GPIO1_C5"
+	(label "X_VO_LCDC_VSYNC"
 		(at 227.33 231.14 180)
 		(effects
 			(font
@@ -3336,7 +3455,7 @@
 		)
 		(uuid "1ebeed9a-534d-4d8b-be96-f6b4aae3f69d")
 	)
-	(label "X_I2C4.SCL"
+	(label "X_VO_LCDC_D5"
 		(at 311.15 71.374 0)
 		(effects
 			(font
@@ -3346,7 +3465,7 @@
 		)
 		(uuid "1ee6c53d-475c-424f-ae2a-bcaf9f7075c5")
 	)
-	(label "X_JTAG_TMS"
+	(label "X_JTAG_CPU_TMS_M1"
 		(at 311.15 99.314 0)
 		(effects
 			(font
@@ -3366,7 +3485,17 @@
 		)
 		(uuid "21d92c6c-e830-4bc5-a99b-a2d7195ed736")
 	)
-	(label "ETH_TXN"
+	(label "SDMMC2.D2"
+		(at 402.112 101.854 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "22c5b0a7-30e3-43e6-8e61-55dbd096a7a8")
+	)
+	(label "ETH_PHY_TXN"
 		(at 227.33 256.54 180)
 		(effects
 			(font
@@ -3386,7 +3515,7 @@
 		)
 		(uuid "27f177f1-5ba6-4bda-bb36-986976e68ea4")
 	)
-	(label "X_GPIO1_C7"
+	(label "X_VO_LCDC_D0"
 		(at 402.052 84.074 180)
 		(effects
 			(font
@@ -3406,7 +3535,7 @@
 		)
 		(uuid "28a24bb9-d8e3-4662-a010-b34649ac3c63")
 	)
-	(label "X_GPIO0_A2"
+	(label "X_PWM3_IR_M0"
 		(at 227.33 200.66 180)
 		(effects
 			(font
@@ -3416,7 +3545,7 @@
 		)
 		(uuid "291a88b4-c5a4-47a4-9103-49a054865773")
 	)
-	(label "X_MIC1P"
+	(label "X_CODEC_MIC1P"
 		(at 311.15 152.654 0)
 		(effects
 			(font
@@ -3426,7 +3555,7 @@
 		)
 		(uuid "2a53c8b6-4071-4fcd-9fbd-944aee86f9a5")
 	)
-	(label "X_GPIO1_D0"
+	(label "X_VO_LCDC_D0"
 		(at 227.33 228.6 180)
 		(effects
 			(font
@@ -3436,7 +3565,7 @@
 		)
 		(uuid "2c57aab6-c887-4e25-8df0-632219ec92e7")
 	)
-	(label "X_GPIO1_C0"
+	(label "X_VO_LCDC_D7"
 		(at 227.33 238.76 180)
 		(effects
 			(font
@@ -3456,7 +3585,7 @@
 		)
 		(uuid "2f89bbab-b63b-45d6-a760-0283d7446b83")
 	)
-	(label "X_UART4_TX"
+	(label "X_UART4_TX_M0"
 		(at 311.15 81.534 0)
 		(effects
 			(font
@@ -3466,7 +3595,7 @@
 		)
 		(uuid "3416d180-0570-49c3-b097-5705406cf241")
 	)
-	(label "X_GPIO0_A3"
+	(label "X_PMIC_PWR_CTRL_M1"
 		(at 227.33 203.2 180)
 		(effects
 			(font
@@ -3486,7 +3615,7 @@
 		)
 		(uuid "3637b9ab-928d-45af-9105-69d0467b2117")
 	)
-	(label "X_UART3_RX"
+	(label "X_UART3_RX_M0"
 		(at 227.33 172.72 180)
 		(effects
 			(font
@@ -3496,7 +3625,7 @@
 		)
 		(uuid "3637ebe0-3d7f-4451-87ba-013efa9996bb")
 	)
-	(label "X_GPIO0_A4"
+	(label "X_PMIC_PWR_CTRL_M0"
 		(at 227.33 205.74 180)
 		(effects
 			(font
@@ -3506,7 +3635,7 @@
 		)
 		(uuid "36697d0a-d01e-4c78-8032-6f3ba1d7733d")
 	)
-	(label "X_I2C4.SDA"
+	(label "X_VO_LCDC_D4"
 		(at 311.15 73.914 0)
 		(effects
 			(font
@@ -3526,7 +3655,7 @@
 		)
 		(uuid "372ef7cb-ab33-4646-b2d5-ce2abaa26e93")
 	)
-	(label "X_SPI1_CS0"
+	(label "X_EMMC_D4"
 		(at 311.15 89.154 0)
 		(effects
 			(font
@@ -3546,7 +3675,7 @@
 		)
 		(uuid "3b72842a-e3b0-4735-b262-4b63afaa9fcd")
 	)
-	(label "X_JTAG_TMS"
+	(label "X_JTAG_CPU_TMS_M1"
 		(at 227.33 193.04 180)
 		(effects
 			(font
@@ -3566,7 +3695,17 @@
 		)
 		(uuid "3ead65f5-8bce-4d48-a4d9-97446377d26a")
 	)
-	(label "X_MIC1N"
+	(label "SDMMC2.D3"
+		(at 402.112 99.314 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "4436912a-5336-4b43-8e81-6edc6ebf3c87")
+	)
+	(label "X_CODEC_MIC1N"
 		(at 227.33 248.92 180)
 		(effects
 			(font
@@ -3576,7 +3715,7 @@
 		)
 		(uuid "460372fd-48ab-4fbf-a908-281825680e05")
 	)
-	(label "X_GPIO3_C7"
+	(label "X_VI_CIF_D11"
 		(at 227.33 213.36 180)
 		(effects
 			(font
@@ -3586,7 +3725,7 @@
 		)
 		(uuid "48207033-0771-4894-b0d1-269416e45b22")
 	)
-	(label "ETH_TXP"
+	(label "ETH_PHY_TXP"
 		(at 227.33 259.08 180)
 		(effects
 			(font
@@ -3596,7 +3735,7 @@
 		)
 		(uuid "48d33f8c-e09f-406b-b2d8-c180d9fe7a6c")
 	)
-	(label "X_GPIO1_C7"
+	(label "X_VO_LCDC_DEN"
 		(at 227.33 137.16 180)
 		(effects
 			(font
@@ -3606,7 +3745,7 @@
 		)
 		(uuid "495ccb90-8481-4f19-a001-3d0294d7f126")
 	)
-	(label "X_UART4_TX"
+	(label "X_UART4_TX_M0"
 		(at 227.33 175.26 180)
 		(effects
 			(font
@@ -3616,7 +3755,7 @@
 		)
 		(uuid "49cac857-d114-4fd3-a42b-ed0effaa4325")
 	)
-	(label "X_GPIO3_D0"
+	(label "X_VI_CIF_D12"
 		(at 311.15 122.174 0)
 		(effects
 			(font
@@ -3625,6 +3764,16 @@
 			(justify left bottom)
 		)
 		(uuid "4a31ea16-2d7b-437a-b88c-ce299a777039")
+	)
+	(label "X_VO_LCDC_D4"
+		(at 227.33 157.48 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "4b491618-6c0b-40d4-b16f-0d0a1c501612")
 	)
 	(label "UART1.RXD"
 		(at 311.15 185.674 0)
@@ -3636,7 +3785,7 @@
 		)
 		(uuid "4eb15d07-a0ab-4134-b5f8-6e3f7fd1b7d9")
 	)
-	(label "ETH_TXN"
+	(label "ETH_PHY_TXN"
 		(at 311.15 208.534 0)
 		(effects
 			(font
@@ -3646,7 +3795,7 @@
 		)
 		(uuid "4fc0654f-4e7b-40b2-9d9f-03af419b0388")
 	)
-	(label "X_UART3_RX"
+	(label "X_UART3_RX_M0"
 		(at 311.15 78.994 0)
 		(effects
 			(font
@@ -3665,6 +3814,16 @@
 			(justify right bottom)
 		)
 		(uuid "54207de2-68ea-4889-867a-feffab9316db")
+	)
+	(label "X_VO_LCDC_D5"
+		(at 227.33 160.02 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "59d4a403-79b1-4b6c-91c8-d6fc7a945f0e")
 	)
 	(label "UART1.~{RTS}"
 		(at 137.922 102.87 0)
@@ -3696,7 +3855,7 @@
 		)
 		(uuid "60236d18-5e0c-409d-8b9b-d72c69815275")
 	)
-	(label "X_GPIO1_C4"
+	(label "X_VO_LCDC_CLK"
 		(at 227.33 233.68 180)
 		(effects
 			(font
@@ -3726,6 +3885,16 @@
 		)
 		(uuid "6c49fad7-cdda-4058-9238-caa055f116dc")
 	)
+	(label "SDMMC2.CLK"
+		(at 402.112 94.234 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "6eeb21e9-5f33-40ef-9bab-20e8144cbd33")
+	)
 	(label "UART1.~{RTS}"
 		(at 311.15 188.214 0)
 		(effects
@@ -3736,7 +3905,7 @@
 		)
 		(uuid "7735cc8a-10f0-4029-9a21-2b9f03f432b8")
 	)
-	(label "X_GPIO3_D3"
+	(label "X_VI_CIF_D15"
 		(at 311.15 129.794 0)
 		(effects
 			(font
@@ -3756,7 +3925,7 @@
 		)
 		(uuid "7d4bdb66-e974-47ba-bd35-030ef7eee6bc")
 	)
-	(label "X_HSYNC"
+	(label "X_VO_LCDC_D1"
 		(at 227.33 110.49 180)
 		(effects
 			(font
@@ -3766,7 +3935,7 @@
 		)
 		(uuid "7da06ffc-69b1-4d85-93d0-f65ebaaf6835")
 	)
-	(label "X_UART4_RX"
+	(label "X_UART4_RX_M0"
 		(at 227.33 177.8 180)
 		(effects
 			(font
@@ -3776,7 +3945,7 @@
 		)
 		(uuid "7dded77d-d263-4552-befd-628af2adf2d8")
 	)
-	(label "X_GPIO1_D3"
+	(label "X_VO_LCDC_CLK"
 		(at 311.15 132.334 0)
 		(effects
 			(font
@@ -3786,7 +3955,7 @@
 		)
 		(uuid "7fa39e22-b514-4bdf-9434-850518076ed7")
 	)
-	(label "X_I2C4.SDA"
+	(label "X_VO_LCDC_D7"
 		(at 227.33 167.64 180)
 		(effects
 			(font
@@ -3806,7 +3975,7 @@
 		)
 		(uuid "813c077d-0048-487b-b5e6-c6f79ad93b5a")
 	)
-	(label "X_SPI1_CLK"
+	(label "X_EMMC_D5"
 		(at 311.15 86.614 0)
 		(effects
 			(font
@@ -3826,7 +3995,7 @@
 		)
 		(uuid "854ff822-0f8c-4bc3-83d4-cdced55c65d6")
 	)
-	(label "X_GPIO0_A4"
+	(label "X_PMIC_PWR_CTRL_M0"
 		(at 311.15 112.014 0)
 		(effects
 			(font
@@ -3836,7 +4005,7 @@
 		)
 		(uuid "860a775c-0797-4b32-926e-5be892d02cf3")
 	)
-	(label "X_SPI1_MOSI"
+	(label "X_EMMC_D6"
 		(at 227.33 185.42 180)
 		(effects
 			(font
@@ -3856,7 +4025,7 @@
 		)
 		(uuid "8afe519d-6107-48f6-ab5e-d32423e6a349")
 	)
-	(label "X_UART_RX"
+	(label "X_UART0_RX_M1"
 		(at 159.258 78.74 0)
 		(effects
 			(font
@@ -3866,7 +4035,7 @@
 		)
 		(uuid "8d5b78d0-a7d6-4d9e-b9d5-fa3f78015806")
 	)
-	(label "X_SPI1_CS0"
+	(label "X_EMMC_D4"
 		(at 227.33 182.88 180)
 		(effects
 			(font
@@ -3876,7 +4045,7 @@
 		)
 		(uuid "8de02e43-9b03-4a2e-b1c4-464a7c3fd82a")
 	)
-	(label "X_GPIO3_C4"
+	(label "X_MIPI_CLK0_OUT"
 		(at 227.33 210.82 180)
 		(effects
 			(font
@@ -3896,7 +4065,7 @@
 		)
 		(uuid "90255c4b-edc5-495e-80d3-51ed6815b0c6")
 	)
-	(label "X_UART3_TX"
+	(label "X_UART3_TX_M0"
 		(at 311.15 76.454 0)
 		(effects
 			(font
@@ -3906,7 +4075,7 @@
 		)
 		(uuid "917f4e02-2f34-4810-ae3a-cdce88a7ace6")
 	)
-	(label "X_VSYNC"
+	(label "X_VO_LCDC_VSYNC"
 		(at 402.052 81.534 180)
 		(effects
 			(font
@@ -3916,7 +4085,7 @@
 		)
 		(uuid "92887778-fbc7-49a9-ac51-ade7f3bb3dbc")
 	)
-	(label "X_GPIO3_D2"
+	(label "X_VI_CIF_D14"
 		(at 311.15 127.254 0)
 		(effects
 			(font
@@ -3926,7 +4095,7 @@
 		)
 		(uuid "969de6c0-dd54-4f47-b1a8-899b4f59c7dc")
 	)
-	(label "X_GPIO3_D0"
+	(label "X_VI_CIF_D12"
 		(at 227.33 215.9 180)
 		(effects
 			(font
@@ -3946,7 +4115,7 @@
 		)
 		(uuid "9a0a0b1c-2794-449d-897e-9705cce03eab")
 	)
-	(label "X_UART_TX"
+	(label "X_UART0_TX_M1"
 		(at 311.15 167.894 0)
 		(effects
 			(font
@@ -3956,7 +4125,7 @@
 		)
 		(uuid "9e85cf88-4de4-4cfe-8c5d-f5b22924e464")
 	)
-	(label "X_GPIO0_A1"
+	(label "X_UART0_TX_M0"
 		(at 311.15 104.394 0)
 		(effects
 			(font
@@ -3966,7 +4135,7 @@
 		)
 		(uuid "a1e8d419-1864-4277-8add-c43a4f92fb22")
 	)
-	(label "X_GPIO0_A2"
+	(label "X_PWM3_IR_M0"
 		(at 311.15 106.934 0)
 		(effects
 			(font
@@ -3976,7 +4145,7 @@
 		)
 		(uuid "a6ad632a-2f7a-45ce-bbda-0bd81e26445e")
 	)
-	(label "X_GPIO1_C1"
+	(label "X_VO_LCDC_D6"
 		(at 227.33 236.22 180)
 		(effects
 			(font
@@ -3986,7 +4155,7 @@
 		)
 		(uuid "a8482b14-5256-4a53-a11f-a5d42b408349")
 	)
-	(label "X_SPI1_MISO"
+	(label "X_EMMC_D7"
 		(at 227.33 187.96 180)
 		(effects
 			(font
@@ -3996,7 +4165,7 @@
 		)
 		(uuid "a84feae7-451c-49d1-977d-52c467ce686c")
 	)
-	(label "X_MIC1P"
+	(label "X_CODEC_MIC1P"
 		(at 227.33 246.38 180)
 		(effects
 			(font
@@ -4026,7 +4195,7 @@
 		)
 		(uuid "ae3a89bb-6c19-4907-a114-07a46289d803")
 	)
-	(label "X_MIC1N"
+	(label "X_CODEC_MIC1N"
 		(at 311.15 155.194 0)
 		(effects
 			(font
@@ -4036,7 +4205,7 @@
 		)
 		(uuid "ae585fb7-8419-4217-9ac2-838004128538")
 	)
-	(label "X_UART3_TX"
+	(label "X_UART3_TX_M0"
 		(at 227.33 170.18 180)
 		(effects
 			(font
@@ -4056,7 +4225,7 @@
 		)
 		(uuid "af875dbb-4e3b-4260-9edb-7f4b67019aee")
 	)
-	(label "X_GPIO1_C4"
+	(label "X_VO_LCDC_D3"
 		(at 311.15 139.954 0)
 		(effects
 			(font
@@ -4066,7 +4235,7 @@
 		)
 		(uuid "af8aa9de-e32d-4b19-ae6a-5c9f97d4dde1")
 	)
-	(label "ETH_RXP"
+	(label "ETH_PHY_RXP"
 		(at 227.33 254 180)
 		(effects
 			(font
@@ -4076,7 +4245,7 @@
 		)
 		(uuid "b15651db-2054-4589-a0d1-6b614f9cfdaa")
 	)
-	(label "X_GPIO0_A1"
+	(label "X_UART0_TX_M0"
 		(at 227.33 198.12 180)
 		(effects
 			(font
@@ -4086,7 +4255,7 @@
 		)
 		(uuid "b23df3f0-164f-4746-9b9d-2536f7cf935d")
 	)
-	(label "X_GPIO3_D1"
+	(label "X_VI_CIF_D13"
 		(at 311.15 124.714 0)
 		(effects
 			(font
@@ -4096,7 +4265,17 @@
 		)
 		(uuid "b5453837-0c1d-4f82-a857-419e4bd76825")
 	)
-	(label "X_GPIO1_C6"
+	(label "SDMMC2.D1"
+		(at 402.112 89.154 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "b8a21600-cf1e-4809-b137-8ea606860944")
+	)
+	(label "X_VO_LCDC_HSYNC"
 		(at 227.33 115.57 180)
 		(effects
 			(font
@@ -4106,7 +4285,7 @@
 		)
 		(uuid "bf0d5504-bb13-42f7-897f-d1d4c201b5d1")
 	)
-	(label "X_GPIO3_D1"
+	(label "X_VI_CIF_D13"
 		(at 227.33 218.44 180)
 		(effects
 			(font
@@ -4116,7 +4295,7 @@
 		)
 		(uuid "bfc429eb-df26-44f0-ac61-c01183532f51")
 	)
-	(label "X_GPIO0_A0"
+	(label "X_UART0_RX_M0"
 		(at 227.33 195.58 180)
 		(effects
 			(font
@@ -4126,7 +4305,7 @@
 		)
 		(uuid "c10b7c4f-ae61-4075-a5a5-606b7451eb41")
 	)
-	(label "X_I2C4.SCL"
+	(label "X_VO_LCDC_D6"
 		(at 227.33 165.1 180)
 		(effects
 			(font
@@ -4146,7 +4325,7 @@
 		)
 		(uuid "c2486c29-f16f-4f7f-bab5-0a545286b211")
 	)
-	(label "ETH_TXP"
+	(label "ETH_PHY_TXP"
 		(at 311.15 211.074 0)
 		(effects
 			(font
@@ -4156,7 +4335,7 @@
 		)
 		(uuid "c59cc8da-fc9f-43ec-862a-3379c714ba9b")
 	)
-	(label "X_GPIO3_D2"
+	(label "X_VI_CIF_D14"
 		(at 227.33 220.98 180)
 		(effects
 			(font
@@ -4166,7 +4345,7 @@
 		)
 		(uuid "c65f3d67-d9d2-4137-983b-9d2d9d433bf4")
 	)
-	(label "X_HSYNC"
+	(label "X_VO_LCDC_HSYNC"
 		(at 402.052 78.994 180)
 		(effects
 			(font
@@ -4176,7 +4355,7 @@
 		)
 		(uuid "ca25e3fa-73b0-4fc0-9a34-2afffda17070")
 	)
-	(label "X_SPI1_CLK"
+	(label "X_EMMC_D5"
 		(at 227.33 180.34 180)
 		(effects
 			(font
@@ -4186,7 +4365,7 @@
 		)
 		(uuid "ca34e6e6-d505-494d-a93f-870d61b2f60d")
 	)
-	(label "X_GPIO3_C7"
+	(label "X_VI_CIF_D11"
 		(at 311.15 119.634 0)
 		(effects
 			(font
@@ -4196,7 +4375,7 @@
 		)
 		(uuid "cbcf067a-2e7b-453b-bd34-0a996f3b8e6c")
 	)
-	(label "X_GPIO1_C6"
+	(label "X_VO_LCDC_D1"
 		(at 402.052 86.614 180)
 		(effects
 			(font
@@ -4206,7 +4385,7 @@
 		)
 		(uuid "cf98667c-07c3-4e8c-83ec-7f31fa52659c")
 	)
-	(label "ETH_RXN"
+	(label "ETH_PHY_RXN"
 		(at 311.15 203.454 0)
 		(effects
 			(font
@@ -4216,7 +4395,17 @@
 		)
 		(uuid "cff3399d-87a1-4e4a-9fda-f5a6e870a30b")
 	)
-	(label "X_UART_RX"
+	(label "X_VO_LCDC_D7"
+		(at 311.15 145.034 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "d246c0f8-2dbe-4b15-bf07-c49e78b18722")
+	)
+	(label "X_UART0_RX_M1"
 		(at 311.15 170.434 0)
 		(effects
 			(font
@@ -4226,7 +4415,7 @@
 		)
 		(uuid "d3852061-3ab1-49fe-8756-5b8bad10b0fa")
 	)
-	(label "X_JTAG_TCK"
+	(label "X_JTAG_CPU_TCK_M1"
 		(at 311.15 96.774 0)
 		(effects
 			(font
@@ -4256,7 +4445,7 @@
 		)
 		(uuid "d5f9975e-c999-4a5a-bcd5-e4b85879b0d0")
 	)
-	(label "X_GPIO1_D3"
+	(label "X_VO_LCDC_D3"
 		(at 227.33 226.06 180)
 		(effects
 			(font
@@ -4266,7 +4455,7 @@
 		)
 		(uuid "d89de8ba-366b-4812-aebf-f3d01ca4f521")
 	)
-	(label "X_GPIO1_C5"
+	(label "X_VO_LCDC_D2"
 		(at 311.15 137.414 0)
 		(effects
 			(font
@@ -4276,7 +4465,7 @@
 		)
 		(uuid "db979560-c01c-4d21-9825-686b0ab5431c")
 	)
-	(label "ETH_RXN"
+	(label "ETH_PHY_RXN"
 		(at 227.33 251.46 180)
 		(effects
 			(font
@@ -4286,7 +4475,7 @@
 		)
 		(uuid "dc130f80-69e9-457d-8c36-c52f294db184")
 	)
-	(label "X_GPIO1_D0"
+	(label "X_VO_LCDC_DEN"
 		(at 311.15 134.874 0)
 		(effects
 			(font
@@ -4316,7 +4505,7 @@
 		)
 		(uuid "e0b704ab-9d91-46ea-bd37-521511e667e4")
 	)
-	(label "X_GPIO3_C4"
+	(label "X_MIPI_CLK0_OUT"
 		(at 311.15 117.094 0)
 		(effects
 			(font
@@ -4336,7 +4525,7 @@
 		)
 		(uuid "e5f322c1-9cff-45b7-9203-161432e04678")
 	)
-	(label "X_SPI1_MISO"
+	(label "X_EMMC_D7"
 		(at 311.15 94.234 0)
 		(effects
 			(font
@@ -4366,7 +4555,7 @@
 		)
 		(uuid "f7fec805-899d-47f2-ab30-3ce867f85bf0")
 	)
-	(label "X_GPIO0_A3"
+	(label "X_PMIC_PWR_CTRL_M1"
 		(at 311.15 109.474 0)
 		(effects
 			(font
@@ -4376,7 +4565,7 @@
 		)
 		(uuid "fd62d7b7-dcad-4f05-88e6-2ad59062adbf")
 	)
-	(label "X_VSYNC"
+	(label "X_VO_LCDC_D2"
 		(at 227.33 113.03 180)
 		(effects
 			(font
@@ -5723,17 +5912,7 @@
 				(justify left)
 			)
 		)
-		(pin "I2C4{I2C}" bidirectional
-			(at 213.36 105.41 0)
-			(uuid "869093af-ce8b-421f-b036-45b69cdd3c69")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "VSYNC" bidirectional
+		(pin "VO_LCDC_D2" bidirectional
 			(at 213.36 113.03 0)
 			(uuid "2797223b-b357-447d-91a2-532e3bc641fc")
 			(effects
@@ -5743,7 +5922,7 @@
 				(justify right)
 			)
 		)
-		(pin "HSYNC" bidirectional
+		(pin "VO_LCDC_D1" bidirectional
 			(at 213.36 110.49 0)
 			(uuid "7ee2b1d8-d7b9-4118-b7de-8b79a0667acb")
 			(effects
@@ -5753,7 +5932,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO1_C6" bidirectional
+		(pin "VO_LCDC_HSYNC" bidirectional
 			(at 213.36 115.57 0)
 			(uuid "db498c45-b8e7-4410-b7f5-e5dc356ab153")
 			(effects
@@ -5803,7 +5982,7 @@
 				(justify right)
 			)
 		)
-		(pin "UART_RX" bidirectional
+		(pin "UART0_RX_M1" bidirectional
 			(at 170.18 78.74 180)
 			(uuid "af3c44d1-b7cd-4718-8b52-ad91dc94bb4a")
 			(effects
@@ -5813,7 +5992,7 @@
 				(justify left)
 			)
 		)
-		(pin "UART_TX" bidirectional
+		(pin "UART0_TX_M1" bidirectional
 			(at 170.18 76.2 180)
 			(uuid "4ef14705-c023-4f70-9041-e8a87f738747")
 			(effects
@@ -5833,7 +6012,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO1_C7" bidirectional
+		(pin "VO_LCDC_DEN" bidirectional
 			(at 213.36 137.16 0)
 			(uuid "388cd9c3-ec41-43fe-9854-7ef8a671d952")
 			(effects
@@ -5973,7 +6152,27 @@
 				(justify right)
 			)
 		)
-		(pin "I2C4.SCL" bidirectional
+		(pin "VO_LCDC_D4" bidirectional
+			(at 213.36 157.48 0)
+			(uuid "9d8a1ecc-72f7-4f3a-9f4d-622872a84120")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VO_LCDC_D5" bidirectional
+			(at 213.36 160.02 0)
+			(uuid "ca3edcef-2fae-4a1e-9a75-69f1f0536311")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VO_LCDC_D6" bidirectional
 			(at 213.36 165.1 0)
 			(uuid "6909578a-d76b-44bd-984d-d8bb8693a3d2")
 			(effects
@@ -5983,7 +6182,7 @@
 				(justify right)
 			)
 		)
-		(pin "I2C4.SDA" bidirectional
+		(pin "VO_LCDC_D7" bidirectional
 			(at 213.36 167.64 0)
 			(uuid "73f1349e-41e4-43a8-b5f6-ef991c2fede9")
 			(effects
@@ -5993,7 +6192,7 @@
 				(justify right)
 			)
 		)
-		(pin "UART3_TX" bidirectional
+		(pin "UART3_TX_M0" bidirectional
 			(at 213.36 170.18 0)
 			(uuid "d23e16c8-35cb-4b93-a5d7-f2cb28903324")
 			(effects
@@ -6003,7 +6202,7 @@
 				(justify right)
 			)
 		)
-		(pin "UART3_RX" bidirectional
+		(pin "UART3_RX_M0" bidirectional
 			(at 213.36 172.72 0)
 			(uuid "a595509a-cdea-4861-94fe-8d9e728eca4a")
 			(effects
@@ -6013,7 +6212,7 @@
 				(justify right)
 			)
 		)
-		(pin "UART4_TX" bidirectional
+		(pin "UART4_TX_M0" bidirectional
 			(at 213.36 175.26 0)
 			(uuid "43a171dc-892e-49db-beb3-da0155d5be7c")
 			(effects
@@ -6023,7 +6222,7 @@
 				(justify right)
 			)
 		)
-		(pin "UART4_RX" bidirectional
+		(pin "UART4_RX_M0" bidirectional
 			(at 213.36 177.8 0)
 			(uuid "d8871ba0-4bdb-4429-b163-1d0b17363fd3")
 			(effects
@@ -6033,7 +6232,7 @@
 				(justify right)
 			)
 		)
-		(pin "SPI1_CLK" bidirectional
+		(pin "EMMC_D5" bidirectional
 			(at 213.36 180.34 0)
 			(uuid "1ea849bc-6259-4068-a9ef-8a4ac0742d37")
 			(effects
@@ -6043,7 +6242,7 @@
 				(justify right)
 			)
 		)
-		(pin "SPI1_CS0" bidirectional
+		(pin "EMMC_D4" bidirectional
 			(at 213.36 182.88 0)
 			(uuid "2737b1bd-28b3-42e5-ad6c-c7854382538a")
 			(effects
@@ -6053,7 +6252,7 @@
 				(justify right)
 			)
 		)
-		(pin "SPI1_MOSI" bidirectional
+		(pin "EMMC_D6" bidirectional
 			(at 213.36 185.42 0)
 			(uuid "898cd3f5-eaef-4c83-be62-ab5027797c6a")
 			(effects
@@ -6063,7 +6262,7 @@
 				(justify right)
 			)
 		)
-		(pin "SPI1_MISO" bidirectional
+		(pin "EMMC_D7" bidirectional
 			(at 213.36 187.96 0)
 			(uuid "4ab532a2-3d0a-4f7c-b5f7-32914aa43bf2")
 			(effects
@@ -6073,7 +6272,7 @@
 				(justify right)
 			)
 		)
-		(pin "JTAG_TCK" bidirectional
+		(pin "JTAG_CPU_TCK_M1" bidirectional
 			(at 213.36 190.5 0)
 			(uuid "d2a6bcf9-c52a-40cc-a141-673ced799145")
 			(effects
@@ -6083,7 +6282,7 @@
 				(justify right)
 			)
 		)
-		(pin "JTAG_TMS" bidirectional
+		(pin "JTAG_CPU_TMS_M1" bidirectional
 			(at 213.36 193.04 0)
 			(uuid "7b21cc90-436c-42e9-96ea-30654c0f8bd1")
 			(effects
@@ -6093,7 +6292,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO0_A0" bidirectional
+		(pin "UART0_RX_M0" bidirectional
 			(at 213.36 195.58 0)
 			(uuid "5a288b0b-051c-4df6-919d-2a8d1b05ab75")
 			(effects
@@ -6103,7 +6302,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO0_A1" bidirectional
+		(pin "UART0_TX_M0" bidirectional
 			(at 213.36 198.12 0)
 			(uuid "9119fd81-b231-45e0-bf3c-8b6cfa090cb3")
 			(effects
@@ -6113,7 +6312,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO0_A2" bidirectional
+		(pin "PWM3_IR_M0" bidirectional
 			(at 213.36 200.66 0)
 			(uuid "b0ec9f31-293a-435a-9a48-ff1ee8a12ba0")
 			(effects
@@ -6123,7 +6322,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO0_A3" bidirectional
+		(pin "PMIC_PWR_CTRL_M1" bidirectional
 			(at 213.36 203.2 0)
 			(uuid "459a4bb8-a249-4028-8e25-e0821b300bdf")
 			(effects
@@ -6133,7 +6332,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO0_A4" bidirectional
+		(pin "PMIC_PWR_CTRL_M0" bidirectional
 			(at 213.36 205.74 0)
 			(uuid "94c32165-2b95-407b-9633-a160942ab8ab")
 			(effects
@@ -6153,7 +6352,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO3_C4" bidirectional
+		(pin "MIPI_CLK0_OUT" bidirectional
 			(at 213.36 210.82 0)
 			(uuid "d070b7ef-5ca5-4459-8e61-5eff6756b482")
 			(effects
@@ -6163,7 +6362,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO3_C7" bidirectional
+		(pin "VI_CIF_D11" bidirectional
 			(at 213.36 213.36 0)
 			(uuid "df19d3d4-0f0c-4349-99d9-a5bb21e950f5")
 			(effects
@@ -6173,7 +6372,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO3_D0" bidirectional
+		(pin "VI_CIF_D12" bidirectional
 			(at 213.36 215.9 0)
 			(uuid "0b7a641d-eef8-4f34-8a40-16289acf870d")
 			(effects
@@ -6183,7 +6382,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO3_D1" bidirectional
+		(pin "VI_CIF_D13" bidirectional
 			(at 213.36 218.44 0)
 			(uuid "e41a7dbf-8db9-415f-874e-8b770f0b4c85")
 			(effects
@@ -6193,7 +6392,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO3_D2" bidirectional
+		(pin "VI_CIF_D14" bidirectional
 			(at 213.36 220.98 0)
 			(uuid "b73fe132-3fcd-4344-92a1-bd269abcaa0e")
 			(effects
@@ -6203,7 +6402,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO3_D3" bidirectional
+		(pin "VI_CIF_D15" bidirectional
 			(at 213.36 223.52 0)
 			(uuid "c062a580-96fc-4d32-9fc0-2e1336ca6e82")
 			(effects
@@ -6213,7 +6412,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO1_D3" bidirectional
+		(pin "VO_LCDC_D3" bidirectional
 			(at 213.36 226.06 0)
 			(uuid "337d6df2-ce5b-44b5-95c5-f65844e2b6eb")
 			(effects
@@ -6223,7 +6422,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO1_D0" bidirectional
+		(pin "VO_LCDC_D0" bidirectional
 			(at 213.36 228.6 0)
 			(uuid "7f43084f-ff0e-41dd-a938-48699b5e1ed9")
 			(effects
@@ -6233,7 +6432,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO1_C5" bidirectional
+		(pin "VO_LCDC_VSYNC" bidirectional
 			(at 213.36 231.14 0)
 			(uuid "5bc8e357-c8fb-4a49-8b15-b509b218e4f5")
 			(effects
@@ -6243,7 +6442,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO1_C4" bidirectional
+		(pin "VO_LCDC_CLK" bidirectional
 			(at 213.36 233.68 0)
 			(uuid "76b82e3a-f57b-4fe4-8f5a-f415fc30c2bb")
 			(effects
@@ -6253,7 +6452,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO1_C1" bidirectional
+		(pin "VO_LCDC_D6" bidirectional
 			(at 213.36 236.22 0)
 			(uuid "9255e096-a4b0-4809-a5bd-0e104ea32950")
 			(effects
@@ -6263,7 +6462,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO1_C0" bidirectional
+		(pin "VO_LCDC_D7" bidirectional
 			(at 213.36 238.76 0)
 			(uuid "13236c01-df4c-4a25-9efc-d638005b671e")
 			(effects
@@ -6293,7 +6492,7 @@
 				(justify right)
 			)
 		)
-		(pin "MIC1P" input
+		(pin "CODEC_MIC1P" input
 			(at 213.36 246.38 0)
 			(uuid "12843517-ea9e-4544-92c5-1d2cd86ea49b")
 			(effects
@@ -6303,7 +6502,7 @@
 				(justify right)
 			)
 		)
-		(pin "MIC1N" input
+		(pin "CODEC_MIC1N" input
 			(at 213.36 248.92 0)
 			(uuid "1a1a191f-e94e-4fe9-a540-36db32b8624d")
 			(effects
@@ -6313,7 +6512,7 @@
 				(justify right)
 			)
 		)
-		(pin "ETH_RXN" input
+		(pin "ETH_PHY_RXN" input
 			(at 213.36 251.46 0)
 			(uuid "3caad229-d883-4c9e-b995-a4507febe1e4")
 			(effects
@@ -6323,7 +6522,7 @@
 				(justify right)
 			)
 		)
-		(pin "ETH_RXP" input
+		(pin "ETH_PHY_RXP" input
 			(at 213.36 254 0)
 			(uuid "4e98a3c1-f955-49a1-9a30-86065710615c")
 			(effects
@@ -6333,7 +6532,7 @@
 				(justify right)
 			)
 		)
-		(pin "ETH_TXN" output
+		(pin "ETH_PHY_TXN" output
 			(at 213.36 256.54 0)
 			(uuid "949b10ea-1189-41b1-ad8b-05955f571ba4")
 			(effects
@@ -6343,7 +6542,7 @@
 				(justify right)
 			)
 		)
-		(pin "ETH_TXP" output
+		(pin "ETH_PHY_TXP" output
 			(at 213.36 259.08 0)
 			(uuid "2be759de-e6fe-4efa-a09c-8f5e846ed2be")
 			(effects
@@ -6514,7 +6713,7 @@
 				(justify left top)
 			)
 		)
-		(pin "I2C4.SCL" bidirectional
+		(pin "VO_LCDC_D5" bidirectional
 			(at 324.612 71.374 180)
 			(uuid "88f55c1b-2117-4a97-933b-dd79a4d1e869")
 			(effects
@@ -6524,7 +6723,7 @@
 				(justify left)
 			)
 		)
-		(pin "I2C4.SDA" bidirectional
+		(pin "VO_LCDC_D4" bidirectional
 			(at 324.612 73.914 180)
 			(uuid "81340481-8321-46d5-abf3-5e8661df44ce")
 			(effects
@@ -6534,7 +6733,7 @@
 				(justify left)
 			)
 		)
-		(pin "UART3_TX" bidirectional
+		(pin "UART3_TX_M0" bidirectional
 			(at 324.612 76.454 180)
 			(uuid "3680567a-30cd-4ae2-8f38-70b99992783f")
 			(effects
@@ -6544,7 +6743,7 @@
 				(justify left)
 			)
 		)
-		(pin "UART3_RX" bidirectional
+		(pin "UART3_RX_M0" bidirectional
 			(at 324.612 78.994 180)
 			(uuid "79301d28-e409-4c87-b41e-e693f8283799")
 			(effects
@@ -6554,7 +6753,7 @@
 				(justify left)
 			)
 		)
-		(pin "UART4_TX" bidirectional
+		(pin "UART4_TX_M0" bidirectional
 			(at 324.612 81.534 180)
 			(uuid "9ff37218-9c69-40e2-b79e-6d86a7c867bd")
 			(effects
@@ -6564,7 +6763,7 @@
 				(justify left)
 			)
 		)
-		(pin "UART4_RX" bidirectional
+		(pin "UART4_RX_M0" bidirectional
 			(at 324.612 84.074 180)
 			(uuid "57c6429e-9322-4256-bb41-6b6f52aab25b")
 			(effects
@@ -6574,7 +6773,7 @@
 				(justify left)
 			)
 		)
-		(pin "SPI1_CLK" bidirectional
+		(pin "EMMC_D5" bidirectional
 			(at 324.612 86.614 180)
 			(uuid "64bee69d-28e8-4613-b426-886434d0867b")
 			(effects
@@ -6584,7 +6783,7 @@
 				(justify left)
 			)
 		)
-		(pin "SPI1_CS0" bidirectional
+		(pin "EMMC_D4" bidirectional
 			(at 324.612 89.154 180)
 			(uuid "19bbb740-2086-4179-bd68-b168aadc2600")
 			(effects
@@ -6594,7 +6793,7 @@
 				(justify left)
 			)
 		)
-		(pin "SPI1_MOSI" bidirectional
+		(pin "EMMC_D6" bidirectional
 			(at 324.612 91.694 180)
 			(uuid "5beec5cf-36e2-4145-a3e0-8cb5d3822372")
 			(effects
@@ -6604,7 +6803,7 @@
 				(justify left)
 			)
 		)
-		(pin "SPI1_MISO" bidirectional
+		(pin "EMMC_D7" bidirectional
 			(at 324.612 94.234 180)
 			(uuid "5fcba74f-245f-4c9a-b9c2-a3cd38d4cebb")
 			(effects
@@ -6614,7 +6813,7 @@
 				(justify left)
 			)
 		)
-		(pin "JTAG_TCK" bidirectional
+		(pin "JTAG_CPU_TCK_M1" bidirectional
 			(at 324.612 96.774 180)
 			(uuid "ab1cc17e-8452-4008-bfca-3627a3b1a296")
 			(effects
@@ -6624,7 +6823,7 @@
 				(justify left)
 			)
 		)
-		(pin "JTAG_TMS" bidirectional
+		(pin "JTAG_CPU_TMS_M1" bidirectional
 			(at 324.612 99.314 180)
 			(uuid "1709931b-80ef-4611-b6d7-54851dd031ba")
 			(effects
@@ -6634,7 +6833,7 @@
 				(justify left)
 			)
 		)
-		(pin "GPIO0_A0" bidirectional
+		(pin "UART0_RX_M0" bidirectional
 			(at 324.612 101.854 180)
 			(uuid "51ec5b57-f278-4dc5-91f0-b61d97e45654")
 			(effects
@@ -6644,7 +6843,7 @@
 				(justify left)
 			)
 		)
-		(pin "GPIO0_A1" bidirectional
+		(pin "UART0_TX_M0" bidirectional
 			(at 324.612 104.394 180)
 			(uuid "5b591a58-d994-477b-a431-2779efb7071e")
 			(effects
@@ -6654,7 +6853,7 @@
 				(justify left)
 			)
 		)
-		(pin "GPIO0_A2" bidirectional
+		(pin "PWM3_IR_M0" bidirectional
 			(at 324.612 106.934 180)
 			(uuid "4a05d333-ffe9-4251-8a88-1f2cddc23f2d")
 			(effects
@@ -6664,7 +6863,7 @@
 				(justify left)
 			)
 		)
-		(pin "GPIO0_A3" bidirectional
+		(pin "PMIC_PWR_CTRL_M1" bidirectional
 			(at 324.612 109.474 180)
 			(uuid "e52b1e50-b218-4ab9-a153-a97647e2b0b0")
 			(effects
@@ -6674,7 +6873,7 @@
 				(justify left)
 			)
 		)
-		(pin "GPIO0_A4" bidirectional
+		(pin "PMIC_PWR_CTRL_M0" bidirectional
 			(at 324.612 112.014 180)
 			(uuid "f7bd462c-80fb-42be-8922-2ef8082eaab6")
 			(effects
@@ -6694,7 +6893,7 @@
 				(justify left)
 			)
 		)
-		(pin "GPIO3_C4" bidirectional
+		(pin "MIPI_CLK0_OUT" bidirectional
 			(at 324.612 117.094 180)
 			(uuid "4c240d4b-9280-4855-bfc6-24faf30fd86a")
 			(effects
@@ -6704,7 +6903,7 @@
 				(justify left)
 			)
 		)
-		(pin "GPIO3_C7" bidirectional
+		(pin "VI_CIF_D11" bidirectional
 			(at 324.612 119.634 180)
 			(uuid "37e9af38-dba2-4be2-adf1-f12b95424c67")
 			(effects
@@ -6714,7 +6913,7 @@
 				(justify left)
 			)
 		)
-		(pin "GPIO3_D0" bidirectional
+		(pin "VI_CIF_D12" bidirectional
 			(at 324.612 122.174 180)
 			(uuid "3d579bef-3be0-4a7b-950d-7b0a1ceaa53e")
 			(effects
@@ -6724,7 +6923,7 @@
 				(justify left)
 			)
 		)
-		(pin "GPIO3_D1" bidirectional
+		(pin "VI_CIF_D13" bidirectional
 			(at 324.612 124.714 180)
 			(uuid "1c0f702d-fa2d-4714-b094-ead3e7fc2e39")
 			(effects
@@ -6734,7 +6933,7 @@
 				(justify left)
 			)
 		)
-		(pin "GPIO3_D2" bidirectional
+		(pin "VI_CIF_D14" bidirectional
 			(at 324.612 127.254 180)
 			(uuid "f2b25324-273a-44de-a20b-a1044effd64b")
 			(effects
@@ -6744,7 +6943,7 @@
 				(justify left)
 			)
 		)
-		(pin "GPIO3_D3" bidirectional
+		(pin "VI_CIF_D15" bidirectional
 			(at 324.612 129.794 180)
 			(uuid "c47cf212-a968-4e9c-9eb0-6140349373cd")
 			(effects
@@ -6754,7 +6953,7 @@
 				(justify left)
 			)
 		)
-		(pin "GPIO1_D3" bidirectional
+		(pin "VO_LCDC_CLK" bidirectional
 			(at 324.612 132.334 180)
 			(uuid "e60ed82c-889d-475d-8104-eea81427fc70")
 			(effects
@@ -6764,7 +6963,7 @@
 				(justify left)
 			)
 		)
-		(pin "GPIO1_D0" bidirectional
+		(pin "VO_LCDC_DEN" bidirectional
 			(at 324.612 134.874 180)
 			(uuid "f2857818-60a9-4124-9693-33b6e3e95b66")
 			(effects
@@ -6774,7 +6973,7 @@
 				(justify left)
 			)
 		)
-		(pin "GPIO1_C5" bidirectional
+		(pin "VO_LCDC_D2" bidirectional
 			(at 324.612 137.414 180)
 			(uuid "f12627eb-a8a6-4157-ba1d-8b659d7559fa")
 			(effects
@@ -6784,9 +6983,29 @@
 				(justify left)
 			)
 		)
-		(pin "GPIO1_C4" bidirectional
+		(pin "VO_LCDC_D3" bidirectional
 			(at 324.612 139.954 180)
 			(uuid "4b87a737-8527-4284-90c6-06491d4a3e25")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VO_LCDC_D6" bidirectional
+			(at 324.612 142.494 180)
+			(uuid "85ff1486-5def-4374-a995-3cebb5f88b0c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VO_LCDC_D7" bidirectional
+			(at 324.612 145.034 180)
+			(uuid "37ab4a08-f0bf-4fc6-8741-821faa428e15")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6814,7 +7033,7 @@
 				(justify left)
 			)
 		)
-		(pin "MIC1P" input
+		(pin "CODEC_MIC1P" input
 			(at 324.612 152.654 180)
 			(uuid "9352d558-643e-4f66-9b9e-e181c93d0f34")
 			(effects
@@ -6824,7 +7043,7 @@
 				(justify left)
 			)
 		)
-		(pin "MIC1N" input
+		(pin "CODEC_MIC1N" input
 			(at 324.612 155.194 180)
 			(uuid "0adcfd9e-c909-4164-b627-b07c24668967")
 			(effects
@@ -6834,7 +7053,7 @@
 				(justify left)
 			)
 		)
-		(pin "UART_TX" bidirectional
+		(pin "UART0_TX_M1" bidirectional
 			(at 324.612 167.894 180)
 			(uuid "7587165b-f92b-4025-a974-9b970f824b16")
 			(effects
@@ -6844,7 +7063,7 @@
 				(justify left)
 			)
 		)
-		(pin "UART_RX" bidirectional
+		(pin "UART0_RX_M1" bidirectional
 			(at 324.612 170.434 180)
 			(uuid "f9b218a1-b9c4-46f4-ab81-949f7945c2bd")
 			(effects
@@ -6894,7 +7113,7 @@
 				(justify left)
 			)
 		)
-		(pin "ETH_RXN" bidirectional
+		(pin "ETH_PHY_RXN" bidirectional
 			(at 324.612 203.454 180)
 			(uuid "7ff6c2ae-8ec1-4d2c-b0e3-df3e3c240314")
 			(effects
@@ -6904,7 +7123,7 @@
 				(justify left)
 			)
 		)
-		(pin "ETH_RXP" bidirectional
+		(pin "ETH_PHY_RXP" bidirectional
 			(at 324.612 205.994 180)
 			(uuid "a97dcef8-820d-4d1c-b8e5-254c17cf0013")
 			(effects
@@ -6914,7 +7133,7 @@
 				(justify left)
 			)
 		)
-		(pin "ETH_TXN" bidirectional
+		(pin "ETH_PHY_TXN" bidirectional
 			(at 324.612 208.534 180)
 			(uuid "4ffe9f8c-e479-4917-a443-3692d90a0495")
 			(effects
@@ -6924,7 +7143,7 @@
 				(justify left)
 			)
 		)
-		(pin "ETH_TXP" bidirectional
+		(pin "ETH_PHY_TXP" bidirectional
 			(at 324.612 211.074 180)
 			(uuid "ee8da4cf-73fa-49ea-bb51-40b90d61e101")
 			(effects
@@ -6964,7 +7183,7 @@
 				(justify right)
 			)
 		)
-		(pin "HSYNC" bidirectional
+		(pin "VO_LCDC_HSYNC" bidirectional
 			(at 388.112 78.994 0)
 			(uuid "8c757b5e-865c-4b24-a2a8-d3e70964422e")
 			(effects
@@ -6974,7 +7193,7 @@
 				(justify right)
 			)
 		)
-		(pin "VSYNC" bidirectional
+		(pin "VO_LCDC_VSYNC" bidirectional
 			(at 388.112 81.534 0)
 			(uuid "1450fd34-3aac-4a4e-a199-8174e4d5961c")
 			(effects
@@ -6984,7 +7203,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO1_C7" bidirectional
+		(pin "VO_LCDC_D0" bidirectional
 			(at 388.112 84.074 0)
 			(uuid "0053c2bb-116c-4121-a1cc-2feb5bb9c35e")
 			(effects
@@ -6994,7 +7213,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO1_C6" bidirectional
+		(pin "VO_LCDC_D1" bidirectional
 			(at 388.112 86.614 0)
 			(uuid "5ea32120-e5af-4d7f-bd8f-f2a924817ab3")
 			(effects
@@ -7004,7 +7223,7 @@
 				(justify right)
 			)
 		)
-		(pin "SDMMC2.D1" bidirectional
+		(pin "SDMMC1_D1_M0" bidirectional
 			(at 388.112 89.154 0)
 			(uuid "9954c5e1-9319-413d-9d96-0ec549173e3b")
 			(effects
@@ -7014,7 +7233,7 @@
 				(justify right)
 			)
 		)
-		(pin "SDMMC2.D0" bidirectional
+		(pin "SDMMC1_D0_M0" bidirectional
 			(at 388.112 91.694 0)
 			(uuid "7789e2ec-b9ad-4fc3-890c-1d0173465a60")
 			(effects
@@ -7024,7 +7243,7 @@
 				(justify right)
 			)
 		)
-		(pin "SDMMC2.CLK" bidirectional
+		(pin "SDMMC1_CLK_M0" bidirectional
 			(at 388.112 94.234 0)
 			(uuid "ec7b60e0-9e5c-4b5a-9251-4a3b3522f847")
 			(effects
@@ -7034,7 +7253,7 @@
 				(justify right)
 			)
 		)
-		(pin "SDMMC2.CMD" bidirectional
+		(pin "SDMMC1_CMD_M0" bidirectional
 			(at 388.112 96.774 0)
 			(uuid "2d29830d-4399-4d72-ad00-ef615e119a9e")
 			(effects
@@ -7044,7 +7263,7 @@
 				(justify right)
 			)
 		)
-		(pin "SDMMC2.D3" bidirectional
+		(pin "SDMMC1_D3_M0" bidirectional
 			(at 388.112 99.314 0)
 			(uuid "2c4d6d6b-5d35-406d-aeeb-3e2a9135daea")
 			(effects
@@ -7054,7 +7273,7 @@
 				(justify right)
 			)
 		)
-		(pin "SDMMC2.D2" bidirectional
+		(pin "SDMMC1_D2_M0" bidirectional
 			(at 388.112 101.854 0)
 			(uuid "43197bf6-46b6-4b79-a127-438151553fc7")
 			(effects

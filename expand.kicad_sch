@@ -105,7 +105,7 @@
 				(pin passive line
 					(at 53.34 -2.54 180)
 					(length 2.54)
-					(name "GPIO1_C6"
+					(name "VO_LCDC_D1"
 						(effects
 							(font
 								(size 1 1)
@@ -123,7 +123,7 @@
 				(pin passive line
 					(at -2.54 -5.08 0)
 					(length 2.54)
-					(name "LCD_D8"
+					(name "SDMMC1_D1_M0"
 						(effects
 							(font
 								(size 1 1)
@@ -159,7 +159,7 @@
 				(pin passive line
 					(at -2.54 -7.62 0)
 					(length 2.54)
-					(name "LCD_D9"
+					(name "SDMMC1_D0_M0"
 						(effects
 							(font
 								(size 1 1)
@@ -213,7 +213,7 @@
 				(pin passive line
 					(at 53.34 -10.16 180)
 					(length 2.54)
-					(name "GPIO1_C7"
+					(name "VO_LCDC_D0"
 						(effects
 							(font
 								(size 1 1)
@@ -249,7 +249,7 @@
 				(pin passive line
 					(at 53.34 -12.7 180)
 					(length 2.54)
-					(name "VSYNC"
+					(name "VO_LCDC_VSYNC"
 						(effects
 							(font
 								(size 1 1)
@@ -267,7 +267,7 @@
 				(pin passive line
 					(at -2.54 -15.24 0)
 					(length 2.54)
-					(name "UART3_TX"
+					(name "UART3_TX_M0"
 						(effects
 							(font
 								(size 1 1)
@@ -285,7 +285,7 @@
 				(pin passive line
 					(at 53.34 -15.24 180)
 					(length 2.54)
-					(name "HSYNC"
+					(name "VO_LCDC_HSYNC"
 						(effects
 							(font
 								(size 1 1)
@@ -303,7 +303,7 @@
 				(pin passive line
 					(at -2.54 -17.78 0)
 					(length 2.54)
-					(name "UART3_RX"
+					(name "UART3_RX_M0"
 						(effects
 							(font
 								(size 1 1)
@@ -321,7 +321,7 @@
 				(pin passive line
 					(at 53.34 -17.78 180)
 					(length 2.54)
-					(name "GPIO1_D3"
+					(name "VO_LCDC_CLK"
 						(effects
 							(font
 								(size 1 1)
@@ -339,7 +339,7 @@
 				(pin passive line
 					(at -2.54 -20.32 0)
 					(length 2.54)
-					(name "GPIO0_A4"
+					(name "PMIC_PWR_CTRL_M0"
 						(effects
 							(font
 								(size 1 1)
@@ -357,7 +357,7 @@
 				(pin passive line
 					(at 53.34 -20.32 180)
 					(length 2.54)
-					(name "GPIO1_D0"
+					(name "VO_LCDC_DEN"
 						(effects
 							(font
 								(size 1 1)
@@ -375,7 +375,7 @@
 				(pin passive line
 					(at -2.54 -22.86 0)
 					(length 2.54)
-					(name "GPIO0_A3"
+					(name "PMIC_PWR_CTRL_M1"
 						(effects
 							(font
 								(size 1 1)
@@ -393,7 +393,7 @@
 				(pin passive line
 					(at 53.34 -22.86 180)
 					(length 2.54)
-					(name "GPIO1_C5"
+					(name "VO_LCDC_D2"
 						(effects
 							(font
 								(size 1 1)
@@ -411,7 +411,7 @@
 				(pin passive line
 					(at -2.54 -25.4 0)
 					(length 2.54)
-					(name "GPIO0_A2"
+					(name "PWM3_IR_M0"
 						(effects
 							(font
 								(size 1 1)
@@ -429,7 +429,7 @@
 				(pin passive line
 					(at 53.34 -25.4 180)
 					(length 2.54)
-					(name "GPIO1_C4"
+					(name "VO_LCDC_D3"
 						(effects
 							(font
 								(size 1 1)
@@ -447,7 +447,7 @@
 				(pin passive line
 					(at -2.54 -27.94 0)
 					(length 2.54)
-					(name "GPIO0_A1"
+					(name "UART0_TX_M0"
 						(effects
 							(font
 								(size 1 1)
@@ -465,7 +465,7 @@
 				(pin passive line
 					(at 53.34 -27.94 180)
 					(length 2.54)
-					(name "I2C4.SDA"
+					(name "VO_LCDC_D4"
 						(effects
 							(font
 								(size 1 1)
@@ -483,7 +483,7 @@
 				(pin passive line
 					(at -2.54 -30.48 0)
 					(length 2.54)
-					(name "GPIO0_A0"
+					(name "UART0_RX_M0"
 						(effects
 							(font
 								(size 1 1)
@@ -501,7 +501,7 @@
 				(pin passive line
 					(at 53.34 -30.48 180)
 					(length 2.54)
-					(name "I2C4.SCL"
+					(name "VO_LCDC_D5"
 						(effects
 							(font
 								(size 1 1)
@@ -519,7 +519,7 @@
 				(pin passive line
 					(at -2.54 -33.02 0)
 					(length 2.54)
-					(name "UART4_TX"
+					(name "UART4_TX_M0"
 						(effects
 							(font
 								(size 1 1)
@@ -537,7 +537,7 @@
 				(pin passive line
 					(at 53.34 -33.02 180)
 					(length 2.54)
-					(name "GPIO1_C1"
+					(name "VO_LCDC_D6"
 						(effects
 							(font
 								(size 1 1)
@@ -555,7 +555,7 @@
 				(pin passive line
 					(at -2.54 -35.56 0)
 					(length 2.54)
-					(name "UART4_RX"
+					(name "UART4_RX_M0"
 						(effects
 							(font
 								(size 1 1)
@@ -573,7 +573,7 @@
 				(pin passive line
 					(at 53.34 -35.56 180)
 					(length 2.54)
-					(name "GPIO1_C0"
+					(name "VO_LCDC_D7"
 						(effects
 							(font
 								(size 1 1)
@@ -591,7 +591,7 @@
 				(pin passive line
 					(at -2.54 -38.1 0)
 					(length 2.54)
-					(name "JTAG_TCK"
+					(name "JTAG_CPU_TCK_M1"
 						(effects
 							(font
 								(size 1 1)
@@ -609,7 +609,7 @@
 				(pin passive line
 					(at 53.34 -38.1 180)
 					(length 2.54)
-					(name "UART_TX"
+					(name "UART0_TX_M1"
 						(effects
 							(font
 								(size 1 1)
@@ -627,7 +627,7 @@
 				(pin passive line
 					(at -2.54 -40.64 0)
 					(length 2.54)
-					(name "JTAG_TMS"
+					(name "JTAG_CPU_TMS_M1"
 						(effects
 							(font
 								(size 1 1)
@@ -645,7 +645,7 @@
 				(pin passive line
 					(at 53.34 -40.64 180)
 					(length 2.54)
-					(name "UART_RX"
+					(name "UART0_RX_M1"
 						(effects
 							(font
 								(size 1 1)
@@ -717,7 +717,7 @@
 				(pin passive line
 					(at 53.34 -45.72 180)
 					(length 2.54)
-					(name "GPIO3_C4"
+					(name "MIPI_CLK0_OUT"
 						(effects
 							(font
 								(size 1 1)
@@ -753,7 +753,7 @@
 				(pin passive line
 					(at 53.34 -48.26 180)
 					(length 2.54)
-					(name "GPIO3_C7"
+					(name "VI_CIF_D11"
 						(effects
 							(font
 								(size 1 1)
@@ -771,7 +771,7 @@
 				(pin passive line
 					(at -2.54 -50.8 0)
 					(length 2.54)
-					(name "SPI1_MISO"
+					(name "EMMC_D7"
 						(effects
 							(font
 								(size 1 1)
@@ -789,7 +789,7 @@
 				(pin passive line
 					(at 53.34 -50.8 180)
 					(length 2.54)
-					(name "GPIO3_D0"
+					(name "VI_CIF_D12"
 						(effects
 							(font
 								(size 1 1)
@@ -807,7 +807,7 @@
 				(pin passive line
 					(at -2.54 -53.34 0)
 					(length 2.54)
-					(name "SPI1_MOSI"
+					(name "EMMC_D6"
 						(effects
 							(font
 								(size 1 1)
@@ -825,7 +825,7 @@
 				(pin passive line
 					(at 53.34 -53.34 180)
 					(length 2.54)
-					(name "GPIO3_D1"
+					(name "VI_CIF_D13"
 						(effects
 							(font
 								(size 1 1)
@@ -843,7 +843,7 @@
 				(pin passive line
 					(at -2.54 -55.88 0)
 					(length 2.54)
-					(name "SPI1_CS0"
+					(name "EMMC_D4"
 						(effects
 							(font
 								(size 1 1)
@@ -861,7 +861,7 @@
 				(pin passive line
 					(at 53.34 -55.88 180)
 					(length 2.54)
-					(name "GPIO3_D2"
+					(name "VI_CIF_D14"
 						(effects
 							(font
 								(size 1 1)
@@ -879,7 +879,7 @@
 				(pin passive line
 					(at -2.54 -58.42 0)
 					(length 2.54)
-					(name "SPI1_CLK"
+					(name "EMMC_D5"
 						(effects
 							(font
 								(size 1 1)
@@ -897,7 +897,7 @@
 				(pin passive line
 					(at 53.34 -58.42 180)
 					(length 2.54)
-					(name "GPIO3_D3"
+					(name "VI_CIF_D15"
 						(effects
 							(font
 								(size 1 1)
@@ -951,7 +951,7 @@
 				(pin passive line
 					(at -2.54 -63.5 0)
 					(length 2.54)
-					(name "MIC1P"
+					(name "CODEC_MIC1P"
 						(effects
 							(font
 								(size 1 1)
@@ -987,7 +987,7 @@
 				(pin passive line
 					(at -2.54 -66.04 0)
 					(length 2.54)
-					(name "MIC1N"
+					(name "CODEC_MIC1N"
 						(effects
 							(font
 								(size 1 1)
@@ -1113,7 +1113,7 @@
 				(pin passive line
 					(at 53.34 -73.66 180)
 					(length 2.54)
-					(name "LCD_D10"
+					(name "SDMMC1_CLK_M0"
 						(effects
 							(font
 								(size 1 1)
@@ -1149,7 +1149,7 @@
 				(pin passive line
 					(at 53.34 -76.2 180)
 					(length 2.54)
-					(name "LCD_D11"
+					(name "SDMMC1_CMD_M0"
 						(effects
 							(font
 								(size 1 1)
@@ -1203,7 +1203,7 @@
 				(pin passive line
 					(at -2.54 -81.28 0)
 					(length 2.54)
-					(name "UART1.TXD"
+					(name "UART1_TX_M0"
 						(effects
 							(font
 								(size 1 1)
@@ -1221,7 +1221,7 @@
 				(pin passive line
 					(at 53.34 -81.28 180)
 					(length 2.54)
-					(name "UART1.RXD"
+					(name "UART1_RX_M0"
 						(effects
 							(font
 								(size 1 1)
@@ -1239,7 +1239,7 @@
 				(pin passive line
 					(at -2.54 -83.82 0)
 					(length 2.54)
-					(name "UART1.~{RTS}"
+					(name "I2C1_SCL_M0"
 						(effects
 							(font
 								(size 1 1)
@@ -1257,7 +1257,7 @@
 				(pin passive line
 					(at 53.34 -83.82 180)
 					(length 2.54)
-					(name "UART1.~{CTS}"
+					(name "I2C1_SDA_M0"
 						(effects
 							(font
 								(size 1 1)
@@ -1275,7 +1275,7 @@
 				(pin passive line
 					(at -2.54 -86.36 0)
 					(length 2.54)
-					(name "LCD_D12"
+					(name "SDMMC1_D3_M0"
 						(effects
 							(font
 								(size 1 1)
@@ -1293,7 +1293,7 @@
 				(pin passive line
 					(at 53.34 -86.36 180)
 					(length 2.54)
-					(name "LCD_D13"
+					(name "SDMMC1_D2_M0"
 						(effects
 							(font
 								(size 1 1)
@@ -1383,7 +1383,7 @@
 				(pin passive line
 					(at -2.54 -93.98 0)
 					(length 2.54)
-					(name "ETH_RXN"
+					(name "ETH_PHY_RXN"
 						(effects
 							(font
 								(size 1 1)
@@ -1401,7 +1401,7 @@
 				(pin passive line
 					(at 53.34 -93.98 180)
 					(length 2.54)
-					(name "ETH_TXN"
+					(name "ETH_PHY_TXN"
 						(effects
 							(font
 								(size 1 1)
@@ -1419,7 +1419,7 @@
 				(pin passive line
 					(at -2.54 -96.52 0)
 					(length 2.54)
-					(name "ETH_RXP"
+					(name "ETH_PHY_RXP"
 						(effects
 							(font
 								(size 1 1)
@@ -1437,7 +1437,7 @@
 				(pin passive line
 					(at 53.34 -96.52 180)
 					(length 2.54)
-					(name "ETH_TXP"
+					(name "ETH_PHY_TXP"
 						(effects
 							(font
 								(size 1 1)
@@ -2082,7 +2082,7 @@
 		)
 		(uuid "14aed23a-e150-47c5-a63c-bcf72f9bcf2b")
 	)
-	(text "BF 母座 / 80 触点 = 2 x 40；0.50mm 间距。\n供电：+5V（F1 后，仅 59，邻 USB；60=NC）及 +1V8（48/54，邻模拟）仅轻负载；额定 0.5A/触点。\nLCD：12=HSYNC(U1.87) 10=VSYNC(U1.86) 8=GPIO1_C7/D0(U1.84) 2=GPIO1_C6/D1(U1.83)；3=LCD_D8/SDMMC2.D1(U1.109) 5=LCD_D9/SDMMC2.D0(U1.110) 58=LCD_D10/SDMMC2.CLK(U1.111 via R2) 60=LCD_D11/SDMMC2.CMD(U1.112) 67=LCD_D12/SDMMC2.D3(U1.113) 68=LCD_D13/SDMMC2.D2(U1.114)；69/70=NC。LCD_D8–D13 与板载 AIC8800 SDIO 共球，焊接 AIC 时勿接屏高位（互斥）。"
+	(text "BF 母座 / 80 触点 = 2 x 40；0.50mm 间距。\n供电：+5V（F1 后，仅 59，邻 USB；60=NC）及 +1V8（48/54，邻模拟）仅轻负载；额定 0.5A/触点。\nLCD：2=VO_LCDC_D1(U1.83) 8=VO_LCDC_D0(U1.84) 10=VO_LCDC_VSYNC(U1.86) 12=VO_LCDC_HSYNC(U1.87) 14=VO_LCDC_CLK(U1.85) 16=VO_LCDC_DEN(U1.89) 18=VO_LCDC_D2(U1.90) 20=VO_LCDC_D3(U1.91) 22=VO_LCDC_D4/I2C4_SDA_M1(U1.92) 24=VO_LCDC_D5/I2C4_SCL_M1(U1.93) 26=VO_LCDC_D6(U1.94) 28=VO_LCDC_D7(U1.95)；3=SDMMC1_D1_M0(U1.109) 5=SDMMC1_D0_M0(U1.110) 58=SDMMC1_CLK_M0(U1.111 via R2) 60=SDMMC1_CMD_M0(U1.112) 67=SDMMC1_D3_M0(U1.113) 68=SDMMC1_D2_M0(U1.114)；69/70=NC。LCD_D8–D13 与板载 AIC8800 SDIO 共球，焊接 AIC 时勿接屏高位（互斥）。"
 		(exclude_from_sim no)
 		(at 167 20 0)
 		(effects
@@ -2144,36 +2144,6 @@
 	(no_connect
 		(at 163.34 138.9)
 		(uuid "dea8b049-1c78-4f97-ad2a-fbb072aae50a")
-	)
-	(wire
-		(pts
-			(xy 163.34 136.36) (xy 170.96 136.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "004d23f7-0f2b-4aac-b7ea-09676905d541")
-	)
-	(wire
-		(pts
-			(xy 163.34 123.66) (xy 170.96 123.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03eff82a-0abd-401a-9410-bcab672f4c73")
-	)
-	(wire
-		(pts
-			(xy 163.34 126.2) (xy 170.96 126.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07de7783-b019-4eac-b9f9-3d9265917f75")
 	)
 	(wire
 		(pts
@@ -2477,16 +2447,6 @@
 	)
 	(wire
 		(pts
-			(xy 107.46 136.36) (xy 99.84 136.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "665fa34b-a7fb-45ed-b799-422da4df1a37")
-	)
-	(wire
-		(pts
 			(xy 163.34 116.04) (xy 170.96 116.04)
 		)
 		(stroke
@@ -2757,16 +2717,6 @@
 	)
 	(wire
 		(pts
-			(xy 107.46 57.62) (xy 99.84 57.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca6c9f07-d2d4-44cd-967f-87c2b7113ebf")
-	)
-	(wire
-		(pts
 			(xy 107.46 83.02) (xy 99.84 83.02)
 		)
 		(stroke
@@ -2894,16 +2844,6 @@
 			(type default)
 		)
 		(uuid "f40d89fb-08e0-4a77-8063-919ed4dc55ea")
-	)
-	(wire
-		(pts
-			(xy 107.46 55.08) (xy 99.84 55.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f57a478a-33bc-4a71-a293-620579660b17")
 	)
 	(wire
 		(pts
@@ -3215,7 +3155,7 @@
 		)
 		(uuid "fcb3386d-3f45-4067-8c79-155aab52c4bc")
 	)
-	(hierarchical_label "SDMMC2.D1"
+	(hierarchical_label "SDMMC1_D1_M0"
 		(shape bidirectional)
 		(at 99.84 55.08 180)
 		(effects
@@ -3226,7 +3166,7 @@
 		)
 		(uuid "0b50c51a-fdab-4bde-989a-3a1379f70095")
 	)
-	(hierarchical_label "ETH_TXN"
+	(hierarchical_label "ETH_PHY_TXN"
 		(shape bidirectional)
 		(at 170.96 143.98 0)
 		(effects
@@ -3237,7 +3177,7 @@
 		)
 		(uuid "0c7bd968-2580-441f-b252-e0f1c4ec91a9")
 	)
-	(hierarchical_label "SDMMC2.CLK"
+	(hierarchical_label "SDMMC1_CLK_M0"
 		(shape bidirectional)
 		(at 170.96 123.66 0)
 		(effects
@@ -3248,7 +3188,7 @@
 		)
 		(uuid "0ce5876b-fd6e-4ac9-8f19-5ba9774d2040")
 	)
-	(hierarchical_label "GPIO1_D0"
+	(hierarchical_label "VO_LCDC_DEN"
 		(shape bidirectional)
 		(at 170.96 70.32 0)
 		(effects
@@ -3270,7 +3210,7 @@
 		)
 		(uuid "10b3ea98-1515-48ef-b594-192ae282a161")
 	)
-	(hierarchical_label "VSYNC"
+	(hierarchical_label "VO_LCDC_VSYNC"
 		(shape bidirectional)
 		(at 170.96 62.7 0)
 		(effects
@@ -3281,7 +3221,7 @@
 		)
 		(uuid "11ddf864-060c-455a-bec7-298428ed2914")
 	)
-	(hierarchical_label "GPIO0_A1"
+	(hierarchical_label "UART0_TX_M0"
 		(shape bidirectional)
 		(at 99.84 77.94 180)
 		(effects
@@ -3292,7 +3232,7 @@
 		)
 		(uuid "1a586ace-8338-46d1-a972-aa12630f2840")
 	)
-	(hierarchical_label "ETH_RXN"
+	(hierarchical_label "ETH_PHY_RXN"
 		(shape bidirectional)
 		(at 99.84 143.98 180)
 		(effects
@@ -3303,7 +3243,7 @@
 		)
 		(uuid "29bb2f58-658b-4fba-ad9f-9d9370e293b1")
 	)
-	(hierarchical_label "GPIO1_C7"
+	(hierarchical_label "VO_LCDC_D0"
 		(shape bidirectional)
 		(at 170.96 60.16 0)
 		(effects
@@ -3314,7 +3254,7 @@
 		)
 		(uuid "306b4dfa-74f2-4141-84aa-ce630df38162")
 	)
-	(hierarchical_label "GPIO1_C1"
+	(hierarchical_label "VO_LCDC_D6"
 		(shape bidirectional)
 		(at 170.96 83.02 0)
 		(effects
@@ -3325,7 +3265,7 @@
 		)
 		(uuid "30bff295-d8b1-4000-8545-c71e513eba44")
 	)
-	(hierarchical_label "GPIO1_D3"
+	(hierarchical_label "VO_LCDC_CLK"
 		(shape bidirectional)
 		(at 170.96 67.78 0)
 		(effects
@@ -3336,7 +3276,7 @@
 		)
 		(uuid "318075ee-4980-44cc-a06b-9810cfc56fef")
 	)
-	(hierarchical_label "UART4_RX"
+	(hierarchical_label "UART4_RX_M0"
 		(shape bidirectional)
 		(at 99.84 85.56 180)
 		(effects
@@ -3347,7 +3287,7 @@
 		)
 		(uuid "345bab0d-7b39-47a4-84f2-47bd7914d478")
 	)
-	(hierarchical_label "I2C4.SDA"
+	(hierarchical_label "VO_LCDC_D4"
 		(shape bidirectional)
 		(at 170.96 77.94 0)
 		(effects
@@ -3358,7 +3298,7 @@
 		)
 		(uuid "3b3a515f-ea34-463b-a757-0beec4300bc7")
 	)
-	(hierarchical_label "SDMMC2.D2"
+	(hierarchical_label "SDMMC1_D2_M0"
 		(shape bidirectional)
 		(at 170.96 136.36 0)
 		(effects
@@ -3369,7 +3309,7 @@
 		)
 		(uuid "3da65d08-719b-421d-aaa1-21f32d2e08d2")
 	)
-	(hierarchical_label "UART_RX"
+	(hierarchical_label "UART0_RX_M1"
 		(shape bidirectional)
 		(at 170.96 90.64 0)
 		(effects
@@ -3391,7 +3331,7 @@
 		)
 		(uuid "475674ad-921d-4e82-aa6a-f977e7864c8a")
 	)
-	(hierarchical_label "UART4_TX"
+	(hierarchical_label "UART4_TX_M0"
 		(shape bidirectional)
 		(at 99.84 83.02 180)
 		(effects
@@ -3402,7 +3342,7 @@
 		)
 		(uuid "5052d1c8-1302-46ca-9294-59344d30b2e6")
 	)
-	(hierarchical_label "ETH_RXP"
+	(hierarchical_label "ETH_PHY_RXP"
 		(shape bidirectional)
 		(at 99.84 146.52 180)
 		(effects
@@ -3413,7 +3353,7 @@
 		)
 		(uuid "507abc9c-9e99-45e4-9810-40dcda747997")
 	)
-	(hierarchical_label "GPIO3_D3"
+	(hierarchical_label "VI_CIF_D15"
 		(shape bidirectional)
 		(at 170.96 108.42 0)
 		(effects
@@ -3424,7 +3364,7 @@
 		)
 		(uuid "5168ca4c-351c-4c03-a2f3-52f9095f8c46")
 	)
-	(hierarchical_label "MIC1N"
+	(hierarchical_label "CODEC_MIC1N"
 		(shape bidirectional)
 		(at 99.84 116.04 180)
 		(effects
@@ -3435,7 +3375,7 @@
 		)
 		(uuid "606346f8-bf2e-428d-99d8-82954914414c")
 	)
-	(hierarchical_label "GPIO1_C0"
+	(hierarchical_label "VO_LCDC_D7"
 		(shape bidirectional)
 		(at 170.96 85.56 0)
 		(effects
@@ -3446,7 +3386,7 @@
 		)
 		(uuid "636c983d-f40f-4382-9ec2-a8d5731fc487")
 	)
-	(hierarchical_label "SPI1_MISO"
+	(hierarchical_label "EMMC_D7"
 		(shape bidirectional)
 		(at 99.84 100.8 180)
 		(effects
@@ -3457,7 +3397,7 @@
 		)
 		(uuid "67082349-2881-452e-8592-c20cdb4bb052")
 	)
-	(hierarchical_label "GPIO3_C7"
+	(hierarchical_label "VI_CIF_D11"
 		(shape bidirectional)
 		(at 170.96 98.26 0)
 		(effects
@@ -3468,7 +3408,7 @@
 		)
 		(uuid "670c5c48-42f8-4759-93f3-2a78be3bbf62")
 	)
-	(hierarchical_label "UART3_TX"
+	(hierarchical_label "UART3_TX_M0"
 		(shape bidirectional)
 		(at 99.84 65.24 180)
 		(effects
@@ -3479,7 +3419,7 @@
 		)
 		(uuid "6a2bf903-1a45-4608-9da0-c0c2ac68984a")
 	)
-	(hierarchical_label "GPIO3_C4"
+	(hierarchical_label "MIPI_CLK0_OUT"
 		(shape bidirectional)
 		(at 170.96 95.72 0)
 		(effects
@@ -3490,7 +3430,7 @@
 		)
 		(uuid "742f382d-ff11-43e5-b298-26d2851542e0")
 	)
-	(hierarchical_label "SDMMC2.D3"
+	(hierarchical_label "SDMMC1_D3_M0"
 		(shape bidirectional)
 		(at 99.84 136.36 180)
 		(effects
@@ -3501,7 +3441,7 @@
 		)
 		(uuid "785bdd48-8098-4119-ac24-4074b3ec4ba5")
 	)
-	(hierarchical_label "GPIO0_A0"
+	(hierarchical_label "UART0_RX_M0"
 		(shape bidirectional)
 		(at 99.84 80.48 180)
 		(effects
@@ -3523,7 +3463,7 @@
 		)
 		(uuid "82545a05-4c63-4091-9882-fdac4c40f4b2")
 	)
-	(hierarchical_label "GPIO1_C4"
+	(hierarchical_label "VO_LCDC_D3"
 		(shape bidirectional)
 		(at 170.96 75.4 0)
 		(effects
@@ -3534,7 +3474,7 @@
 		)
 		(uuid "8332b133-d2b5-48a5-9982-d1d0ea71f403")
 	)
-	(hierarchical_label "UART3_RX"
+	(hierarchical_label "UART3_RX_M0"
 		(shape bidirectional)
 		(at 99.84 67.78 180)
 		(effects
@@ -3578,7 +3518,7 @@
 		)
 		(uuid "900c7643-c00c-4a5b-babe-c1d083b460d4")
 	)
-	(hierarchical_label "HSYNC"
+	(hierarchical_label "VO_LCDC_HSYNC"
 		(shape bidirectional)
 		(at 170.96 65.24 0)
 		(effects
@@ -3589,7 +3529,7 @@
 		)
 		(uuid "916c7f41-bd1e-4ce2-abb3-d92893fe6f9f")
 	)
-	(hierarchical_label "GPIO1_C5"
+	(hierarchical_label "VO_LCDC_D2"
 		(shape bidirectional)
 		(at 170.96 72.86 0)
 		(effects
@@ -3600,7 +3540,7 @@
 		)
 		(uuid "984caeb3-8eb5-4773-b116-09b1118ad1fb")
 	)
-	(hierarchical_label "MIC1P"
+	(hierarchical_label "CODEC_MIC1P"
 		(shape bidirectional)
 		(at 99.84 113.5 180)
 		(effects
@@ -3611,7 +3551,7 @@
 		)
 		(uuid "98fe68b4-6f62-42ba-90e9-fd761897dfb3")
 	)
-	(hierarchical_label "SPI1_MOSI"
+	(hierarchical_label "EMMC_D6"
 		(shape bidirectional)
 		(at 99.84 103.34 180)
 		(effects
@@ -3622,7 +3562,7 @@
 		)
 		(uuid "af928489-3579-48b1-94bb-fce5f4bcb0e0")
 	)
-	(hierarchical_label "GPIO3_D1"
+	(hierarchical_label "VI_CIF_D13"
 		(shape bidirectional)
 		(at 170.96 103.34 0)
 		(effects
@@ -3633,7 +3573,7 @@
 		)
 		(uuid "b16c11da-cb2e-4e46-95f1-48e8eda6c579")
 	)
-	(hierarchical_label "JTAG_TMS"
+	(hierarchical_label "JTAG_CPU_TMS_M1"
 		(shape bidirectional)
 		(at 99.84 90.64 180)
 		(effects
@@ -3644,7 +3584,7 @@
 		)
 		(uuid "bc2f426d-c176-4ea5-9b4a-1e5f84efe9f3")
 	)
-	(hierarchical_label "SDMMC2.CMD"
+	(hierarchical_label "SDMMC1_CMD_M0"
 		(shape bidirectional)
 		(at 170.96 126.2 0)
 		(effects
@@ -3655,7 +3595,7 @@
 		)
 		(uuid "bcf10376-0f2d-4daf-9a80-8af3b81e3c1c")
 	)
-	(hierarchical_label "UART_TX"
+	(hierarchical_label "UART0_TX_M1"
 		(shape bidirectional)
 		(at 170.96 88.1 0)
 		(effects
@@ -3666,7 +3606,7 @@
 		)
 		(uuid "bdba87af-c834-465f-9159-8377a662f063")
 	)
-	(hierarchical_label "JTAG_TCK"
+	(hierarchical_label "JTAG_CPU_TCK_M1"
 		(shape bidirectional)
 		(at 99.84 88.1 180)
 		(effects
@@ -3688,7 +3628,7 @@
 		)
 		(uuid "c6eb9859-e756-4312-949d-1aaee3a6bbd1")
 	)
-	(hierarchical_label "GPIO0_A4"
+	(hierarchical_label "PMIC_PWR_CTRL_M0"
 		(shape bidirectional)
 		(at 99.84 70.32 180)
 		(effects
@@ -3699,7 +3639,7 @@
 		)
 		(uuid "c731015c-bf2b-4e88-869b-0cc1b7577b42")
 	)
-	(hierarchical_label "SPI1_CLK"
+	(hierarchical_label "EMMC_D5"
 		(shape bidirectional)
 		(at 99.84 108.42 180)
 		(effects
@@ -3710,7 +3650,7 @@
 		)
 		(uuid "ccd40602-2fd1-40cd-90ef-a5aa215c30ca")
 	)
-	(hierarchical_label "SDMMC2.D0"
+	(hierarchical_label "SDMMC1_D0_M0"
 		(shape bidirectional)
 		(at 99.84 57.62 180)
 		(effects
@@ -3721,7 +3661,7 @@
 		)
 		(uuid "ceefcd52-28be-40a2-8ea8-979cf1a1bd8a")
 	)
-	(hierarchical_label "GPIO3_D2"
+	(hierarchical_label "VI_CIF_D14"
 		(shape bidirectional)
 		(at 170.96 105.88 0)
 		(effects
@@ -3743,7 +3683,7 @@
 		)
 		(uuid "d7a05e5f-803f-4c58-bcc8-c041543668e2")
 	)
-	(hierarchical_label "I2C4.SCL"
+	(hierarchical_label "VO_LCDC_D5"
 		(shape bidirectional)
 		(at 170.96 80.48 0)
 		(effects
@@ -3754,7 +3694,7 @@
 		)
 		(uuid "e5269457-c531-4237-9443-a679fcb9b72e")
 	)
-	(hierarchical_label "GPIO3_D0"
+	(hierarchical_label "VI_CIF_D12"
 		(shape bidirectional)
 		(at 170.96 100.8 0)
 		(effects
@@ -3765,7 +3705,7 @@
 		)
 		(uuid "e65fd0eb-792f-4ddc-a78e-ff72a58f9cbd")
 	)
-	(hierarchical_label "SPI1_CS0"
+	(hierarchical_label "EMMC_D4"
 		(shape bidirectional)
 		(at 99.84 105.88 180)
 		(effects
@@ -3787,7 +3727,7 @@
 		)
 		(uuid "eb197d49-940b-4188-8aca-de73211c01cd")
 	)
-	(hierarchical_label "GPIO1_C6"
+	(hierarchical_label "VO_LCDC_D1"
 		(shape bidirectional)
 		(at 170.96 52.54 0)
 		(effects
@@ -3798,7 +3738,7 @@
 		)
 		(uuid "f5b82bde-e222-4ba2-a499-725b6e45cd8a")
 	)
-	(hierarchical_label "ETH_TXP"
+	(hierarchical_label "ETH_PHY_TXP"
 		(shape bidirectional)
 		(at 170.96 146.52 0)
 		(effects
@@ -3820,7 +3760,7 @@
 		)
 		(uuid "fa87e592-426f-4520-9fa8-eae90a121cab")
 	)
-	(hierarchical_label "GPIO0_A3"
+	(hierarchical_label "PMIC_PWR_CTRL_M1"
 		(shape bidirectional)
 		(at 99.84 72.86 180)
 		(effects
@@ -3831,7 +3771,7 @@
 		)
 		(uuid "fc616d4a-9375-40f4-b2d0-60ef21844cb7")
 	)
-	(hierarchical_label "GPIO0_A2"
+	(hierarchical_label "PWM3_IR_M0"
 		(shape bidirectional)
 		(at 99.84 75.4 180)
 		(effects
