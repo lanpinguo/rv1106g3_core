@@ -1339,17 +1339,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "EXPAND / J8 BF FEMALE 60P (2x30)\nOdd row: 3.3V I/O; even: 1.8V + analog\nX_ local labels connect matching stubs.\n+5V (after F1) / +1V8: light load only.\nSARADC: 0-1.8V; ETH: PHY analog."
-		(exclude_from_sim no)
-		(at 310.642 218.948 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify left top)
-		)
-		(uuid "2af9dcda-bf6c-4f5d-9b72-a2759e147b90")
-	)
 	(text "RV1106G3"
 		(exclude_from_sim no)
 		(at 191.516 43.942 0)
@@ -4677,7 +4666,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47k"
+		(property "Value" "10k"
 			(at 103.632 141.9859 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4721,7 +4710,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAT10-473J4LF"
+		(property "MPN" "CAT10-103J4LF"
 			(at 108.712 140.716 0)
 			(hide yes)
 			(show_name no)
@@ -4832,7 +4821,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47k"
+		(property "Value" "10k"
 			(at 120.142 141.9859 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4876,7 +4865,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAT10-473J4LF"
+		(property "MPN" "CAT10-103J4LF"
 			(at 125.222 140.716 0)
 			(hide yes)
 			(show_name no)
