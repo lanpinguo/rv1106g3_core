@@ -1836,6 +1836,16 @@
 	)
 	(wire
 		(pts
+			(xy 213.36 91.44) (xy 228.6 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2502ba38-9559-494c-a02b-d2568ebd7888")
+	)
+	(wire
+		(pts
 			(xy 35.56 166.37) (xy 35.56 167.64)
 		)
 		(stroke
@@ -4034,7 +4044,7 @@
 		)
 		(uuid "8de02e43-9b03-4a2e-b1c4-464a7c3fd82a")
 	)
-	(label "X_MIPI_CLK0_OUT"
+	(label "X_GPIO6_VCC"
 		(at 227.33 210.82 180)
 		(effects
 			(font
@@ -4494,7 +4504,7 @@
 		)
 		(uuid "e0b704ab-9d91-46ea-bd37-521511e667e4")
 	)
-	(label "X_MIPI_CLK0_OUT"
+	(label "X_GPIO6_VCC"
 		(at 311.15 117.094 0)
 		(effects
 			(font
@@ -5971,6 +5981,16 @@
 				(justify right)
 			)
 		)
+		(pin "MIPI_CLK0_OUT" bidirectional
+			(at 213.36 91.44 0)
+			(uuid "90ca2bfc-b00a-410d-93a4-a72ae1eaff30")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(pin "UART0_RX_M1" bidirectional
 			(at 170.18 78.74 180)
 			(uuid "af3c44d1-b7cd-4718-8b52-ad91dc94bb4a")
@@ -6341,7 +6361,7 @@
 				(justify right)
 			)
 		)
-		(pin "MIPI_CLK0_OUT" bidirectional
+		(pin "GPIO6_VCC" bidirectional
 			(at 213.36 210.82 0)
 			(uuid "d070b7ef-5ca5-4459-8e61-5eff6756b482")
 			(effects
@@ -6882,7 +6902,7 @@
 				(justify left)
 			)
 		)
-		(pin "MIPI_CLK0_OUT" bidirectional
+		(pin "GPIO6_VCC" bidirectional
 			(at 324.612 117.094 180)
 			(uuid "4c240d4b-9280-4855-bfc6-24faf30fd86a")
 			(effects
@@ -7331,6 +7351,16 @@
 		(pin "CAM_IO0" bidirectional
 			(at 228.6 88.9 180)
 			(uuid "ecda3c29-445a-40ce-8610-e2813c7a0b41")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CAM_IO1" bidirectional
+			(at 228.6 91.44 180)
+			(uuid "ec2378eb-e23c-48b0-a3a9-aceec41428ca")
 			(effects
 				(font
 					(size 1.27 1.27)

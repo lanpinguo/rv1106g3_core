@@ -1144,10 +1144,6 @@
 		(color 0 0 0 0)
 		(uuid "fc88da58-85bb-49f2-995f-9ef1b13569ad")
 	)
-	(no_connect
-		(at 203.2 71.12)
-		(uuid "48a1e046-9dba-4fb3-8381-a4af06c7d2a6")
-	)
 	(bus_entry
 		(at 38.1 45.72)
 		(size 2.54 2.54)
@@ -1368,6 +1364,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 129.54) (xy 50.8 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2622b6a4-b27a-45d4-8989-85ecbc2181c6")
+	)
+	(wire
+		(pts
 			(xy 203.2 73.66) (xy 198.882 73.66)
 		)
 		(stroke
@@ -1385,6 +1391,16 @@
 			(type default)
 		)
 		(uuid "341bf937-a347-4ff2-badd-8c7ce6f5acf4")
+	)
+	(wire
+		(pts
+			(xy 50.8 71.12) (xy 203.2 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3cd50d94-47b5-4361-86fd-be89037f26ea")
 	)
 	(wire
 		(pts
@@ -1535,6 +1551,16 @@
 			(type default)
 		)
 		(uuid "95c92d82-55d9-438f-94cc-93c9675e952b")
+	)
+	(wire
+		(pts
+			(xy 25.4 129.54) (xy 50.8 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96354c27-cd40-47d8-b8be-7fad045c8bf7")
 	)
 	(bus
 		(pts
@@ -1786,6 +1812,16 @@
 		)
 		(uuid "d520daef-bc75-4e41-9c1e-8c00871e9fb1")
 	)
+	(label "CAM_IO1"
+		(at 193.04 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e3582045-b6af-412e-b63c-b97593df5f88")
+	)
 	(label "I2C3.SDA"
 		(at 193.04 78.74 180)
 		(effects
@@ -1816,6 +1852,17 @@
 			(justify right)
 		)
 		(uuid "57e41e2e-47e6-42f4-8f75-825469cceecd")
+	)
+	(hierarchical_label "CAM_IO1"
+		(shape bidirectional)
+		(at 25.4 129.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6abae434-c1e0-4d52-b5c7-7f6792196f2d")
 	)
 	(hierarchical_label "I2C3{I2C}"
 		(shape bidirectional)

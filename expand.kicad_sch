@@ -2083,6 +2083,10 @@
 		(uuid "d64279c8-070a-469e-a67c-4a7c3b2362a0")
 	)
 	(no_connect
+		(at 163.34 95.72)
+		(uuid "0efe88b8-da38-47e5-aef5-607c1f758030")
+	)
+	(no_connect
 		(at 107.46 138.9)
 		(uuid "2850398f-f9b2-4633-80d6-8f8719174538")
 	)
@@ -2399,6 +2403,16 @@
 			(type default)
 		)
 		(uuid "6716bfad-1f0e-4e23-9a18-55edaef582ae")
+	)
+	(wire
+		(pts
+			(xy 107.46 55.08) (xy 99.84 55.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67919e95-b696-4333-9de0-2b017ab0e3c5")
 	)
 	(wire
 		(pts
@@ -2812,16 +2826,6 @@
 	)
 	(wire
 		(pts
-			(xy 163.34 95.72) (xy 170.96 95.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fefe553d-a489-4b01-88a4-aca4819445db")
-	)
-	(wire
-		(pts
 			(xy 163.34 88.1) (xy 170.96 88.1)
 		)
 		(stroke
@@ -3100,6 +3104,17 @@
 		)
 		(uuid "fcb3386d-3f45-4067-8c79-155aab52c4bc")
 	)
+	(hierarchical_label "GPIO6_VCC"
+		(shape bidirectional)
+		(at 99.84 55.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0058b41b-5bef-44df-b043-1d86d7107fa8")
+	)
 	(hierarchical_label "ETH_PHY_TXN"
 		(shape bidirectional)
 		(at 170.96 143.98 0)
@@ -3330,17 +3345,6 @@
 			(justify right)
 		)
 		(uuid "6a2bf903-1a45-4608-9da0-c0c2ac68984a")
-	)
-	(hierarchical_label "MIPI_CLK0_OUT"
-		(shape bidirectional)
-		(at 170.96 95.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "742f382d-ff11-43e5-b298-26d2851542e0")
 	)
 	(hierarchical_label "UART0_RX_M0"
 		(shape bidirectional)
