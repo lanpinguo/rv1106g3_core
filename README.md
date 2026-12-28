@@ -1,6 +1,6 @@
 # mote-rv1106g3 (RV1106G3 Core Board)
 
-Compact **30.0 x 30.0 mm**, **6-layer** KiCad core board based on the Rockchip **RV1106G3** SoC, designed to stack onto carrier/baseboards via an 80-pin 0.50 mm board-to-board (B2B) expansion connector.
+Compact **30.0 x 30.0 mm**, **6-layer**, **1.2 mm** KiCad core board based on the Rockchip **RV1106G3** SoC, designed to stack onto carrier/baseboards via an 80-pin 0.50 mm board-to-board (B2B) expansion connector.
 
 ## Hardware Overview
 
@@ -18,31 +18,25 @@ Compact **30.0 x 30.0 mm**, **6-layer** KiCad core board based on the Rockchip *
 | --- | --- |
 | Dimensions | `30.0 x 30.0 mm` |
 | Layer Count | 6 Layers |
-| Material | FR-4 (KiCad stackup: Dk 4.5, Df 0.02) |
-| Board Thickness | `1.6 mm` nominal (`1.561 mm` in KiCad stackup) |
-| Copper Weight | 1 oz (`0.035 mm`) outer / inner per KiCad stackup |
+| Material | FR-4 |
+| Board Thickness | `1.2 mm` (fabrication target) |
 | Min Track / Clearance | `0.10 mm / 0.10 mm` (~4 / 4 mil) |
 | Via Size | `0.30 mm` drill / `0.50 mm` pad (tented) |
 | Surface Finish | ENIG recommended (for 0.50 mm B2B & QFN) |
 | Solder Mask / Silkscreen | Black / White (or per fab order) |
 
-## 6-Layer Stackup
+## 6-Layer Layer Allocation
 
-From `mote-rv1106g3.kicad_pcb` (top to bottom):
+| Layer | Type / Role |
+| --- | --- |
+| `L1 (F.Cu)` | Signal |
+| `L2 (In1.Cu)` | GND Plane (`In1.Cu-GND`) |
+| `L3 (In2.Cu)` | Signal |
+| `L4 (In3.Cu)` | Power / Mixed (`In3.Cu-PWR`) |
+| `L5 (In4.Cu)` | GND Plane (`In4.Cu-GND`) |
+| `L6 (B.Cu)` | Signal |
 
-| Layer | Type / Role | Thickness |
-| --- | --- | --- |
-| `L1 (F.Cu)` | Signal | `0.035 mm` (1 oz) |
-| `PP 1` | FR-4 Prepreg (Dk 4.5) | `0.100 mm` |
-| `L2 (In1.Cu)` | GND Plane (`In1.Cu-GND`) | `0.035 mm` (1 oz) |
-| `Core 1` | FR-4 Core (Dk 4.5) | `0.5155 mm` |
-| `L3 (In2.Cu)` | Signal | `0.035 mm` (1 oz) |
-| `PP 2` | FR-4 Prepreg (Dk 4.5) | `0.100 mm` |
-| `L4 (In3.Cu)` | Power / Mixed (`In3.Cu-PWR`) | `0.035 mm` (1 oz) |
-| `Core 2` | FR-4 Core (Dk 4.5) | `0.5155 mm` |
-| `L5 (In4.Cu)` | GND Plane (`In4.Cu-GND`) | `0.035 mm` (1 oz) |
-| `PP 3` | FR-4 Prepreg (Dk 4.5) | `0.100 mm` |
-| `L6 (B.Cu)` | Signal | `0.035 mm` (1 oz) |
+> Note: Production boards are fabricated at **`1.2 mm`** total thickness. Please follow the PCB manufacturer's standard 6-layer `1.2 mm` stackup (note: the default stackup entry in `mote-rv1106g3.kicad_pcb` still reflects an earlier `1.561 mm` template).
 
 ## Impedance Control & Net Classes
 
@@ -54,7 +48,7 @@ From `mote-rv1106g3.kicad_pro`:
 | `90R` | 90 ohm differential | `0.10 mm` | `0.125 mm` | USB |
 | `50R` | 50 ohm single-ended | `0.15 mm` | — | RF / Clock |
 
-> When ordering fabrication, request impedance control (`100 ohm` diff, `90 ohm` diff, `50 ohm` single-ended) and allow the PCB manufacturer to adjust final trace widths/gaps for their actual 6-layer `1.6 mm` stackup.
+> When ordering fabrication, request impedance control (`100 ohm` diff, `90 ohm` diff, `50 ohm` single-ended) and allow the PCB manufacturer to adjust final trace widths/gaps for their actual 6-layer `1.2 mm` stackup.
 
 ## Schematic Hierarchy
 
